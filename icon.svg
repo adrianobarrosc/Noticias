@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#141414"/>
+  <rect x="64" y="96" width="384" height="6" fill="#f5f1e8"/>
+  <rect x="64" y="112" width="384" height="2" fill="#f5f1e8"/>
+  <text x="256" y="368" text-anchor="middle" font-family="DejaVu Serif, Georgia, 'Times New Roman', serif" font-weight="700" font-size="280" fill="#f5f1e8">N</text>
+  <rect x="64" y="404" width="384" height="2" fill="#f5f1e8"/>
+  <rect x="200" y="420" width="112" height="10" fill="#b3261e"/>
+</svg>

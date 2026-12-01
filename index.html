@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Notícias — Resumo diário</title>
+<meta name="description" content="Resumo diário das newsletters de Notícias, Esportes e Cultura, com versão em áudio">
+<meta name="theme-color" content="#141414">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Notícias">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@500;600;700&display=swap">
+<style>
+:root{
+  --papel:#f7f5ef; --papel2:#efece3; --tinta:#141414; --tinta2:#3d3d3a; --cinza:#77736a; --fio:#d9d4c7;
+  --destaque:#b3261e; --topo:#141414;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --papel:#121212; --papel2:#1b1b1a; --tinta:#ece8df; --tinta2:#c9c4b8; --cinza:#8f8a80; --fio:#2f2e2b; --destaque:#e0574d; --topo:#000; }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--papel);scroll-padding-top:56px}
+body{margin:0;color:var(--tinta);background:var(--papel);
+  font:18px/1.65 "Source Serif 4",Georgia,"Times New Roman",serif;-webkit-text-size-adjust:100%;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+.sans{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+
+/* Faixa superior */
+.faixa{background:var(--topo);color:#f5f1e8;padding:calc(8px + env(safe-area-inset-top)) 0 8px}
+.faixa .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px}
+.faixa .local{font:600 11.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.acoes{display:flex;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:6px;cursor:pointer;border:1px solid rgba(245,241,232,.35);background:transparent;color:#f5f1e8;
+  font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:8px 11px;border-radius:2px}
+.btn svg{width:15px;height:15px}
+.btn.cheio{background:#f5f1e8;color:#141414;border-color:#f5f1e8}
+.btn:active{transform:scale(.97)}
+
+/* Cabeçalho do jornal */
+.cabeca{text-align:center;padding:26px 20px 0}
+.fio-duplo{border-top:3px solid var(--tinta);border-bottom:1px solid var(--tinta);height:7px}
+.nome{font:900 clamp(52px,14vw,92px)/1 "Playfair Display",Georgia,serif;letter-spacing:-.015em;margin:14px 0 8px}
+.lema{font:italic 400 15.5px/1.4 "Source Serif 4",Georgia,serif;color:var(--tinta2);margin:0 0 14px}
+.linha-ed{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 0;font:600 11.5px/1.3 Inter,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--tinta2);border-top:1px solid var(--tinta);border-bottom:3px solid var(--tinta)}
+.voltar{display:inline-block;margin:12px 0 0;font:600 13px Inter,system-ui,sans-serif;color:var(--destaque);text-decoration:none}
+
+/* Áudio */
+.ouvir{text-align:left;display:flex;align-items:center;gap:14px;margin:20px 0 6px;padding:14px 16px;background:var(--papel2);border-left:4px solid var(--destaque)}
+.ouvir .play{flex:none;width:50px;height:50px;border-radius:50%;border:0;cursor:pointer;background:var(--tinta);color:var(--papel);display:grid;place-items:center}
+.ouvir .play:active{transform:scale(.96)}
+.ouvir .play svg{width:21px;height:21px}
+.ouvir .info{flex:1;min-width:0;font:13px/1.4 Inter,system-ui,sans-serif}
+.ouvir .rot{display:block;font:700 11.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--destaque)}
+.ouvir .tit{display:block;font:700 18px/1.25 "Playfair Display",Georgia,serif;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.barra-aud{position:relative;height:5px;background:var(--fio);margin:9px 0 4px;cursor:pointer;touch-action:none}
+.barra-aud i{position:absolute;inset:0 auto 0 0;width:0;background:var(--tinta)}
+.tempos{display:flex;justify-content:space-between;color:var(--cinza);font-size:12px;font-variant-numeric:tabular-nums}
+.vel{flex:none;border:1px solid var(--fio);background:transparent;color:var(--tinta2);padding:6px 9px;font:700 12px Inter,system-ui,sans-serif;cursor:pointer;border-radius:2px}
+
+/* Navegação de seções */
+nav.secoes{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--papel) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--fio);margin-top:14px}
+nav.secoes .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.secoes .wrap::-webkit-scrollbar{display:none}
+nav.secoes a{flex:none;text-decoration:none;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:15px 10px 13px;color:var(--tinta2);border-bottom:3px solid transparent}
+nav.secoes a.ativo{color:var(--tinta);border-bottom-color:var(--destaque)}
+nav.secoes .n{color:var(--cinza);font-weight:600;margin-left:4px}
+
+/* Manchete */
+.manchete{padding:26px 0 22px;border-bottom:1px solid var(--tinta)}
+.chapeu{font:700 11.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--destaque);margin:0 0 10px}
+.manchete h1{font:800 clamp(30px,7vw,44px)/1.1 "Playfair Display",Georgia,serif;margin:0 0 12px;letter-spacing:-.005em}
+.linha-fina{font:400 20px/1.5 "Source Serif 4",Georgia,serif;color:var(--tinta2);margin:0}
+
+.aviso{margin:20px 0 0;padding:12px 14px;border:1px solid var(--fio);background:var(--papel2);font:14.5px/1.5 Inter,system-ui,sans-serif}
+
+/* Seções */
+section.sec{padding:30px 0 4px}
+.sec-cab{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-top:4px solid var(--tinta);padding-top:8px;margin-bottom:6px}
+.sec-cab h2{font:900 30px/1.1 "Playfair Display",Georgia,serif;margin:0}
+.sec-cab small{font:600 11.5px Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--cinza)}
+article.item{padding:18px 0 16px;border-bottom:1px solid var(--fio)}
+article.item:last-of-type{border-bottom:0}
+.fonte{font:700 11px/1.3 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin:0 0 6px}
+.fonte b{color:var(--destaque);font-weight:700}
+article h3{font:700 23px/1.22 "Playfair Display",Georgia,serif;margin:0 0 10px}
+article p{margin:0 0 12px;hyphens:auto;-webkit-hyphens:auto}
+.corpo p:last-child{margin-bottom:0}
+.sec > article.item:first-of-type .corpo p:first-child::first-letter{float:left;font:900 58px/.82 "Playfair Display",Georgia,serif;padding:6px 8px 0 0;color:var(--tinta)}
+.importa{margin:16px 0 8px;padding:16px 18px;background:var(--papel2);border-top:2px solid var(--tinta)}
+.importa .chapeu{margin-bottom:6px}
+.importa p{margin:0;font-size:17px}
+.vazia{color:var(--cinza);font-style:italic;padding:14px 0}
+
+/* Radar */
+.radar ol{list-style:none;margin:0;padding:0;counter-reset:r}
+.radar li{counter-increment:r;display:grid;grid-template-columns:54px 1fr;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--fio)}
+.radar li::before{content:counter(r);grid-row:span 2;font:900 42px/1 "Playfair Display",Georgia,serif;color:var(--destaque)}
+.radar li strong{font:700 19px/1.3 "Playfair Display",Georgia,serif}
+.radar li .tag{font:700 10.5px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin-left:6px;white-space:nowrap}
+.radar li span.nota{font-size:16px;color:var(--tinta2);line-height:1.5}
+
+/* Arquivo e rodapé */
+.arquivo{margin:34px 0 0;border-top:4px solid var(--tinta);padding-top:8px}
+details summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font:900 22px/1.2 "Playfair Display",Georgia,serif;padding:4px 0 10px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font:400 26px Inter,system-ui,sans-serif;color:var(--cinza)}
+details[open] summary::after{content:"–"}
+.arq{list-style:none;margin:0;padding:0}
+.arq a{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:11px 0;text-decoration:none;border-top:1px solid var(--fio)}
+.arq time{font:700 12px/1.6 Inter,system-ui,sans-serif;color:var(--destaque);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.arq span{font-size:16px;line-height:1.4}
+.fontes-rod{font:12.5px/1.6 Inter,system-ui,sans-serif;color:var(--cinza);margin:22px 0 0}
+footer{margin:28px 0 0;padding-top:12px;border-top:1px solid var(--tinta);text-align:center;font:12px/1.6 Inter,system-ui,sans-serif;color:var(--cinza)}
+.carregando{padding:40px 0;text-align:center;color:var(--cinza);font-style:italic}
+
+/* Folha (iPhone) e aviso flutuante */
+.folha{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:flex-end;justify-content:center;z-index:9;padding:16px}
+.folha .caixa{background:var(--papel);color:var(--tinta);max-width:440px;width:100%;padding:22px;border-top:4px solid var(--tinta);font:15.5px/1.55 Inter,system-ui,sans-serif;margin-bottom:env(safe-area-inset-bottom)}
+.folha h3{font:900 24px/1.2 "Playfair Display",Georgia,serif;margin:0 0 10px}
+.folha ol{margin:0 0 16px;padding-left:20px}
+.folha li{margin:6px 0}
+.folha button{width:100%;border:0;padding:12px;font:700 14px Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--tinta);color:var(--papel);cursor:pointer}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#141414;color:#fff;font:500 14px Inter,system-ui,sans-serif;padding:11px 16px;z-index:10}
+</style>
+</head>
+<body>
+<div class="faixa"><div class="wrap">
+  <span class="local">Resumo diário · Recife</span>
+  <div class="acoes">
+    <button class="btn" id="compartilhar" hidden aria-label="Compartilhar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Enviar</button>
+    <button class="btn cheio" id="instalar" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Instalar</button>
+  </div>
+</div></div>
+
+<header class="wrap cabeca">
+  <div class="fio-duplo"></div>
+  <div class="nome">Notícias</div>
+  <p class="lema">O essencial das newsletters do dia — notícias, esportes e cultura</p>
+  <div class="linha-ed"><span id="data">Carregando…</span><span id="contagem"></span></div>
+  <a class="voltar" id="voltar" href="./" hidden>← Voltar para a edição de hoje</a>
+  <div id="ouvir-slot"></div>
+</header>
+
+<nav class="secoes" id="nav" hidden><div class="wrap" id="nav-links"></div></nav>
+
+<main class="wrap">
+  <div id="conteudo"><p class="carregando">Preparando a edição…</p></div>
+  <div class="arquivo"><details id="arquivo"><summary>Edições anteriores</summary><ul class="arq" id="lista"></ul></details></div>
+  <footer>Resumo gerado automaticamente a partir das newsletters assinadas.<br>Os textos são resumos; leia as edições completas nas fontes originais.</footer>
+</main>
+
+<div class="folha" id="folha" hidden>
+  <div class="caixa" role="dialog" aria-labelledby="folha-t">
+    <h3 id="folha-t">Instalar o Notícias</h3>
+    <ol>
+      <li>Toque no botão <strong>Compartilhar</strong> do Safari (o quadrado com a seta para cima).</li>
+      <li>Escolha <strong>Adicionar à Tela de Início</strong>.</li>
+      <li>Toque em <strong>Adicionar</strong>.</li>
+    </ol>
+    <button id="folha-ok">Entendi</button>
+  </div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const slug=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const paras=x=>Array.isArray(x)?x:String(x||"").split(/\n\s*\n/).filter(Boolean);
+let atual=null;
+
+async function pegar(url){
+  const r=await fetch(url+(url.includes("?")?"&":"?")+"v="+Date.now(),{cache:"no-store"});
+  if(!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+function render(d){
+  atual=d;
+  document.title=(d.manchete&&d.manchete.titulo?d.manchete.titulo+" · ":"")+"Notícias";
+  $("data").textContent=d.data_extenso||d.data||"";
+  const n=d.total_emails??(d.secoes||[]).reduce((s,x)=>s+(x.itens||[]).length,0);
+  $("contagem").textContent=n?`${n} newsletter${n>1?"s":""} resumida${n>1?"s":""}`:"";
+
+  // Áudio no topo
+  $("ouvir-slot").innerHTML=d.audio?`<section class="ouvir" id="ouvir">
+    <button class="play" id="play" aria-label="Ouvir"><svg viewBox="0 0 24 24" fill="currentColor"><path id="play-ic" d="M8 5.5v13l11-6.5z"/></svg></button>
+    <div class="info"><span class="rot">Ouça a edição</span><span class="tit">Podcast do dia${d.audio_duracao?" · "+esc(d.audio_duracao):""}</span>
+      <div class="barra-aud" id="barra" role="slider" aria-label="Posição do áudio"><i id="prog"></i></div>
+      <div class="tempos"><span id="t-atual">0:00</span><span id="t-total">${esc(d.audio_duracao||"")}</span></div></div>
+    <button class="vel" id="vel" aria-label="Velocidade">1×</button>
+    <audio id="aud" preload="none" src="${esc(d.audio)}"></audio></section>`:"";
+
+  let h="";
+  if(d.manchete&&d.manchete.titulo) h+=`<div class="manchete"><p class="chapeu">${esc(d.manchete.secao||"Manchete do dia")}</p>
+    <h1>${esc(d.manchete.titulo)}</h1>${d.manchete.linha_fina?`<p class="linha-fina">${esc(d.manchete.linha_fina)}</p>`:""}</div>`;
+  if(d.aviso) h+=`<p class="aviso">${esc(d.aviso)}</p>`;
+
+  const links=[];
+  for(const s of d.secoes||[]){
+    const id=slug(s.nome), itens=s.itens||[];
+    links.push(`<a href="#s-${id}" data-alvo="s-${id}">${esc(s.nome)}<span class="n">${itens.length}</span></a>`);
+    h+=`<section class="sec" id="s-${id}"><div class="sec-cab"><h2>${esc(s.nome)}</h2><small>${itens.length} ${itens.length===1?"edição":"edições"}</small></div>`;
+    if(!itens.length) h+=`<p class="vazia">Nenhuma newsletter desta seção chegou hoje.</p>`;
+    for(const it of itens){
+      h+=`<article class="item"><p class="fonte"><b>${esc(it.newsletter||"")}</b>${it.assunto?" · "+esc(it.assunto):""}</p>
+        ${it.titulo?`<h3>${esc(it.titulo)}</h3>`:""}<div class="corpo">${paras(it.paragrafos||it.resumo).map(p=>`<p>${esc(p)}</p>`).join("")}</div></article>`;
+    }
+    if(s.por_que_importa) h+=`<div class="importa"><p class="chapeu">Por que isso importa</p>${paras(s.por_que_importa).map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;
+    h+=`</section>`;
+  }
+  if(d.radar&&d.radar.length){
+    links.push(`<a href="#s-radar" data-alvo="s-radar">Radar do Dia</a>`);
+    h+=`<section class="sec radar" id="s-radar"><div class="sec-cab"><h2>Radar do Dia</h2><small>por relevância</small></div><ol>${
+      d.radar.map(r=>`<li><strong>${esc(r.assunto)}${r.secao?`<span class="tag">${esc(r.secao)}</span>`:""}</strong>${r.nota?`<span class="nota">${esc(r.nota)}</span>`:""}</li>`).join("")}</ol></section>`;
+  }
+  if(d.fontes&&d.fontes.length) h+=`<p class="fontes-rod">Newsletters desta edição: ${d.fontes.map(esc).join(" · ")}.</p>`;
+  $("conteudo").innerHTML=h||`<p class="carregando">Sem conteúdo nesta edição.</p>`;
+  $("nav-links").innerHTML=links.join("");
+  $("nav").hidden=!links.length;
+  $("compartilhar").hidden=false;
+  if(d.audio) player(d);
+  observar();
+}
+
+/* Destaca a seção visível na barra */
+let obs=null;
+function observar(){
+  if(obs) obs.disconnect();
+  const as=[...document.querySelectorAll("nav.secoes a")];
+  obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){as.forEach(a=>a.classList.toggle("ativo",a.dataset.alvo===e.target.id));
+    const at=as.find(a=>a.dataset.alvo===e.target.id); at&&at.scrollIntoView({block:"nearest",inline:"center"});}});},{rootMargin:"-45% 0px -50% 0px"});
+  document.querySelectorAll("section.sec").forEach(s=>obs.observe(s));
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("nav.secoes a"); if(!a) return;
+  e.preventDefault(); $(a.dataset.alvo)?.scrollIntoView({behavior:"smooth"});
+});
+
+/* Player */
+const mmss=s=>!isFinite(s)?"":Math.floor(s/60)+":"+String(Math.floor(s%60)).padStart(2,"0");
+function player(d){
+  const a=$("aud"), ic=$("play-ic"), VELS=[1,1.25,1.5,1.75,0.85];
+  const PLAY="M8 5.5v13l11-6.5z", PAUSA="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z";
+  let vi=0; try{ vi=Math.max(0,VELS.indexOf(+localStorage.getItem("noticias-vel")||1)); }catch(e){}
+  const setVel=()=>{a.playbackRate=VELS[vi];$("vel").textContent=String(VELS[vi]).replace(".",",")+"×";};
+  setVel();
+  $("play").onclick=()=>{ if(a.paused) a.play().catch(()=>{}); else a.pause(); };
+  a.onplay=()=>{ic.setAttribute("d",PAUSA);$("play").setAttribute("aria-label","Pausar");setVel();};
+  a.onpause=a.onended=()=>{ic.setAttribute("d",PLAY);$("play").setAttribute("aria-label","Ouvir");};
+  a.onloadedmetadata=()=>{$("t-total").textContent=mmss(a.duration);};
+  a.ontimeupdate=()=>{$("t-atual").textContent=mmss(a.currentTime);if(a.duration)$("prog").style.width=(a.currentTime/a.duration*100)+"%";};
+  a.onerror=()=>{$("ouvir").hidden=true;};
+  $("vel").onclick=()=>{vi=(vi+1)%VELS.length;setVel();try{localStorage.setItem("noticias-vel",VELS[vi]);}catch(e){}};
+  const barra=$("barra");
+  const ir=e=>{const r=barra.getBoundingClientRect();const p=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));
+    if(a.duration) a.currentTime=p*a.duration; else {a.addEventListener("loadedmetadata",()=>a.currentTime=p*a.duration,{once:true});a.load();}};
+  barra.onpointerdown=e=>{ir(e);barra.setPointerCapture(e.pointerId);barra.onpointermove=ir;};
+  barra.onpointerup=()=>{barra.onpointermove=null;};
+  if("mediaSession" in navigator){
+    navigator.mediaSession.metadata=new MediaMetadata({title:"Podcast do dia — "+(d.data_extenso||""),artist:"Notícias",album:"Resumo diário",
+      artwork:[{src:"icon-512.png",sizes:"512x512",type:"image/png"}]});
+  }
+}
+
+/* Compartilhar */
+const linkDia=d=>location.origin+location.pathname+(d&&d.data?"#"+d.data:"");
+function aviso(msg){const t=document.createElement("div");t.className="toast";t.textContent=msg;document.body.appendChild(t);setTimeout(()=>t.remove(),2600);}
+$("compartilhar").addEventListener("click",async()=>{
+  const d=atual; if(!d) return;
+  const titulo=(d.manchete&&d.manchete.titulo)||"Resumo do dia";
+  const texto=`📰 ${titulo}\n${d.data_extenso||""}`;
+  if(navigator.share){ try{await navigator.share({title:"Notícias — "+(d.data_extenso||""),text:texto,url:linkDia(d)});}catch(e){} return; }
+  try{await navigator.clipboard.writeText(texto+"\n"+linkDia(d));aviso("Link copiado");}catch(e){aviso("Não foi possível copiar");}
+});
+
+/* Carregamento */
+async function carregar(){
+  const velho=$("aud"); if(velho) velho.pause();
+  const alvo=(location.hash||"").slice(1);
+  const dia=/^\d{4}-\d{2}-\d{2}$/.test(alvo)?alvo:"";
+  if(alvo&&!dia) return; // âncora de seção
+  $("voltar").hidden=!dia;
+  try{ render(await pegar(dia?`data/dias/${dia}.json`:"data/hoje.json")); }
+  catch(e){
+    $("data").textContent=""; $("contagem").textContent=""; $("ouvir-slot").innerHTML=""; $("nav").hidden=true;
+    $("conteudo").innerHTML=`<p class="carregando">${dia?"Não foi possível carregar esta edição.":"A primeira edição sai após o resumo das 15h. Volte mais tarde."}</p>`;
+  }
+  scrollTo(0,0);
+}
+async function lista(){
+  try{
+    const idx=await pegar("data/indice.json");
+    if(!idx.length) throw 0;
+    $("lista").innerHTML=idx.slice(0,90).map(i=>{const [a,m,dd]=i.data.split("-");
+      return `<li><a href="#${esc(i.data)}"><time>${dd}/${m}</time><span>${esc(i.manchete||"Edição do dia")}</span></a></li>`;}).join("");
+  }catch(e){ $("lista").innerHTML=`<li class="fontes-rod">Ainda não há edições anteriores.</li>`; }
+}
+
+/* Instalação */
+const instalado=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const ehIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+let pedido=null;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();pedido=e;if(!instalado())$("instalar").hidden=false;});
+addEventListener("appinstalled",()=>{$("instalar").hidden=true;pedido=null;});
+if(ehIOS&&!instalado()) $("instalar").hidden=false;
+$("instalar").addEventListener("click",async()=>{
+  if(pedido){pedido.prompt();const r=await pedido.userChoice;if(r.outcome==="accepted")$("instalar").hidden=true;pedido=null;}
+  else $("folha").hidden=false;
+});
+$("folha-ok").addEventListener("click",()=>$("folha").hidden=true);
+$("folha").addEventListener("click",e=>{if(e.target.id==="folha")$("folha").hidden=true;});
+
+addEventListener("hashchange",carregar);
+carregar(); lista();
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
