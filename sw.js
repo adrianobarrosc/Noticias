@@ -1,5 +1,5 @@
 // Rede primeiro; cópia em cache para uso sem internet.
-const CACHE = "noticias-v2";
+const CACHE = "noticias-v3";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {
