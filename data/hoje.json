@@ -1,12 +1,12 @@
 {
-  "data": "2026-11-30",
-  "data_extenso": "Segunda-feira, 30 de novembro de 2026",
-  "total_emails": 11,
-  "gerado_em": "2026-11-30T15:14:00-03:00",
+  "data": "2026-12-01",
+  "data_extenso": "Terça-feira, 1 de dezembro de 2026",
+  "total_emails": 12,
+  "gerado_em": "2026-12-01T15:43:45-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Durigan e Trabuco iniciam transição na Fazenda e definem ritmo do ajuste fiscal",
-    "linha_fina": "Montagem da Esplanada, possível adiamento da CBS no STF e indicação ao Supremo marcam a semana em Brasília."
+    "titulo": "Emprego formal desaba em outubro e acende alerta sobre os juros",
+    "linha_fina": "Caged registra só 3.271 vagas, o pior outubro da série recente, enquanto a dívida bruta sobe a 83,7% do PIB."
   },
   "secoes": [
     {
@@ -14,177 +14,199 @@
       "itens": [
         {
           "newsletter": "JOTA Principal",
-          "titulo": "Transição na Fazenda e disputa por ministérios abrem a semana em Brasília",
+          "titulo": "Salomão surge como nome de consenso para a vaga no STF",
           "paragrafos": [
-            "A semana em Brasília começa marcada pela montagem do quarto mandato de Lula. O futuro ministro da Fazenda, Luiz Carlos Trabuco, e o atual titular, Dario Durigan, iniciam a transição com reunião no gabinete da Fazenda em São Paulo e aparição conjunta no almoço anual da Febraban nesta terça (1º). Até agora só houve uma breve conversa telefônica entre os dois, feita por Durigan a pedido de Lula. A equipe econômica está em compasso de espera: o envio de novas medidas de ajuste fiscal, incluindo uma PEC que mexe nos pisos de saúde e educação, depende de alinhamento com Trabuco e de decisão final de Lula.",
-            "Na Esplanada, Camilo Santana é dado como certo na Casa Civil, Haddad não deve integrar o governo ao menos no início, e PSD, MDB e alas do PT disputam Agricultura, Comunicações, Minas e Energia e, sobretudo, Cidades — a definição pode levar semanas. Na política externa, Lula vai à Cúpula do Mercosul em Montevidéu na quinta (3), num contexto de vitória da esquerda no Brasil, derrota de Trump nas eleições de meio de mandato e reveses da extrema direita na região; o governo admite pela primeira vez flexibilizar regras do bloco, como permitir que cada país negocie acordos comerciais isoladamente (tema discutido na Camex).",
-            "No STF, a investigação do caso Master complica o revezamento de recesso entre Fachin e o vice Alexandre de Moraes (que aparece em relatórios sobre quatro ministros); o JOTA lista quatro saídas possíveis, da permanência de Fachin à devolução dos casos Master e INSS a André Mendonça. Sobre a vaga no Supremo, a pressão por uma indicação feminina esbarra no critério de confiança pessoal de Lula — nomes como Regina Helena Costa, Daniela Teixeira, Estela Aranha, Edilene Lobo, Lívia Sant'Anna Vaz e até Simone Tebet circulam, mas nenhuma tem a proximidade buscada; a indicação pode sair antes da viagem ao Mercosul.",
-            "Agenda: Senado vota o PL 2.896/22 (indicação de políticos a agências reguladoras sem quarentena); Congresso instala comissão da MP 1.399/26 do Imposto Seletivo; Barreirinhas vai à Câmara falar sobre CBS e IS na quarta (2); STF julga a Lei da Dosimetria em sessão virtual de 4 a 15/12; e Mauro Vieira encontra Marco Rubio, com novo tarifaço americano de 10% sobre aeronaves e açúcar bruto na pauta e a crise dos vistos como pré-condição para normalizar a relação. Há ainda nota patrocinada da EY sobre o impacto da reforma tributária na educação (redução de 60% nas alíquotas, carga efetiva de 10,6%, mas folha sem crédito de IBS/CBS)."
+            "O JOTA abre a edição com a disputa pela cadeira vaga no Supremo, aberta há mais de um ano. Depois da rejeição de Jorge Messias pelo Senado, Lula passou a evitar o choque com Davi Alcolumbre e com a ala do STF ligada a Alexandre de Moraes, que preferem Rodrigo Pacheco, nome ao qual o presidente resiste. Nesse impasse ganhou força o presidente do STJ, Luis Felipe Salomão, de 63 anos, juiz de carreira sem resistência no Supremo e cuja escolha ainda abriria a Lula mais uma indicação no STJ. Outras sugestões circularam: Flávio Dino teria atuado por Ney Bello (TRF1) e voltado a citar Estela Aranha (TSE), e Gilmar Mendes indicou Rodrigo Mudrovitsch, presidente da Corte Interamericana. Segundo o JOTA, Lula quer usar o capital das eleições para deixar claro que a indicação é prerrogativa sua, sem fechar o diálogo. A pressão da base por uma mulher continua (Estela Aranha, Daniela Teixeira, Maria Elizabeth Guimarães Teixeira, Edilene Lôbo e, sem movimento concreto, Simone Tebet), mas essa hipótese parece cada vez mais distante.",
+            "No caso Master, o presidente do STF, Edson Fachin, prometeu definir ainda neste ano a relatoria das investigações. André Mendonça está afastado do comando dos inquéritos desde 12 de setembro, e caberá ao plenário decidir se ele volta; o julgamento foi interrompido por pedido de vista de Dino. Na véspera, a Polícia Federal enviou ao Supremo relatório que indicia Daniel Vorcaro, o pai Henrique, o cunhado Fabiano Zettel e cinco policiais, entre outros, por montar uma estrutura privada de vigilância e coerção chamada 'A Turma', usada para obter dados sigilosos e intimidar adversários. Vorcaro responde por organização criminosa, corrupção ativa, uso de documento falso e invasão de dispositivo informático.",
+            "Na economia, Lula deve ouvir diferentes correntes antes de indicar diretores do Banco Central, mas com peso maior para Gabriel Galípolo e para o futuro ministro da Fazenda, Luiz Carlos Trabuco, o que tende a reforçar a ortodoxia e esfriar nomes heterodoxos como André Roncaglia para o Copom. O texto lembra o atrito ainda não superado entre a Fazenda e Galípolo. Sobre o fim da escala 6x1, o ministro Luiz Marinho disse que novas portarias para setores específicos, como o telemarketing, saem nesta semana, e o eSocial passa a exigir desde hoje o registro da jornada semanal e do descanso.",
+            "Na pauta legislativa, a Câmara deve votar hoje o PL 4.675/25, que regula a concorrência nos mercados digitais; o relator Aliel Machado (PV-PR) manteve os critérios para designar agentes de relevância sistêmica e diz que não vai ceder nesse ponto. O governo também quer reativar a discussão do Marco Legal da IA (PL 2.338/23), ainda sem calendário. Por fim, o TCU julga amanhã, às 14h30, a metodologia da alíquota de referência da CBS para 2028; a de 2027, calculada em 11,3%, está no Senado, que tem até 15 de dezembro para fixá-la."
           ]
         },
         {
-          "newsletter": "Brasis (curadoria da Ajor)",
-          "titulo": "Movimentos feministas pedem mulher negra no STF; Repórter Brasil expõe metas abusivas na cadeia da Shein",
+          "newsletter": "Brasis (Ajor)",
+          "titulo": "Alckmin assume a Segurança, e a fumaça do Pará chega ao Supremo",
           "paragrafos": [
-            "A edição abre com carta de 35 organizações feministas, lideradas pelo movimento Elas Pedem Vista, pedindo a Lula que indique uma mulher negra ao STF e nomeie a primeira chanceler mulher — o STF pode ficar sem ministras após a saída de Cármen Lúcia em 2029. Traz dados do IBGE (via Revista Afirmativa): 42,6 mil homicídios em 2024, queda de 6,9%, com 77% de vítimas negras; entre jovens negros de 15 a 29 anos a taxa é de 105,5 por 100 mil, contra 33,2 entre brancos — e 73,7% dos 12,2 mil adolescentes em internação são negros, num momento em que a Câmara discute reduzir a maioridade penal. Perfila Trabuco (via JOTA): filho de doméstica e caminhoneiro, entrou no Bradesco aos 17 como escriturário, presidiu o banco de 2009 a 2018 e defende câmbio flutuante, metas de inflação e responsabilidade fiscal.",
-            "A investigação central é da Repórter Brasil sobre terceirizados que preparam encomendas da Shein em Guarulhos: metas abusivas, cobrança pública, gente que deixa de comer ou ir ao banheiro para cumprir produção. Outros destaques: o rio Bento Gomes, que abastece Poconé (MT), secou pela quinta vez desde 2021, com desmatamento nas cabeceiras do Pantanal e mercúrio de garimpo em peixes (Eh Fonte); as bordadeiras do \"Boa Noite\" da Ilha do Ferro (AL) lançaram a primeira coleção de roupas; a plataforma Afrotonizar, de Salvador, apoia artistas negros; podcast da Quatro Cinco Um sobre consumo parcelado na periferia; e a Ponte revela que 43,3% dos 261 feminicídios no Paraná (2024 a ago/2026) foram classificados como \"passionais\" pela Sesp — rotulagem que especialistas dizem deslocar a culpa para a vítima."
+            "A curadoria da Ajor confirma que Lula escolheu Geraldo Alckmin para o novo Ministério da Segurança Pública do quarto mandato. Segundo a CartaCapital, pesou a experiência dele como governador de São Paulo; a ideia é dar à pasta orçamento próprio e autonomia, possivelmente com Polícia Federal, PRF e Força Nacional sob seu comando, além de secretarias de combate ao crime organizado e de financiamento do Susp. Diferente das demais newsletters, a Brasis traz o contraponto do Terra: foi na gestão Alckmin que as facções cresceram dentro e fora das prisões paulistas, e pesam críticas à repressão policial de 2013 e 2015 e à defesa da redução da maioridade penal para 16 anos em crimes hediondos.",
+            "Marina Silva aguarda conversa com Lula e, segundo pessoas próximas, aceitaria voltar ao Meio Ambiente, hoje ocupado por João Paulo Capobianco. A edição lembra que a Amazônia perdeu 3,3 mil km² de floresta entre agosto de 2025 e julho de 2026, queda de 42% e menor taxa desde o início do Prodes, em 1988; no Cerrado, o recuo foi de 24%.",
+            "O bloco ambiental é o mais forte. Flávio Dino deu 48 horas ao governo do Pará para informar quais incêndios atendeu e com que estrutura, sob multa diária de R$ 100 mil, depois que o Amazonas apontou o Pará como origem da fumaça sobre Manaus: entre 22 e 25 de novembro, o Inpe contou 5.376 focos na Amazônia Legal, 3.379 deles no Pará, e 75% das massas de ar que chegaram à capital amazonense passaram pelo estado vizinho. No Marajó, os focos subiram 382% em novembro e ribeirinhos improvisam brigadas; nenhuma das 17 prefeituras tem plano de adaptação climática. No Baixo Amazonas, quilombolas contiveram o fogo mas respiraram fumaça, e a Ufopa suspendeu aulas em Óbidos, onde a maioria das salas municipais não tem climatização, exemplo de racismo ambiental.",
+            "Fecham a edição: uma pizzaria do Jardim Helena, em São Paulo, que virou palco de um culto evangélico para quase 2 mil pessoas; dados do Mapa Nacional da Violência de Gênero mostrando que uma em cada três mulheres negras sofreu violência doméstica e que a preocupação com os filhos é o principal motivo para não denunciar; o livro de Irma Brown sobre a Maumau Galeria, no Recife; um episódio da Rádio Novelo sobre polaroides misteriosas e baratas de laboratório; e artigo de integrantes do MTST ligando os protestos por moradia na Espanha e em Portugal às ocupações brasileiras e ao aluguel como ponto cego da política habitacional."
           ]
         },
         {
           "newsletter": "Folha de S.Paulo",
-          "titulo": "Direita vence na Espanha e PP e Vox somam maioria no Parlamento",
+          "titulo": "Brasil tem o pior outubro para o emprego formal",
           "paragrafos": [
-            "Manchete: a direita venceu a eleição na Espanha — com 99,99% apurado, PP e Vox somam maioria no Parlamento, e o país deve ter governo com ultradireita fortalecida (com vídeo de análise de João Gabriel de Lima).",
-            "Demais itens: Fachin diz que não cabe a ele indicar nome para o Supremo; o STF põe em xeque a imunidade parlamentar; o TCU identificou 8.499 armas registradas em nome de pessoas mortas; o Porto de Santos restabeleceu só 40% dos sistemas após ataque hacker; pequenas e médias empresas do agro falam dos riscos do fim da escala 6x1; bolsistas da periferia viram oradores de turmas de direito; a Ucrânia atacou a Rússia com milhares de drones após Trump mudar de tom com Putin. Há ainda a briga contra o rebaixamento no Brasileirão, uma cidade americana que enfrentou a Amazon contra entregas por drone, a erupção explosiva mais profunda já registrada no Pacífico e mulheres sem acesso a médicos no Afeganistão."
+            "A manchete da Folha é o mercado de trabalho: o Brasil teve o pior outubro para o emprego com carteira, com saldo abaixo até do registrado na pandemia, mantendo uma sequência de recordes negativos desde abril; o ministro do Trabalho atribuiu o resultado aos juros. Na mesma linha, a dívida bruta subiu a 83,7% do PIB em outubro, o nível mais alto em cinco anos. Sobre o futuro ministro da Fazenda, aliados descrevem Trabuco como negociador discreto que tentará ter autonomia no governo.",
+            "Em política, a Folha destaca o racha crescente entre o bolsonarismo e Valdemar Costa Neto no PL, estimulado pelo governo Lula; a confirmação de Alckmin na Segurança Pública, com a lista dos ministros escolhidos até agora; a previsão de Fachin de decidir a relatoria do caso Master; e o indiciamento de Vorcaro e do pai no inquérito sobre 'A Turma'.",
+            "No restante da edição: Pedro Sánchez deixa o comando do PSOE após derrota eleitoral na Espanha; o ICE cancelou no meio do trajeto voos com dezenas de brasileiros deportados; os homicídios dobraram em outubro na cidade de São Paulo, com uma onda de corpos deixados em vias públicas; e o Projeto Saúde Pública mostra que a população com HIV está envelhecendo e exige cuidado personalizado no SUS, enquanto no mundo o desafio é o financiamento. Há ainda a abertura da venda de ingressos da Copa do Mundo feminina, o casamento de um 'príncipe' brasileiro que mexeu com as tradições da antiga família imperial, Papais Noéis afetados pelas canetas emagrecedoras (com cachês de até R$ 25 mil), um vídeo sobre aeroportos que alugam áreas ociosas ao varejo e textos de bem-estar sobre coluna e terapia hormonal na menopausa."
           ]
         },
         {
-          "newsletter": "Forbes Daily (Forbes Brasil)",
-          "titulo": "EUA discutem endurecer o green card por investimento",
+          "newsletter": "Forbes Brasil (Forbes Daily)",
+          "titulo": "Superávit de 5,68% do PIB seria necessário para estabilizar a dívida",
           "paragrafos": [
-            "Destaque: os EUA discutem endurecer o green card por investimento (EB-5) — a minuta amplia de 24 para 40 meses o prazo mínimo do capital aplicado e eleva de 10 para 15 os empregos exigidos por investidor; o texto ainda não chegou formalmente ao Congresso.",
-            "Outros itens: reta final das inscrições para a 13ª Forbes Under 30; a IFI calcula que isenções e descontos elevam a alíquota da CBS em 4,3 pontos; como continuar jogando GTA 6 depois do fim; entrevista com VP global de experiência do cliente da Motorola; guia da Miami Art Week 2026. Conteúdos patrocinados: graduação Business & Economics da ESPM no Rio e crescimento de 9,2% do self storage (296 mil unidades, 151 municípios)."
+            "O destaque da Forbes é um estudo da TAG Investimentos segundo o qual o Brasil precisaria de superávit primário de 5,68% do PIB, ou uma melhora de cerca de R$ 818 bilhões por ano, para estabilizar a dívida pública; a gestora mapeia três caminhos para um ajuste intermediário de R$ 400 bilhões. O dado complementa o da Folha sobre a dívida bruta em 83,7% do PIB e dá dimensão ao desafio da nova equipe econômica. Em tecnologia, o astronauta canadense Joshua Kutryk, da missão Crew-13, publicou fotos das pirâmides do Egito, das ilhas de Dubai e do Himalaia feitas da Estação Espacial.",
+            "Nas demais editorias: como é a hospedagem no novo Sofitel Ipanema; a fórmula da divulgadora Mari Krüger para viralizar ciência; o perfil da primeira mulher negra a presidir um clube de futebol nos Estados Unidos; e a Quinta Avenida, em Nova York, que voltou a ser a rua comercial mais cara do mundo, com US$ 29 mil por metro quadrado ao ano. Os conteúdos patrocinados tratam dos 60 anos da escola Pueri Domus, do novo campus do British College of Brazil e da expansão do self storage, que cresceu 9,2% em número de boxes e já soma 296 mil unidades em 151 municípios."
           ]
         },
         {
           "newsletter": "Update Diário",
-          "titulo": "Black Friday morna no e-commerce e bancos criam stablecoin do real",
+          "titulo": "Emprego formal trava, e iFood leva IA a 85 mil restaurantes",
           "paragrafos": [
-            "Black Friday: o e-commerce faturou R$ 5,45 bilhões na sexta (alta de só 3%), com pedidos em alta de 10,5% e tíquete médio em queda de 5,5% — a data se espalhou pela semana (a quinta teve alta de 16,1%); beleza subiu, eletrônicos e informática caíram, e o Mercado Livre bateu recorde com parcelamento em até 27 vezes. B3 e seis bancos (Bradesco, BTG, Itaú, Safra, Santander, XP) criam o Open BRL, stablecoin atrelada ao real para liquidação entre instituições e tokenização — sem data nem regras ainda.",
-            "A Gol fez seu primeiro voo doméstico com Airbus (A330-900neo Galeão–Salvador) após 25 anos só de Boeing; entregas atrasaram para 2027. O Mubadala lançou OPA por até 35% da Kepler Weber a R$ 7,50 por ação, com leilão em 17/12. Notas: primeira parcela do 13º vence hoje; TIM adotou 5x2 para vendedores; golpe da voz clonada; OpenAI processa a Apple; Amazon e eBay limitam agentes de IA de compra; regra de transição do INSS sobe em 2027 (60/65 anos); vitória de PP + Vox na Espanha, com o Vox contrário ao acordo UE-Mercosul. Agenda: PIB do 3º tri na quarta (Bradesco projeta −0,2%) e payroll dos EUA na sexta."
+            "O Update traz os números do Caged: só 3.271 vagas formais em outubro, o menor saldo de 2026, contra 77,5 mil esperadas pelo mercado; em setembro foram 123,8 mil e em outubro de 2025, 92,1 mil. A leitura é que os juros altos chegaram ao emprego justo quando o comércio costuma contratar para o Natal, com efeito sobre o consumo de 2027 e a próxima decisão do Banco Central. Amanhã, às 9h, o IBGE divulga o PIB do terceiro trimestre; a prévia do BC aponta queda de 0,9%. Na sexta sai o desemprego dos EUA.",
+            "A Gerdau vai investir R$ 4,2 bilhões em 2027, 4,5% menos, mas mudou a divisão: manutenção sobe 25%, para R$ 3 bilhões, e projetos de crescimento caem 40%, para R$ 1,2 bilhão, pressionada pelo aço importado (6,4 milhões de toneladas em 2025, 21% do consumo). No Brasil, o Ebitda foi de R$ 741 milhões com margem de 10,7%; nos EUA, R$ 2,9 bilhões e margem de 27,7%. Outro número do dia: 805 mil empresas devem sair do Simples Nacional em 1º de janeiro, em parte pela reforma tributária.",
+            "Desde hoje o eSocial exige a carga horária semanal e os dias de descanso de cada funcionário, preparação para o fim da escala 6x1 em 16 de dezembro, quando a jornada máxima cai de 44 para 42 horas com duas folgas. CNC e CNI pediram mais prazo ao STF; Dino manteve a data, mas flexibilizou as regras de folga. A edição detalha ainda o aporte de US$ 80 milhões do IFC na Porto Saúde, avaliada em R$ 12,2 bilhões, com o ponto fraco de que o lucro caiu 34% e a sinistralidade subiu para 82%.",
+            "O case do dia é o Toqan, assistente de IA gratuito do iFood e da Prosus, que passou de 5 mil para quase 85 mil restaurantes em dois meses; quem usa vendeu 5,1% mais, com a ressalva de que os dados são do próprio iFood. Nas notas: a primeira parcela do 13º venceu ontem; Ada e Cia de Talentos se fundiram; o Google vai usar SMS para destravar contas bloqueadas; a Anthropic adiou o treino do próximo modelo; e o Ibovespa fechou novembro com alta de 6,2%, aos 178.348 pontos, puxado pelo Magalu (+127%)."
           ]
         },
         {
           "newsletter": "Lawletter",
-          "titulo": "Confederações pedem ao STF o adiamento da CBS",
+          "titulo": "Dino dá prazo à União contra o fogo no Pará, e MPF pede R$ 200 milhões",
           "paragrafos": [
-            "Tema central: as confederações CNA, CNC e CNT pediram ao STF (ADI 8053, relator Toffoli) o adiamento da CBS, prevista para 1º de janeiro, alegando violação da noventena porque atos regulamentares ainda não foram publicados e a alíquota de referência só será fixada até 15/12; a OAB aprovou por unanimidade atuar no caso. Sem decisão, o cronograma segue.",
-            "Outros casos: TRT-4 decidiu que pedir dispensa do aviso para assumir novo emprego não é renúncia à estabilidade da gestante (indenização provisória de R$ 10 mil); TRF1 suspendeu liminar que obrigava o SUS a fornecer caneta de adrenalina em MT, por falta de registro na Anvisa e de critérios (impacto estimado em R$ 1,6 bi); TJSP manteve condenação de Hortolândia por morte em enxurrada, entendendo que enchente recorrente não é força maior (prazo de 5 anos para ação contra o município); a AGU integrou o Sapiens aos 92 tribunais.",
-            "Pauta da semana: PL 2.896/22 e Estatuto do Aprendiz no Senado; ADI 7419 (anistia a partidos por cotas) e transfusão contra a vontade do paciente no STF; ações contra a Volkswagen por trabalho escravo no TRT-8; inscrição obrigatória de advogados públicos na OAB (ADI 5334); e julgamento do segundo turno no Rio. Express: nova prisão e R$ 316,4 milhões liberados ao BRB no caso Master; ministra do STJ pede desculpas ao TJMS; TRT-2 autoriza rastrear créditos de devedor em iFood, Uber e Shopee."
+            "A Lawletter detalha o lado jurídico dos incêndios, com dados diferentes da Brasis: na ADPF 743, Flávio Dino deu cinco dias para a União reforçar o combate ao fogo no Pará e no Maranhão com a Força Nacional e, se necessário, as Forças Armadas, e 48 horas para o Pará apontar as frentes ativas; a decisão registra que quase todas as ocorrências têm origem humana. No mesmo dia, o MPF processou a União, o estado e 28 municípios: com 22.171 focos no Pará entre outubro e 23 de novembro, pede comitê de crise em 48 horas e ao menos R$ 200 milhões de indenização, alegando que a omissão estadual não se explica por falta de dinheiro.",
+            "Em entrevista, o criminalista Rafael Dall'Amico afirma que o foro privilegiado é a menor diferença entre um político investigado e um cidadão comum; o peso real está fora dos autos, na gestão da crise pública, que ele defende sob comando único e, às vezes, com silêncio. No trabalho, o TRT-3 reconheceu vínculo de emprego de um auxiliar contratado por aplicativo de diárias, que exigia biometria facial, geolocalização e previa bloqueio; o dano moral foi reduzido de R$ 10 mil para R$ 5 mil, com responsabilidade solidária das duas empresas. Em São Paulo, o Ministério Público abriu inquérito civil sobre os R$ 19,7 milhões da decoração de Natal, contratada como fomento cultural e não por licitação.",
+            "No direito bancário, o TJGO derrubou a busca e apreensão de um carro porque o contrato previa juros capitalizados diariamente sem informar a taxa diária; o banco terá 15 dias para devolver o veículo ou pagará multa de 50% do valor financiado, mas o STJ vai pacificar o tema no Tema 1.474. A Senacon abriu monitoramento sobre a alta das passagens para Brasília na posse presidencial de 5 de janeiro, ainda sem acusação contra empresas. No resumo rápido: o STJ decidirá se a impenhorabilidade de 40 salários mínimos vale para empresas (Tema 1.484), Elton Leme foi eleito presidente do TJRJ e o gabarito do Enam sai hoje, após prova com mais de 19 mil candidatos."
           ]
         }
       ],
-      "por_que_importa": "A semana define o desenho do novo governo — a transição Durigan–Trabuco decide o timing do ajuste fiscal, e a escolha do STF e dos ministérios mede a força da coalizão no Congresso. Para quem trabalha no setor público, dois pontos são diretos: a CBS a partir de 1º de janeiro pode ser adiada pelo STF, e a decisão do TJSP reforça que municípios respondem por danos de alagamentos recorrentes sem prevenção — relevante para gestão de infraestrutura urbana. No exterior, o governo PP–Vox na Espanha pode atrapalhar o acordo UE-Mercosul justamente na semana da cúpula do bloco.\n\nSobreposições: a transição na Fazenda aparece no JOTA (bastidores e agenda fiscal) e na Brasis (perfil de Trabuco); a vaga no STF, no JOTA, na Brasis e na Folha; a Espanha, na Folha e no Update; a reforma tributária, no JOTA, na Forbes e na Lawletter; o caso Master, no JOTA e na Lawletter; o fim da 6x1, na Folha e no Update."
+      "por_que_importa": "A transição para o quarto mandato de Lula ganha forma (Alckmin na Segurança, Trabuco na Fazenda, disputa pela vaga no STF) justamente quando os dados econômicos pioram: o Caged de outubro quase zerou, a dívida bruta chegou a 83,7% do PIB e estimativas apontam um ajuste fiscal gigantesco. Isso explica a aposta em nomes ortodoxos no Banco Central e torna o PIB de amanhã um termômetro importante. Em paralelo, o Judiciário segue no centro da cena, com o caso Master e com decisões e ações sobre os incêndios no Pará, enquanto empresas correm para cumprir as novas regras da jornada antes do fim da escala 6x1, em 16 de dezembro."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
           "newsletter": "the news sports",
-          "titulo": "Palmeiras vence o Estudiantes e conquista a quarta Libertadores",
+          "titulo": "Gre-Nal na zona: o que está em jogo na última rodada",
           "paragrafos": [
-            "O Palmeiras venceu o Estudiantes por 1 a 0 em Montevidéu e conquistou a quarta Libertadores, com gol do contestado Ramón Sosa (contratado por 14 milhões de euros e titular por escolha de Abel Ferreira, que preteriu Vitor Roque). A jogada — lançamento do jovem Arthur, de 21 anos, casquinha de Arias e gol de Sosa — teria sido pedida por Abel na parada técnica. Abel se tornou o primeiro técnico a vencer três Libertadores com um clube brasileiro e pode ampliar a idolatria no dia 6, na final da Copa do Brasil contra o Grêmio.",
-            "Alison dos Santos, o Piu, foi eleito melhor atleta do mundo de 2026 pela World Athletics, superando Sebastian Sawe e Mondo Duplantis — invicto nos 400 m com barreiras, ouro no Mundial Ultimate e recorde de 45s80 na Diamond League; seu treinador, Felipe de Siqueira, foi o melhor técnico do ano.",
-            "Brasileirão: última rodada na quarta (2), às 21h30, com cinco times contra a queda (Corinthians praticamente salvo após 3 a 1 no Grêmio; risco para Grêmio, Inter, Botafogo e Mirassol). Também: 10 anos da tragédia da Chapecoense; Vila Nova de volta à Série A após 41 anos; Fortaleza sobe com Vojvoda; Lucas Pinheiro Braathen ganha mais um ouro no esqui; Seleção feminina empata com o Japão (2 a 2) no 50º jogo de Arthur Elias; Itália campeã da Copa Davis."
+            "A edição, com dados do DataFutebol, é dedicada à última rodada do Brasileirão, amanhã, com todos os jogos às 21h30. Grêmio e Internacional começam dentro da zona, com 66,4% e 88,8% de risco de queda pelo modelo da UFMG; Remo e Chapecoense já caíram, e restam duas vagas para cinco times separados por três pontos. Os jogos decisivos são Grêmio x Mirassol, Cruzeiro x Internacional, Santos x Botafogo e Remo x Corinthians. O Botafogo tem 35,2% de risco, o Mirassol 9,5% e o Corinthians praticamente nenhum. O Inter tem só 13,1% de chance de vencer o Cruzeiro, time mais em forma do campeonato, que jogará com titulares no Mineirão. O empate é o placar mais provável em Porto Alegre e salva o Mirassol; ao Botafogo, basta vencer.",
+            "O detalhe mais curioso: se o Grêmio vencer por apenas um gol, empata com o Mirassol em pontos, vitórias, saldo, gols pró e confronto direto, e a decisão vai para os cartões; o Mirassol leva vantagem por um único amarelo (96 a 95). Ou seja, o Grêmio pode ganhar e ainda cair. O Grêmio fez 30 de seus 41 pontos em casa, e o Botafogo vive o pior momento, com 8 pontos nas últimas 10 rodadas.",
+            "Nas manchetes: a Justiça de São Paulo suspendeu por 60 dias a cobrança de R$ 862,65 milhões em dívidas do Corinthians e barrou o transfer ban da CNRD; o Flamengo estuda contratar Yuri Alberto, avaliado em cerca de 20 milhões de euros; Rafael Guanaes deixa o Mirassol, e Mozart deve substituí-lo; o Santos fechou o CT até a última rodada; Lucas Moura conversa com o Monterrey; e o Atlanta Falcons anunciou Daniel Jones para disputar a vaga com Michael Penix Jr. Também: a seleção masculina de basquete venceu o México e foi à Copa do Mundo de 2027, mantendo presença em todas as edições; começa hoje a venda de ingressos da Copa do Mundo feminina de 2027, no Brasil, de 24 de junho a 25 de julho; e o Palmeiras foi campeão paulista sub-20 pela 14ª vez."
           ]
         },
         {
           "newsletter": "The Athletic FC",
-          "titulo": "Arsenal e City empatam em jogo tenso e polêmica de VAR",
+          "titulo": "Xabi Alonso sob pressão: o Chelsea rende menos que com Rosenior",
           "paragrafos": [
-            "Arsenal 2 x 2 Manchester City foi tenso: City reclamou de pênalti não dado em mão de Gyokeres no último lance (o especialista do Athletic considera que houve infração, mas o VAR só intervém em erro claro), Haaland postou imagens no Instagram e o clube prometeu queixa à PGMOL; houve ainda cabelos de Doku puxados e checagem demorada no gol de Timber. A newsletter observa que, se o City for punido nas sanções pendentes, a maior rivalidade da liga pode perder sentido.",
-            "A Premier League está mais equilibrada que outras grandes ligas (Brighton 3º, Bournemouth 5º, Brentford 6º, Leeds 7º), enquanto o Manchester United de Pochettino (19º) levou dois 4 a 0 seguidos e teve protesto de torcedores. Outros: Cherki fora por baixo empenho; Bellingham expulso por simulação e Real Madrid perde para o Alavés; Barcelona 5 x 1 Deportivo com três de Raphinha; Arsenal Women demite Renée Slegers. MLS: Miami de Messi, Nashville (recordista de pontos) e Chicago de Lewandowski eliminados; Vancouver avança. Na Championship, o \"Spygate\" rendeu provocações entre Southampton e Middlesbrough. Curiosidades: cinzas de torcedores no novo Camp Nou e Neuer perto da aposentadoria."
+            "Phil Hay abre com a crise de Xabi Alonso no Chelsea. Contratado em maio e reforçado com Morgan Rogers por 117 milhões de libras, ele viu o time cair para a metade de baixo da tabela, 13 pontos atrás do líder Arsenal, com quatro derrotas em cinco jogos. Decisões estranhas pesam, como escalar Moisés Caicedo na zaga na derrota por 3 a 2 para o Forest e manter Wesley Fofana, vaiado após uma entrevista polêmica e autor de um pênalti. Nick Miller compara: Liam Rosenior fez 17 pontos em 13 jogos; Alonso tem 16 em 12. O jogo de amanhã contra o lanterna Crystal Palace virou decisivo.",
+            "Nas notícias: um torcedor do Manchester United diz ter sido expulso de Old Trafford por uma faixa que satirizava os dirigentes Omar Berrada e Jason Wilcox; o City enviou carta à Pro Ref cobrando explicações sobre cinco lances do 2 a 2 com o Arsenal, incluindo a suposta mão de Gyökeres; a Bulgária investiga tentativa de homicídio após confronto entre torcidas de Marseille e Levski Sofia, e a UEFA mandou o Marseille jogar com portões fechados; e a EFL vai testar desafios de técnicos como alternativa ao VAR.",
+            "A edição relembra os 10 anos da tragédia da Chapecoense, com 71 mortos, em entrevista com o goleiro sobrevivente Jakson Follmann, que perdeu uma perna e guarda a camisa, as luvas e uma chuteira recuperadas dos destroços. Conta ainda como o BATE Borisov, figura frequente na Champions e dono de 13 títulos seguidos, foi rebaixado na Bielorrússia; cita o Leeds no topo do ranking da rodada, os palpites para a 13ª rodada e uma entrevista com Carlos Cuesta; e termina com um golaço de quase 40 jardas de Lizbeth Ovalle na vitória do México por 4 a 2 sobre o Haiti, que garantiu vaga na Copa feminina de 2027."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "NFL desenha os playoffs e MLB acelera contratações antes do lockout",
+          "titulo": "Panthers lideram a divisão mais fraca da NFL; MLB à beira do lockout",
           "paragrafos": [
-            "Foco nos EUA após o feriado de Ação de Graças: panorama de playoffs da NFL — praticamente classificados Bills, 49ers, Jaguars, Chiefs, Bengals, Broncos, Bears e Vikings; prováveis Steelers, Giants e Lions; vivos Rams, Panthers, Seahawks (atual campeão, só 42%), Browns, Patriots, Bucs e Texans. Deshaun Watson saiu com lesão significativa no joelho.",
-            "Na MLB, corrida de contratações antes do lockout: Padres fecham com Seiya Suzuki, Shane Bieber, Bryan Abreu e renovam com Michael King e Ty France; Imanaga vai aos Rangers (3 anos, US$ 51 mi); Arraez aos Yankees (3 anos, US$ 45 mi); Jansen aos Giants. Dança de técnicos no futebol americano universitário, Alabama cai para 13º no AP, Wizards explicam a demissão de Brian Keefe, Itália tetra seguida na Davis. Jogo da noite: Panthers x Buccaneers."
+            "Chris Branch destaca a vitória dos Panthers por 38 a 20 sobre os Buccaneers no Monday Night Football: com campanha de 6 e 5, Carolina tem 84% de chance de vencer a NFC South, divisão em que ninguém passa de 10 vitórias desde 2021. Bryce Young completou 22 de 29 passes para 304 jardas e dois touchdowns e vive sua melhor temporada. Na MLB, com o lockout previsto para esta noite, houve corrida de transações: os Rays renovaram com Drew Rasmussen por três anos e US$ 60 milhões, os Giants ouvem propostas por Rafael Devers, os Diamondbacks por Ketel Marte, e os Yankees trocaram José Caballero com os Mariners. No futebol universitário, Deion Sanders fica no Colorado, Mike Norvell virou coordenador ofensivo do Texas A&M e Colorado State afastou o técnico Jim Mora.",
+            "Entre as notícias: os campeões Knicks não devem visitar Donald Trump na Casa Branca e reagiram atacando o New York Times; a LSU diz ter perdido a confiança no comissário da SEC, que vota na quinta a expulsão da escola; e a NFL perdeu Haloti Ngata, ídolo dos Ravens, aos 42 anos, e o técnico de linha defensiva dos Broncos Jamar Cain, aos 46. Sobre Daniel Jones, o Pulse acrescenta que ele foi para o practice squad dos Falcons após o corte de Tua Tagovailoa, versão mais modesta que a do the news. Há ainda Luka Dončić nos Simpsons, a confissão do motorista que matou Johnny e Matthew Gaudreau, o All-Star da NBA em Miami em 2028, a SheBelieves Cup rebatizada e a morte de um corredor de 25 anos na Maratona da Filadélfia."
+          ]
+        },
+        {
+          "newsletter": "Opta Analyst (Stat, Viz, Quiz)",
+          "titulo": "O Manchester United pode mesmo ser rebaixado?",
+          "paragrafos": [
+            "A Opta responde com números a pergunta que antes parecia absurda. Depois do 4 a 0 para o Liverpool, o United de Mauricio Pochettino perdeu por 4 a 0 em casa para o Brentford, a primeira vez desde dezembro de 1963 que o clube sofre duas derrotas seguidas por quatro gols ou mais; Pochettino é só o segundo técnico da Premier League a perder os dois primeiros jogos por essa margem. O time sofreu ao menos dois gols em cada um dos últimos sete tempos, um recorde da competição, não manteve o gol zerado em 12 rodadas, o que não acontecia desde 1930-31, e está há 10 jogos sem vencer. O supercomputador da Opta dá 36,2% de chance de queda, e só quatro times têm risco maior.",
+            "O alento vem da tabela: em dezembro, cada time joga seis vezes, e o United tem a segunda sequência mais fácil, atrás só do Nottingham Forest. O Tottenham de Roberto De Zerbi, que venceu cinco dos últimos seis, e o Fulham têm os calendários mais duros. A seção Ask Opta mostra que Emmanuel Emegha, do Chelsea, é o único jogador da Premier League com dois ou mais chutes e 100% de aproveitamento (três chutes, três gols), e o quiz traz curiosidades como os 24 gols de Igor Thiago e os 9 pontos do Ipswich conquistados de virada."
           ]
         },
         {
           "newsletter": "The Athletic Daily",
-          "titulo": "Gol olímpico de Maddison decide vitória do Tottenham",
+          "titulo": "Domingo marcou o fim de Deshaun Watson nos Browns",
           "paragrafos": [
-            "Manchete: análise do gol olímpico de James Maddison na vitória do Tottenham sobre o Sunderland, num jogo com expulsão e dois golaços. Também: torcedor do United diz ter sido expulso de Old Trafford por faixa ironizando a diretoria; Dupont acusado de infantilidade pela África do Sul; Jarrod Bowen (West Ham) fora por até três meses; Toto Wolff critica dono da Cadillac F1 por possível venda; Musetti brilha na quarta Davis seguida da Itália; Bournemouth como time mais em forma da Europa; e mais sobre a polêmica do VAR em Arsenal x City."
+            "O destaque é a análise de Jason Lloyd: o jogo de domingo deve ter sido o último de Deshaun Watson pelo Cleveland Browns, e talvez o último da carreira. Nas manchetes, uma informação que avança sobre o The Athletic FC: o diretor de futebol do Manchester United, Jason Wilcox, deixou o clube. Também: Enzo Maresca diz que o City ainda não recebeu desculpas da Pro Ref pelas decisões contra o Arsenal; Fabian Hürzeler, do Brighton, afirma que os grandes ainda levam vantagem; o Milan contratou Markus Krösche como diretor executivo de futebol; e a EFL testará uma alternativa ao VAR.",
+            "A edição traz ainda os palpites da 13ª rodada, com Newcastle x Manchester United e Liverpool x Sunderland, um podcast sobre os lances polêmicos de Arsenal x City, uma comparação da mão de Gyökeres com outras controvérsias do VAR e o ranking da rodada, em que nenhum dos chamados seis grandes aparece entre os seis melhores e o United volta a ser o último."
           ]
         }
       ],
-      "por_que_importa": "O tetra da Libertadores consolida o Palmeiras e Abel Ferreira como referência continental e ainda pode render dobradinha no dia 6. O prêmio de Piu é um marco inédito para o atletismo brasileiro. A rodada final do Brasileirão na quarta define quem cai entre gigantes como Grêmio, Inter e Botafogo. Lá fora, a polêmica do VAR reacende o debate sobre o critério de \"erro claro\".\n\nSobreposições: Arsenal x City aparece em duas edições do Athletic (a FC aprofunda o VAR e as sanções; a Daily foca na reação do City); a Copa Davis da Itália está em três newsletters; o gol de Maddison e a eliminação do Miami de Messi aparecem tanto no Athletic quanto na tns."
+      "por_que_importa": "Amanhã à noite o Brasileirão decide quem cai, com risco real de Grêmio e Internacional serem rebaixados juntos e até a possibilidade de a vaga ser definida por um cartão amarelo. Na Inglaterra, a crise do Manchester United deixou de ser só esportiva, com a saída de Jason Wilcox e mais de um terço de chance de queda, e o Chelsea de Alonso entra em dezembro pressionado; a arbitragem e o VAR seguem em xeque. Nos EUA, o lockout da MLB congela o mercado do beisebol. Para o torcedor brasileiro, começa hoje a venda de ingressos da Copa do Mundo feminina de 2027, sediada no país."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "diar.ia — Radar de Notícias de IA",
-          "titulo": "Agentes autônomos encontram falha zero-day e obtêm controle total em 11 minutos",
+          "newsletter": "the news business",
+          "titulo": "Como a Whoop transformou 143 rejeições em US$ 10 bilhões",
           "paragrafos": [
-            "Resumo semanal de IA. Destaque: um grupo associado à China deu a agentes autônomos a ordem de obter acesso ao servidor, e eles acharam sozinhos uma falha zero-day num aplicativo aberto de imagem médica, chegando ao controle total como root em cerca de 11 minutos (segundo a Amazon Threat Intelligence). Outros: Anthropic lançou em beta o Claude Ship, que revisa, corrige e aprova pull requests; o ChatGPT passou a sugerir alertas de preço com o GPT-6.2 (planos pagos).",
-            "Lançamentos: OpenAI e Cisco com o Shirudo (bloqueio de ataques em Linux sem reiniciar); sete modelos MAI da Microsoft (o MAI Code 2 entregaria 98% do GPT-6.1 por 40% do preço); recorte de arquivos na API do Gemini; GLM-5.4 da Z.ai. Também: guia do n8n para auditar agentes, a plataforma Artex ligada a ataques à CIA e à Microsoft, usos do Claude Code para pequenos negócios, artifacts do Claude como apps no Windows e uma escala de quatro níveis de autonomia de agentes. Na semana: estreia da Anthropic na bolsa, volta de Jensen Huang à Nvidia, deepfakes na Black Friday e pesquisa em que 12,4% dos meninos admitem ter feito deepfake sexual."
+            "Única edição no marcador de Cultura, a the news business é mais voltada a negócios, mas abre com um dado do mercado editorial: o varejo de livros faturou R$ 2,38 bilhões nas primeiras 36 semanas de 2026, alta de quase 12%, e os leitores foram convidados a adivinhar o livro mais vendido do ano, com quase 179 mil exemplares, entre A Cabeça do Santo, A Hora da Estrela, A Psicologia Financeira e Verity. No fim, a edição indica o trailer do novo filme sobre a OpenAI, que retrata a demissão e a recontratação de Sam Altman.",
+            "O case do dia conta a trajetória da Whoop: criada em 2012 por Will Ahmed, então capitão do time de squash de Harvard, a pulseira que mede recuperação e sono ouviu 143 nãos de investidores e quase faliu em 2017. A virada veio em 2018, quando passou a vender o aparelho dentro de uma assinatura. Parcerias com NFL, PGA, MLB e WTA e a entrada de Cristiano Ronaldo como investidor deram visibilidade; em março de 2026, a empresa captou US$ 575 milhões com valuation de US$ 10,1 bilhões, e diz ter 2,7 milhões de assinantes. A FDA, porém, questionou a função de pressão arterial, e a novidade é uma rede social dentro do app.",
+            "Nas manchetes: um documento vazado mostra que o Google quer transformar a busca em um agente pessoal; o IFC aporta US$ 80 milhões na Porto Saúde; e a Apple fechou acordos com CNN, BBC, Washington Post e Guardian para alimentar a nova Siri, que usará o Gemini. Em notas, a Anthropic adiou o pré-treinamento de seus próximos modelos, a Ford deve encerrar a produção na Alemanha, a Amazon prepara rivais do Office com IA, a Raízen vendeu sua operação no Paraguai por US$ 60 milhões e a indústria chinesa voltou a encolher. Um relatório do Wells Fargo mostra que as franquias das grandes ligas americanas se valorizaram de 10 a 30 vezes desde 1998, acima do S&P 500."
           ]
         }
       ],
-      "por_que_importa": "O caso do zero-day mostra agentes ofensivos operando quase sem supervisão humana, ao mesmo tempo em que ferramentas como o Claude Ship automatizam a aprovação de código — o que encurta o tempo de defesa e eleva a necessidade de governança e auditoria de agentes. Conecta-se ao ataque hacker ao Porto de Santos relatado pela Folha."
+      "por_que_importa": "O marcador de Cultura trouxe apenas uma edição, de perfil mais empresarial, mas com sinais relevantes para o setor: o mercado de livros cresce perto de 12% em 2026 e a disputa entre big techs por conteúdo jornalístico, como no acordo da Apple com veículos de imprensa, mexe com quem produz informação. Vale notar que outras newsletters do dia também trouxeram cultura, como a Brasis com a Maumau Galeria e a Rádio Novelo."
     }
   ],
   "radar": [
     {
-      "assunto": "Transição na Fazenda (Durigan → Trabuco) e timing do ajuste fiscal",
+      "assunto": "Emprego formal desaba em outubro e dívida bruta chega a 83,7% do PIB",
       "secao": "Notícias",
-      "nota": "Encontro e almoço da Febraban nesta terça."
+      "nota": "Sinal mais claro até agora de que os juros altos atingiram o emprego, às vésperas do PIB do terceiro trimestre."
     },
     {
-      "assunto": "Possível adiamento da CBS no STF",
-      "secao": "Notícias",
-      "nota": "32 dias para a entrada em vigor, com OAB e confederações pressionando."
-    },
-    {
-      "assunto": "Montagem da Esplanada e indicação ao STF",
-      "secao": "Notícias",
-      "nota": "Pode sair antes da Cúpula do Mercosul, na quinta."
-    },
-    {
-      "assunto": "Palmeiras tetra da Libertadores e Abel Ferreira tricampeão",
+      "assunto": "Última rodada do Brasileirão: Grêmio e Inter lutam contra o rebaixamento",
       "secao": "Esportes",
-      "nota": "Final da Copa do Brasil no dia 6."
+      "nota": "Jogos simultâneos amanhã às 21h30 definem duas vagas de queda entre cinco clubes."
     },
     {
-      "assunto": "Direita + Vox na Espanha",
+      "assunto": "Alckmin comandará o novo Ministério da Segurança Pública",
       "secao": "Notícias",
-      "nota": "Risco ao acordo UE-Mercosul na semana da cúpula."
+      "nota": "Nova pasta com orçamento próprio pode reunir PF, PRF e Força Nacional e define a agenda de segurança do quarto mandato."
     },
     {
-      "assunto": "Última rodada do Brasileirão",
-      "secao": "Esportes",
-      "nota": "Quarta, 21h30 — Grêmio, Inter, Botafogo e Mirassol ameaçados."
-    },
-    {
-      "assunto": "Caso Master no STF",
+      "assunto": "Incêndios no Pará: STF dá prazos e MPF pede R$ 200 milhões",
       "secao": "Notícias",
-      "nota": "Impasse no recesso, prisão e repasse ao BRB."
+      "nota": "Fumaça atinge Manaus, focos explodem no Marajó e União e estado estão sob prazo judicial nesta semana."
     },
     {
-      "assunto": "Black Friday morna e stablecoin dos bancos",
+      "assunto": "Caso Master: PF indicia Vorcaro e Fachin promete definir relatoria",
       "secao": "Notícias",
-      "nota": "Consumo pulverizado e novo trilho financeiro."
+      "nota": "Indiciamento por milícia privada amplia o escândalo e pressiona o STF a resolver a relatoria ainda em 2026."
     },
     {
-      "assunto": "Piu, melhor atleta do mundo",
-      "secao": "Esportes",
-      "nota": "Feito inédito do atletismo brasileiro."
+      "assunto": "Vaga no STF: Salomão ganha força como nome de consenso",
+      "secao": "Notícias",
+      "nota": "Escolha testa a relação de Lula com Alcolumbre e com a cúpula do Supremo e afasta a indicação de uma mulher."
     },
     {
-      "assunto": "Arsenal x City e o VAR",
+      "assunto": "Fim da escala 6x1: eSocial já exige registro de jornada e folgas",
+      "secao": "Notícias",
+      "nota": "Empresas têm duas semanas para se adaptar à jornada de 42 horas, que vale a partir de 16 de dezembro."
+    },
+    {
+      "assunto": "Manchester United em crise: zona de rebaixamento e saída de Jason Wilcox",
       "secao": "Esportes",
-      "nota": "Polêmica que expõe o critério de intervenção."
+      "nota": "Opta calcula 36,2% de chance de queda para um dos maiores clubes do mundo."
+    },
+    {
+      "assunto": "Corinthians consegue suspender cobrança de R$ 862 milhões em dívidas",
+      "secao": "Esportes",
+      "nota": "Clube ganha 60 dias para negociar com credores e se livra do transfer ban por ora."
+    },
+    {
+      "assunto": "Chelsea de Xabi Alonso pressionado antes de enfrentar o lanterna Palace",
+      "secao": "Esportes",
+      "nota": "Números piores que os de Rosenior colocam o técnico sob risco já em dezembro."
+    },
+    {
+      "assunto": "MLB entra em lockout após corrida de transações",
+      "secao": "Esportes",
+      "nota": "Paralisação trava contratações e trocas até um novo acordo coletivo."
     }
   ],
   "fontes": [
     "JOTA Principal",
-    "Brasis",
+    "Brasis (Ajor)",
     "Folha de S.Paulo",
-    "Forbes Daily",
+    "Forbes Brasil (Forbes Daily)",
     "Update Diário",
     "Lawletter",
     "the news sports",
     "The Athletic FC",
     "The Athletic Pulse",
+    "Opta Analyst (Stat, Viz, Quiz)",
     "The Athletic Daily",
-    "diar.ia"
+    "the news business"
   ],
-  "aviso": "Edição de teste, montada a partir do resumo entregue pela tarefa agendada em 30/11.",
-  "audio": "audio/2026-11-30.mp3",
-  "audio_duracao": "3:15"
+  "aviso": "",
+  "audio": "audio/2026-12-01.mp3",
+  "audio_duracao": "3:53"
 }
