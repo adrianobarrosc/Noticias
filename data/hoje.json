@@ -1,103 +1,187 @@
 {
-  "data": "2026-12-06",
-  "data_extenso": "Domingo, 6 de dezembro de 2026",
-  "total_emails": 3,
-  "gerado_em": "2026-12-06T15:04:34-03:00",
+  "data": "2026-12-07",
+  "data_extenso": "Segunda-feira, 7 de dezembro de 2026",
+  "total_emails": 11,
+  "gerado_em": "2026-12-07T15:02:48-03:00",
   "manchete": {
-    "secao": "Esportes",
-    "titulo": "Georgia domina Texas e playoff universitário revela chaveamento hoje",
-    "linha_fina": "Com as finais de conferência encerradas, o comitê define os 12 times e o suspense fica na seeding e na última vaga, entre Boise State e New Mexico."
+    "secao": "Notícias",
+    "titulo": "STF forma maioria para validar Lei da Dosimetria; Bolsonaro pode ser beneficiado",
+    "linha_fina": "Placar chegou a 6 a 0 com o voto de Flávio Dino; julgamento virtual vai até 15 de dezembro e redução de penas dependerá de pedido caso a caso."
   },
   "secoes": [
     {
       "nome": "Notícias",
-      "itens": [],
-      "por_que_importa": ""
+      "itens": [
+        {
+          "newsletter": "JOTA Principal",
+          "titulo": "Governo leva ao Congresso a segunda parte do ajuste fiscal",
+          "paragrafos": [
+            "O JOTA abre a semana com a informação, confirmada pelo Ministério do Planejamento, de que o governo deve enviar ainda hoje ao Congresso a segunda etapa do plano de ajuste fiscal. O pacote combina contenção de despesas obrigatórias e aumento de receitas para frear a dívida pública, e deve reunir uma PEC, ao menos um projeto de lei e possivelmente medidas infralegais. A estimativa inicial de integrantes do governo é de R$ 50 bilhões em economia de gastos e R$ 20 bilhões em novas receitas, cerca de R$ 70 bilhões no total. Entre as ideias discutidas estão cortes em emendas, encontro de contas de precatórios e novos limites à compensação tributária; o governo garante que não haverá cortes em saúde, educação, Previdência e BPC. O futuro ministro Luiz Carlos Trabuco participou das conversas, mas ainda não montou equipe.",
+            "Em paralelo, está em elaboração um projeto próprio para tributar big techs, porque o Executivo não ficou satisfeito com o PLP 308/26 apresentado por Randolfe Rodrigues. Empresas veem a possibilidade de uma Cide, contribuição com destinação específica dos recursos. O relator do pacote na Câmara, Mauro Benevides Filho, disse não ter sido procurado sobre o tema e lembrou que já existem sete projetos sobre alíquotas para o setor.",
+            "Na política, Lula assume pessoalmente nesta semana as negociações com MDB, Republicanos, PSB e PSD para fechar a Esplanada do próximo mandato; Gilberto Kassab deve ficar com Cidades e João Campos com Ciência e Tecnologia, e União Brasil e PP também devem ter espaço. O STF formou maioria pela constitucionalidade da Lei da Dosimetria, com o relator Alexandre de Moraes classificando a escolha do Congresso como legítima e razoável; a lei pode reduzir de um terço a dois terços penas por crimes em contexto de multidão, evita a soma das penas de golpe e abolição do Estado Democrático quando no mesmo contexto e facilita a progressão de regime. Na política externa, o JOTA analisa o discurso de Lula em Montevidéu: o Brasil entrou no modo reciprocidade no Mercosul e vai negociar acordos por conta própria, a começar pelo Canadá, possivelmente fechado no primeiro trimestre de 2027.",
+            "A agenda de Brasília inclui a votação na CAE do relatório de Eduardo Braga sobre a alíquota da CBS (projetada em 11,3% pelo TCU), o início da análise da LDO na Comissão Mista de Orçamento, a leitura do parecer sobre Família e Sucessões na reforma do Código Civil, a última reunião do Copom do ano (mercado vê 95,6% de chance de manutenção da Selic em 13,75%), a diplomação de Lula e Alckmin no TSE na quinta (10) e a retomada no STF do julgamento sobre emendas impositivas estaduais."
+          ]
+        },
+        {
+          "newsletter": "Update Diário",
+          "titulo": "Pacote fiscal de R$ 80 bilhões mira isenções e emendas",
+          "paragrafos": [
+            "O Update Diário trata o pacote fiscal com números diferentes dos do JOTA: segundo Mauro Benevides Filho, a proposta soma cerca de R$ 80 bilhões por ano a partir do Orçamento de 2027. Os pilares são um corte de benefícios tributários com gatilho acionado sempre que a dívida subir, um teto anual para pagamento de precatórios (o exemplo citado é de R$ 70 bilhões) e redução de emendas parlamentares, deixando de fora Previdência, BPC, Bolsa Família, abono e seguro-desemprego. O Congresso tem cerca de duas semanas até o recesso; na semana do atraso, o Ibovespa caiu 3,56% e o dólar fechou a R$ 5,70.",
+            "Outros destaques: a Justiça de Jundiaí negou o despejo imediato da Casas Bahia, em recuperação judicial com R$ 17,3 bilhões em dívidas, de um centro de distribuição alugado por R$ 4,6 milhões mensais; a Nasdaq e a NYSE Arca passaram a negociar ações 23 horas por dia, o que faz ADRs de Petrobras, Vale e Itaú reagirem com a B3 fechada; e o YouTube deixará de remunerar, nas assinaturas Premium e Music, faixas inteiramente geradas por IA.",
+            "Em notas rápidas: a segunda parcela do 13º deve ser paga até sexta, 18 de dezembro; o Banco Central liquidou a fintech BMP, sem cobertura do FGC; os primeiros leilões de baterias contrataram R$ 20,4 bilhões em 93 projetos; Chrome e Edge exibirão alertas em sites com certificados ECDSA P-256 a partir de março de 2027, após falhas de criptografia confirmadas por OpenAI e Anthropic; o GTA 6 faturou US$ 3,79 bilhões em 24 horas; a balança comercial teve superávit de US$ 7,66 bilhões em novembro; e os EUA perderam 6 mil vagas no mês. Na quarta (9), Fed (com alta de 0,25 ponto esperada) e Copom decidem juros no mesmo dia."
+          ]
+        },
+        {
+          "newsletter": "Folha de S.Paulo (Primeira Página)",
+          "titulo": "STF tem maioria para validar dosimetria que pode reduzir pena de Bolsonaro",
+          "paragrafos": [
+            "A newsletter matinal da Folha abre com a maioria formada no Supremo pela validade da Lei da Dosimetria, que permite reduzir penas de condenados pelo 8 de Janeiro e pela trama golpista, e dá destaque a uma reportagem em vídeo sobre brigadistas do Ibama combatendo incêndios subterrâneos em Autazes (AM).",
+            "Entre os demais títulos: a PF teria omitido, em julgamento, atuação de Alexandre de Moraes favorável a Daniel Vorcaro no caso Banco Master; o governo vai comprar alimentos para estoques diante do risco de alta de preços com o El Niño; construtoras freiam lançamentos para 2027 por juros altos e falta de mão de obra; Lula fez cirurgia plástica nas pálpebras e disse estar livre de câncer de pele; Milei acusou Lula de ter abraçado responsáveis por atentados na Argentina; e uma agência da OMS classificou o fumo de maconha como possível causa de câncer.",
+            "A edição traz ainda a conquista da Copa do Brasil pelo Palmeiras, um perfil da presidente Leila Pereira de olho no Mundial, um projeto de Walter Salles sobre Sócrates, uma entrevista com autora que se infiltrou na ultraesquerda francesa, a morte de uma candidata a miss três dias após concurso e pesquisa em que 72% das mulheres aprovam o veto às bets."
+          ]
+        },
+        {
+          "newsletter": "Brasis (Ajor)",
+          "titulo": "Lei da Dosimetria no STF e os coletores de sementes na Amazônia",
+          "paragrafos": [
+            "A curadoria da Ajor complementa a cobertura da Dosimetria com um ponto que as outras newsletters não exploram: segundo o Congresso em Foco, a aplicação da lei dependerá de decisão judicial em cada caso, e há obstáculos para reduzir a pena de 27 anos e três meses de Jair Bolsonaro, já que a Primeira Turma concluiu que ele cometeu os crimes em momentos distintos, com condutas autônomas, o que impediria a não soma das penas.",
+            "A edição destaca a campanha por uma ministra negra no STF, que reuniu mais de 157 mil assinaturas e quer entregar a petição a Lula antes da escolha para a vaga de Barroso, prevista para 2027; dados da Revista Afirmativa sobre a sub-representação negra em prefeituras, governos e no Senado; e o Radar Antigênero, que contou 954 vídeos contra direitos de mulheres e pessoas LGBTQIA+ no YouTube durante a eleição de 2026, quase oito vezes o registrado em 2022.",
+            "Há ainda reportagens sobre o corte de 82,6% na verba de gestão ambiental de Maceió em meio a recorde de calor; a luta dos Xikrin da Terra Indígena Trincheira Bacajá para serem consultados sobre a mina de ouro da Belo Sun na Volta Grande do Xingu; os últimos coletores de sementes nativas de Autazes (AM); estudantes de escola técnica do Rio que criaram baixos com madeira de paletes; os 85 anos de Ana Maria Machado; e as denúncias de comida estragada e falta de água no complexo prisional de Pinheiros, em São Paulo, com 5.186 presos para 2.485 vagas."
+          ]
+        },
+        {
+          "newsletter": "Lawletter",
+          "titulo": "STJ fixa prazo único de dez anos para revisão de benefícios do INSS",
+          "paragrafos": [
+            "A Lawletter abre com a decisão da Primeira Seção do STJ, por sete votos a dois no Tema Repetitivo 1.370: o prazo para revisar benefício previdenciário é único, de dez anos contados do mês seguinte ao primeiro pagamento, e o pedido administrativo ao INSS não suspende nem reinicia a contagem. Cai a tese do dez mais dez, aplicada pela TNU e pelo TRF4. O acórdão ainda não foi publicado.",
+            "Outros temas: a comissão especial da Câmara pode votar nesta terça (8) a PEC 32/2015, cujo parecer de Mendonça Filho reduz a maioridade penal para 16 anos para todos os crimes, com cumprimento de pena em unidades separadas e necessidade de 308 votos em dois turnos no Plenário; o STF derrubou regras do Espírito Santo que limitavam ICMS reduzido a alimentos produzidos no estado; o TJSP decidiu que escola não precisa fornecer auxiliar terapêutico a aluna com autismo, só o apoio pedagógico; e a Lei 15.566/2026 proíbe, a partir de junho de 2027, a venda de mamadeiras, bicos e chupetas com bisfenol-A, com multas de R$ 2 mil a R$ 1,5 milhão.",
+            "Na pauta da semana: CAE analisa a alíquota da CBS; o STF julga o monitoramento de conversas entre presos e advogados e o afastamento de militares com HIV; a Dosimetria tem 6 a 0 com o voto de Flávio Dino no domingo, faltando Fachin, Cármen Lúcia, Fux e Mendonça; e o STJ adiou para 2027 o caso do Airbnb em condomínios. Notas rápidas tratam de indenização por ofensa homofóbica em grupo de família e da suspensão de prazos com a Caixa no TRF4."
+          ]
+        },
+        {
+          "newsletter": "Forbes Daily",
+          "titulo": "As 50 cidades com maior proximidade a serviços e empregos",
+          "paragrafos": [
+            "A Forbes Daily destaca um ranking das 50 cidades brasileiras com maior proximidade a serviços e empregos, baseado no índice IPSE do Instituto Mobilidade e Desenvolvimento Social, com dados de 2019. Também traz a cerimônia da 29ª edição do Empreendedor do Ano EY, em conteúdo patrocinado, e um estudo mostrando que a Geração Z mantém os shoppings como destino frequente.",
+            "Nas outras editorias: a trajetória de Aurelio Montes Jr. na vinícola chilena da família; entrevista com o CEO da Ânima Educação sobre IA e trabalho humano; uma startup que treina jogadores de videogame para operar tratores; e reportagem sobre a fila de jatos executivos, com carteiras de pedidos de US$ 62,9 bilhões e prazos de 18 a 26 meses. Há ainda conteúdo patrocinado sobre arquitetura biofílica em imóveis de alto padrão."
+          ]
+        },
+        {
+          "newsletter": "Forbes Money",
+          "titulo": "Geração Z gasta mais do que parece e muda estratégia dos shoppings",
+          "paragrafos": [
+            "A Forbes Money, enviada no fim da manhã, repete parte do cardápio da Forbes Daily, mas dá a manchete à Geração Z: com gasto projetado em US$ 12 trilhões até 2030, a geração mais digital não abandona as lojas físicas e exige experiências integradas entre canais, propósito e agilidade, o que reforça estratégias omnichannel e muda o planejamento dos shoppings.",
+            "Repete ainda o ranking de cidades com melhor acesso a serviços e emprego, os conteúdos patrocinados da EY e de paisagismo biofílico, e acrescenta a abertura do novo Lasai, restaurante no Rio, além da vinícola Montes e da fila para jatos privados."
+          ]
+        }
+      ],
+      "por_que_importa": "O dia concentra duas decisões que mexem com o país inteiro. O pacote fiscal define se o governo consegue sinalizar controle da dívida antes do recesso, com o mercado já estressado (dólar a R$ 5,70) e Copom e Fed decidindo juros na quarta; as estimativas ainda divergem entre R$ 70 e R$ 80 bilhões, e a taxação de big techs pode virar novo foco de disputa. A Lei da Dosimetria, praticamente confirmada pelo STF, abre uma onda de pedidos de revisão de pena de condenados pelo 8 de Janeiro, embora o caso de Bolsonaro dependa de análise específica. Para quem acompanha o Judiciário, o prazo único do STJ para revisões do INSS tem efeito imediato sobre milhares de ações."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "The Athletic Pulse",
-          "titulo": "Georgia atropela Texas e o playoff universitário revela o chaveamento hoje",
+          "newsletter": "the news sports",
+          "titulo": "Palmeiras vence o Grêmio e é pentacampeão da Copa do Brasil",
           "paragrafos": [
-            "A edição de domingo fecha o sábado de finais de conferência no futebol americano universitário. Georgia, número um, bateu Texas, número três, por 34 a 17 na SEC, num domínio claro. No ACC, Wake Forest (nº 7) venceu Miami (nº 6) por 34 a 31; Miami se complicou no último quarto com um field goal fingido que deu errado e uma gestão de relógio hesitante, mas para os autores Wake Forest é a grande história da temporada. Indiana (nº 11) bateu UCLA (nº 14) por 31 a 21 e é bicampeã do Big Ten. No American, UTSA venceu North Texas por 39 a 38 na prorrogação, na despedida do técnico Jeff Traylor, que assume Baylor; no MAC, Toledo superou Buffalo por 17 a 16 sob o técnico estreante Mike Jacobs.",
-            "O chaveamento do College Football Playoff sai hoje ao meio-dia de Nova York (14h de Brasília). O palpite do autor para os 12 classificados: Georgia, Utah, Wake Forest (que deve subir e pode ficar entre o 3º e o 5º lugar, com folga na primeira rodada ou jogo em casa), Notre Dame, Texas, Tennessee, Miami (caindo uma posição), BYU, Indiana (que pode subir até o 8º posto e receber um jogo em casa), Texas Tech, Iowa e Boise State. USC e Alabama devem ficar de fora. O suspense está na vaga das conferências menores: Boise State e New Mexico têm campanha de 11 vitórias e 2 derrotas; Boise tem vitórias melhores fora da conferência e números de força de calendário um pouco superiores, enquanto New Mexico chega em melhor fase, à frente no índice SP+ (22º contra 23º), mas nove posições atrás no FPI da ESPN. O autor escolheria New Mexico, mas aposta que o comitê manterá Boise; UTSA, também 11-2, seria a zebra.",
-            "No futebol feminino, o Canadá conquistou o título da Concacaf W ao bater a Jamaica por 3 a 1, primeiro título regional desde 2010, e chega como campeão ao sorteio da Copa do Mundo Feminina, na sexta. A newsletter lembra que o Canadá tem 3 vitórias em finais contra outros rivais e 5 derrotas em 5 contra os Estados Unidos. As americanas ficaram em terceiro, com 3 a 1 sobre o México e um gol ousado de Ashley Sanchez.",
-            "No Manchester United, Mauricio Pochettino conseguiu a vitória de que precisava depois de quatro jogos difíceis, contra o Coventry, mas a partida atrasou uma hora e meia porque torcedores em protesto bloquearam o ônibus do time; o técnico chegou a tentar negociar com eles. Outras notas: a NFL multou os Saints em 550 mil dólares porque o quarterback lesionado Tyler Shough se ajoelhou antes da lateral para ganhar tempo enquanto o reserva aquecia; Brock Purdy deve ser titular dos 49ers contra os Giants; o jornal satírico The Onion patrocina o Holiday Bowl com uma série de brincadeiras; Kate Douglass chegou a sete recordes mundiais no Mundial de piscina curta (quatro individuais e três em revezamentos); o técnico de Kansas, Bill Self, passou por um procedimento cardíaco e desfalca o time contra Missouri; o técnico dos Capitals, Spencer Carbery, foi expulso sob uma regra da NHL de um dia de idade depois que jogadores deixaram o banco para cumprimentar Tom Wilson no banco de penalidades, numa vitória por 10 a 3 sobre o Calgary; uma briga entre Manhattan e Fairfield no basquete universitário rendeu nove expulsões e seis suspensões; e o running back novato dos Seahawks Jadarian Price rompeu o ligamento cruzado num lance sem contato e está fora da temporada.",
-            "Na agenda do dia: o clássico do norte de Londres, Arsenal x Tottenham, às 13h30 de Brasília, com o líder Arsenal vindo de três empates e o rival em ascensão; o programa de seleção do playoff às 14h; e Bills x Patriots às 18h25, com Josh Allen em má fase. Entre os textos mais compartilhados da semana, a newsletter destaca como os donos da MLB arriscam a temporada de 2027 para impor um teto salarial, a saída de Jason Wilcox da diretoria de futebol do United e a recusa dos Knicks em visitar a Casa Branca."
+            "A the news sports abre com o jogaço de 6 a 5 do Betis sobre o Atlético de Madrid, com viradas sucessivas e gol da vitória aos 99 minutos. O destaque principal é a primeira final em jogo único da Copa do Brasil, no Mané Garrincha: o Palmeiras abriu o placar com Flaco López, de pênalti contestado por toque de mão de Wallace, e ampliou com Arias; o Grêmio diminuiu com Wallace aos 33 do segundo tempo, Vitor Roque foi expulso logo depois e o Palmeiras segurou a pressão para conquistar o pentacampeonato, oito dias depois da Libertadores. O título vale R$ 78 milhões (cerca de R$ 96 milhões no torneio), e a final bateu recordes de público e renda do ano. É o 13º título da era Abel Ferreira, que disse não querer pensar em despedida; na quarta, o time enfrenta o Toluca na semifinal do Intercontinental.",
+            "No Corinthians, o elenco ameaça não se reapresentar em 26 de dezembro por cerca de R$ 50 milhões em atrasos, enquanto Yuri Alberto busca rescindir na Justiça, numa conta que pode passar de R$ 200 milhões. No giro rápido: Verstappen venceu em Abu Dhabi e dedicou a vitória ao tio; Brock Purdy levou os 49ers a 11 vitórias e 1 derrota; um lutador polonês morreu após luta de boxe sem luvas; protesto de torcedores atrasou o jogo do Manchester United; River Plate goleou o Independiente por 6 a 1 com quatro gols de Ángel Correa; Lucas Pinheiro segue líder da Copa do Mundo de esqui alpino; Guto Miguel substitui João Fonseca, lesionado, na exibição contra Alcaraz; e Rafinha deixou a diretoria do São Paulo após ameaçar um jornalista. A agenda do dia tem Itália x Brasil nas quartas do Mundial Sub-17."
           ]
         },
         {
-          "newsletter": "The Athletic Weekly",
-          "titulo": "Seleção da semana: rivalidades, Copa de 2030 no streaming e o Racing Santander",
+          "newsletter": "The Athletic Daily",
+          "titulo": "Barcelona vende cadeiras VIP de 300 mil euros para pagar o Camp Nou",
           "paragrafos": [
-            "Edição recebida na tarde de sábado, 5 de dezembro. É a curadoria semanal do The Athletic, sem notícias quentes: abre com o quiz de conhecimentos esportivos da semana e um guia de presentes de fim de ano para torcedores, com itens que a própria equipe usa ou pretende dar. Traz uma lista das rivalidades mais acirradas do esporte mundial, do futebol inglês à NFL, e um perfil do árbitro americano Ismail Elfath, nascido em Casablanca, que apitou duas Copas do Mundo, ficou conhecido pelo estilo firme e se aposentou nos próprios termos.",
-            "Completam a seleção: uma apuração sobre se os heróis do futebol americano universitário realmente nunca mais pagam bebida na cidade; a disputa pelos direitos da Copa do Mundo de 2030 nos Estados Unidos, em que Netflix e Amazon aparecem como alternativas à Fox e a escolha da Fifa pode mudar a forma de assistir esporte; uma análise de por que o Racing Santander é hoje o time mais empolgante da Europa; um texto sobre Michael Caine como torcedor do Chelsea; e uma reportagem sobre a academia do Philadelphia Union, a mais produtiva do futebol americano, e a escola que a impulsiona."
+            "O resumo diário do The Athletic destaca o plano do Barcelona de vender pacotes de luxo, com cadeiras VIP a cerca de 300 mil euros, para ajudar a pagar uma reconstrução do Camp Nou que já custa 1,8 bilhão de euros. Traz ainda duas análises sobre o caso do Manchester City: o que o clube fará se perder o recurso e o que o relatório completo revela sobre figuras como Al Mubarak e Roberto Mancini.",
+            "Entre as notícias rápidas: Jordan Pickford foi multado em 90 mil libras por direção perigosa; Rory McIlroy cogita um período sabático após a Ryder Cup; um dirigente alemão revelou que Jamal Musiala teve um episódio de disfunção neurológica na Copa do Mundo; o regulador aprovou a compra de 38% do Liverpool por um consórcio liderado por Amit Bhatia; o maratonista Sabastian Sawe segue sem liberação após fratura por estresse; e St. Louis e Charlotte avançaram nos playoffs da MLS."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Pulse",
+          "titulo": "Surpresas na NFL e o último chaveamento de 12 times do futebol universitário",
+          "paragrafos": [
+            "A Pulse destaca quatro surpresas da 13ª semana da NFL: os Browns de Shedeur Sanders bateram os Bengals de Joe Burrow por 27 a 10; os Patriots de Tommy DeVito venceram os Bills por 26 a 24 e são o único time a derrotar Buffalo nesta temporada; Brock Purdy, que viajou a Nova York um dia antes do jogo após o nascimento do segundo filho, lançou quatro touchdowns nos 33 a 23 sobre os Giants; e os Chargers de Justin Herbert, com 1 vitória e 11 derrotas, foram os primeiros eliminados dos playoffs.",
+            "No futebol americano universitário, saiu o último chaveamento do playoff de 12 times, com Georgia favorita, Wake Forest surpreendentemente com folga na primeira rodada e Alabama e Ohio State fora pela primeira vez; os jogos começam em 18 de dezembro. Michigan demitiu Kyle Whittingham após temporada de 6 a 6, com Kalen DeBoer como primeiro nome para substituí-lo. Há ainda o relatório de 958 páginas sobre o Manchester City, o 1 a 1 entre Tottenham e Arsenal com golaço de Kudus, a eleição de Dusty Baker e Bruce Bochy ao Hall da Fama do beisebol, Scottie Scheffler campeão do Hero World Challenge usando três caddies, dois gols de Thomas Müller pelo Vancouver e a lesão de ligamento de Claire Hutton, da seleção americana."
+          ]
+        },
+        {
+          "newsletter": "The Athletic FC",
+          "titulo": "Relatório completo acusa dirigentes do City de mentir à comissão",
+          "paragrafos": [
+            "A edição de futebol do The Athletic é dedicada ao caos em Manchester. A versão sem tarjas da decisão sobre as mais de 100 infrações financeiras do City entre 2009 e 2018 acusa o CEO Ferran Soriano e o conselheiro Simon Pearce de desonestidade perante a comissão, aponta pagamentos por fora de quase 8,9 milhões de libras a Roberto Mancini e de 7,4 milhões a Yaya Touré, e mostra que o clube gastou cerca de 420 milhões de libras em contratações depois de receber, em julho, a versão preliminar da decisão. O dono, o xeque Mansour, foi isentado. O City nega tudo e vai recorrer.",
+            "No United, cerca de 100 torcedores, alguns encapuzados, bloquearam o ônibus do time no centro de treinamento em protesto contra os Glazer, e o jogo contra o Coventry começou com uma hora e 35 minutos de atraso; o United venceu, mas perdeu Leny Yoro lesionado logo no início. Outras notas: Pellegrino Matarazzo recusou sondagem para treinar a seleção dos EUA; Real Madrid e Mourinho querem manter Endrick, que pediu empréstimo; o Arsenal segue líder com quatro pontos de vantagem, apesar de cinco empates seguidos; a Netflix amplia sua aposta em esportes com a Copa do Mundo feminina de 2027 e a luta Joshua x Fury; a Inglaterra se classificou para o Mundial feminino; e o goleiro Leo Weinkauf marcou o gol de empate do Hannover aos 95 minutos."
           ]
         }
       ],
-      "por_que_importa": "O domingo de seleção define o mata-mata do futebol americano universitário, e as duas dúvidas reais são a posição de Wake Forest e Indiana e a última vaga entre Boise State e New Mexico. No futebol, o Canadá chega fortalecido ao sorteio da Copa Feminina de sexta, o Manchester United vive um ambiente de protesto apesar da vitória e o Arsenal põe a liderança à prova no clássico. Mais ao fundo, a ameaça de lockout na MLB e a briga pelos direitos da Copa de 2030 mostram como dinheiro e streaming estão redesenhando o calendário e o consumo de esporte."
+      "por_que_importa": "O Palmeiras consolida uma temporada histórica, com Libertadores e Copa do Brasil em oito dias e a chance de mais um título no Intercontinental, enquanto o Corinthians vive uma crise financeira que ameaça a pré-temporada. Lá fora, o relatório completo do caso City pode redefinir o equilíbrio da Premier League e servir de precedente para o controle financeiro no futebol, e a NFL entra na reta final com Bills e Bengals pressionados e 49ers como favoritos."
     },
     {
       "nome": "Cultura",
-      "itens": [
-        {
-          "newsletter": "The Update, da HSM Management",
-          "titulo": "Humana estreia apostando em longevidade com propósito e IA",
-          "paragrafos": [
-            "Edição recebida na noite de sábado, 5 de dezembro. A nº 74 da newsletter apresenta a Humana e sua plataforma Humana.ai, pré-lançadas em 3 de dezembro em São Paulo. Com o lema \"saber muda o viver\", a empresa se define como um ecossistema de conhecimento, experiências e comunidade em torno da arte do bem viver, organizado em três territórios: vitalidade, clareza e conexão. É liderada por Julie Lamac, cofundadora e CEO, e David Feffer, chairman e acionista da Suzano. O modelo terá uma frente para consumidores, com mensalidades acessíveis, eventos presenciais (o primeiro será o Festival Humana, em junho de 2027, no Ibirapuera) e uma plataforma com IA prevista para fevereiro, e outra para empresas, que inclui uma metodologia para redesenhar a colaboração entre pessoas, agentes de IA e sistemas.",
-            "Na coluna de estreia, a repórter Sandra Regina da Silva relata o debate entre o negociador William Ury e o físico Marcelo Gleiser. Gleiser lembrou que o carbono e o ferro do corpo vêm de estrelas e que a humanidade viveu 290 dos seus 300 mil anos integrada à natureza; defendeu que a IA imita a conversa humana, mas não tem experiência vivida, e que o risco de desumanização está na solidão e na busca de afeto em algoritmos. Ury comparou o momento aos anos 1930, disse que os algoritmos lucram com a raiva e sugeriu pausar e perguntar \"me diga mais\" antes de reagir; chamou a IA de espelho que amplifica nossas tendências e defendeu a colaboração como necessidade de sobrevivência, com a ideia de uma única tribo humana. Contou ainda que escutar o ex-jogador Dennis Rodman sobre os sonhos de Kim Jong-un ajudou a abrir caminho para o encontro de Singapura em 2018.",
-            "Os painéis seguiram os três temas. Em vitalidade, a médica Vania Assaly diferenciou tempo de vida de tempo de vida com saúde; o atleta paralímpico Fernando Fernandes comparou o consumo de informação a uma dieta; e Sidney Klajner, do Einstein, defendeu conversar cedo sobre o fim da vida e cultivar a saúde social. Em clareza, Ronaldo Lemos citou que o brasileiro passa em média 9 horas e 13 minutos por dia diante de telas, o segundo maior tempo do mundo, e Rodrigo Bressan alertou que habilidades não treinadas se perdem, comparando redes sociais às indústrias do açúcar e do tabaco. Em conexão, o monge Satyanatha disse que as pessoas viram listas de tarefas, Carol Romano definiu confiança como aprender a discordar sem romper o vínculo e estimou de 7 a 14 minutos de atenção contínua para algo começar a dar prazer, e o ator Marcelo Serrado contou que um desafio de deixar os celulares de lado no jantar durou só cinco minutos. A edição fecha com Ury se declarando um possibilista, nem otimista nem pessimista."
-          ]
-        }
-      ],
-      "por_que_importa": "A edição junta três debates que atravessam o cotidiano: longevidade com qualidade, excesso de telas e o lugar da IA nas relações. A entrada de um nome como David Feffer num negócio de bem-estar com braço de IA indica que o tema virou mercado, inclusive corporativo."
+      "itens": [],
+      "por_que_importa": ""
     }
   ],
   "radar": [
     {
-      "assunto": "Revelação do chaveamento do College Football Playoff",
-      "secao": "Esportes",
-      "nota": "Define o mata-mata hoje às 14h, com dúvidas na seeding e na vaga entre Boise State e New Mexico."
+      "assunto": "STF forma maioria pela Lei da Dosimetria",
+      "secao": "Notícias",
+      "nota": "Abre caminho para reduzir penas de centenas de condenados pelo 8 de Janeiro, com o caso de Bolsonaro ainda em aberto."
     },
     {
-      "assunto": "Georgia campeã da SEC e Wake Forest campeã do ACC",
-      "secao": "Esportes",
-      "nota": "Os resultados de sábado redesenham o topo do ranking que o comitê vai usar."
+      "assunto": "Segunda parte do pacote fiscal chega ao Congresso",
+      "secao": "Notícias",
+      "nota": "Entre R$ 70 e R$ 80 bilhões em medidas precisam avançar em duas semanas, com o mercado pressionado."
     },
     {
-      "assunto": "Canadá campeão da Concacaf W às vésperas do sorteio da Copa Feminina",
-      "secao": "Esportes",
-      "nota": "Primeiro título regional desde 2010 a poucos dias do sorteio de sexta."
+      "assunto": "Copom e Fed decidem juros na quarta (9)",
+      "secao": "Notícias",
+      "nota": "Manutenção da Selic em 13,75% é esperada, enquanto o Fed pode subir os juros americanos."
     },
     {
-      "assunto": "Protesto de torcedores atrasa jogo e Pochettino vence a primeira no United",
+      "assunto": "Palmeiras é pentacampeão da Copa do Brasil",
       "secao": "Esportes",
-      "nota": "Alívio no placar, mas sinal de crise de ambiente no clube."
+      "nota": "Segundo título em oito dias e 13º da era Abel, antes da semifinal do Intercontinental na quarta."
     },
     {
-      "assunto": "Arsenal x Tottenham no clássico do norte de Londres",
-      "secao": "Esportes",
-      "nota": "O líder vem de três empates e põe a ponta à prova contra o rival."
+      "assunto": "STJ fixa prazo único para revisão no INSS",
+      "secao": "Notícias",
+      "nota": "Decisão repetitiva derruba a tese do dez mais dez e afeta milhares de aposentados."
     },
     {
-      "assunto": "Kate Douglass chega a sete recordes mundiais em piscina curta",
-      "secao": "Esportes",
-      "nota": "Semana histórica antes da sessão final do Mundial."
+      "assunto": "Lula negocia ministérios com quatro partidos",
+      "secao": "Notícias",
+      "nota": "Define a base do próximo governo, com Kassab cotado para Cidades e João Campos para Ciência e Tecnologia."
     },
     {
-      "assunto": "Ameaça de lockout na MLB por teto salarial",
+      "assunto": "Relatório completo do caso Manchester City",
       "secao": "Esportes",
-      "nota": "Coloca em risco a temporada de 2027 do beisebol."
+      "nota": "Acusações de mentira contra dirigentes aumentam a pressão antes do recurso do clube."
+    },
+    {
+      "assunto": "Câmara pode votar maioridade penal aos 16 anos",
+      "secao": "Notícias",
+      "nota": "PEC na comissão especial atinge todos os crimes e pode ir ao Plenário no mesmo dia."
+    },
+    {
+      "assunto": "Crise salarial no Corinthians",
+      "secao": "Esportes",
+      "nota": "Elenco ameaça boicotar a reapresentação por cerca de R$ 50 milhões em atrasos."
     }
   ],
   "fontes": [
+    "JOTA Principal",
+    "Update Diário",
+    "Folha de S.Paulo",
+    "Brasis (Ajor)",
+    "Lawletter",
+    "Forbes Daily",
+    "Forbes Money",
+    "the news sports",
+    "The Athletic Daily",
     "The Athletic Pulse",
-    "The Athletic Weekly",
-    "The Update, da HSM Management"
+    "The Athletic FC"
   ],
-  "aviso": "Nenhuma newsletter de Notícias chegou desde a última edição.",
-  "audio": "audio/2026-12-06.mp3",
+  "aviso": "Nenhuma newsletter de Cultura chegou desde a última edição.",
+  "audio": "audio/2026-12-07.mp3",
   "audio_duracao": "4:03"
 }
