@@ -1,187 +1,318 @@
 {
-  "data": "2026-12-07",
-  "data_extenso": "Segunda-feira, 7 de dezembro de 2026",
-  "total_emails": 11,
-  "gerado_em": "2026-12-07T15:02:48-03:00",
+  "data": "2026-12-08",
+  "data_extenso": "Terça-feira, 8 de dezembro de 2026",
+  "total_emails": 22,
+  "gerado_em": "2026-12-08T15:08:17-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "STF forma maioria para validar Lei da Dosimetria; Bolsonaro pode ser beneficiado",
-    "linha_fina": "Placar chegou a 6 a 0 com o voto de Flávio Dino; julgamento virtual vai até 15 de dezembro e redução de penas dependerá de pedido caso a caso."
+    "titulo": "Pacote fiscal de Lula promete R$ 100 bilhões e divide o mercado",
+    "linha_fina": "Segunda etapa do ajuste sobe a CSLL dos bancos, cria Cide para big techs e corta emendas, mas analistas veem pouca mudança estrutural."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Superquarta: Fed deve subir juros e adiar cortes da Selic",
+          "paragrafos": [
+            "A edição do fim da manhã da Forbes Money abre com a chamada Superquarta, quando o Federal Reserve e o Copom decidem os juros no mesmo dia. A expectativa é de que o Fed eleve a taxa americana em 0,25 ponto percentual, o que, somado às incertezas fiscais no Brasil, deve levar o Banco Central a manter a Selic em 13,75%. Com isso, o mercado empurra para mais adiante o horizonte esperado para o início dos cortes de juros no país.",
+            "O segundo destaque trata do avanço da inteligência artificial nos investimentos: a consultoria Decade passou a conectar suas recomendações a ordens executadas em contas do BTG Pactual, sempre com aprovação do cliente, e já monitora R$ 25 bilhões apenas três meses depois de começar a operar.",
+            "Entre as outras notícias citadas estão uma seleção de hotéis voltados à observação do céu (astroturismo), a edição 2027 do evento DW! de design, que vai celebrar o modo brasileiro de criar, e um perfil sobre a gestão de Leila Pereira no Palmeiras. O restante da edição é conteúdo patrocinado (loja-conceito da Dell Anno em São Paulo e novo aplicativo da Ágora)."
+          ]
+        },
+        {
           "newsletter": "JOTA Principal",
-          "titulo": "Governo leva ao Congresso a segunda parte do ajuste fiscal",
+          "titulo": "Pacote fiscal promete R$ 100,4 bi, mas sem mudança estrutural",
           "paragrafos": [
-            "O JOTA abre a semana com a informação, confirmada pelo Ministério do Planejamento, de que o governo deve enviar ainda hoje ao Congresso a segunda etapa do plano de ajuste fiscal. O pacote combina contenção de despesas obrigatórias e aumento de receitas para frear a dívida pública, e deve reunir uma PEC, ao menos um projeto de lei e possivelmente medidas infralegais. A estimativa inicial de integrantes do governo é de R$ 50 bilhões em economia de gastos e R$ 20 bilhões em novas receitas, cerca de R$ 70 bilhões no total. Entre as ideias discutidas estão cortes em emendas, encontro de contas de precatórios e novos limites à compensação tributária; o governo garante que não haverá cortes em saúde, educação, Previdência e BPC. O futuro ministro Luiz Carlos Trabuco participou das conversas, mas ainda não montou equipe.",
-            "Em paralelo, está em elaboração um projeto próprio para tributar big techs, porque o Executivo não ficou satisfeito com o PLP 308/26 apresentado por Randolfe Rodrigues. Empresas veem a possibilidade de uma Cide, contribuição com destinação específica dos recursos. O relator do pacote na Câmara, Mauro Benevides Filho, disse não ter sido procurado sobre o tema e lembrou que já existem sete projetos sobre alíquotas para o setor.",
-            "Na política, Lula assume pessoalmente nesta semana as negociações com MDB, Republicanos, PSB e PSD para fechar a Esplanada do próximo mandato; Gilberto Kassab deve ficar com Cidades e João Campos com Ciência e Tecnologia, e União Brasil e PP também devem ter espaço. O STF formou maioria pela constitucionalidade da Lei da Dosimetria, com o relator Alexandre de Moraes classificando a escolha do Congresso como legítima e razoável; a lei pode reduzir de um terço a dois terços penas por crimes em contexto de multidão, evita a soma das penas de golpe e abolição do Estado Democrático quando no mesmo contexto e facilita a progressão de regime. Na política externa, o JOTA analisa o discurso de Lula em Montevidéu: o Brasil entrou no modo reciprocidade no Mercosul e vai negociar acordos por conta própria, a começar pelo Canadá, possivelmente fechado no primeiro trimestre de 2027.",
-            "A agenda de Brasília inclui a votação na CAE do relatório de Eduardo Braga sobre a alíquota da CBS (projetada em 11,3% pelo TCU), o início da análise da LDO na Comissão Mista de Orçamento, a leitura do parecer sobre Família e Sucessões na reforma do Código Civil, a última reunião do Copom do ano (mercado vê 95,6% de chance de manutenção da Selic em 13,75%), a diplomação de Lula e Alckmin no TSE na quinta (10) e a retomada no STF do julgamento sobre emendas impositivas estaduais."
+            "O JOTA Principal analisa a segunda etapa do ajuste fiscal anunciada em 7 de dezembro, com ganho estimado de R$ 100,4 bilhões em 2027. Segundo Fábio Pupo, o pacote não traz as mudanças estruturais esperadas pelo mercado de Luiz Carlos Trabuco na Fazenda: as despesas obrigatórias ficaram praticamente intocadas, o corte de R$ 17 bilhões em emendas gera ceticismo e há dúvidas sobre a medição de economias como R$ 16 bilhões contra fraudes em benefícios e R$ 15 bilhões com mais rigor em precatórios. Trabuco ainda não tem equipe própria, dividiu atenção com sua saída do Bradesco e fez acenos à esquerda, como falar em uma dívida social; Lula quer elevar o investimento de 16,8% para 20% do PIB. Medidas com a marca do novo ministro devem ficar para 2027.",
+            "No detalhe, o pacote reúne PEC, projeto de lei e decreto. A PEC cria gatilhos acionados quando a dívida bruta sobe em relação ao PIB, o que já vale para 2027; o principal limita o crescimento real das despesas a 1,8% ao ano, contra 2,5% hoje, com economia de R$ 17 bilhões segundo Bruno Moretti. Há ainda corte de 30% nas emendas (R$ 17,2 bilhões), no custeio administrativo fora de saúde e educação (R$ 4,1 bilhões) e nos fundos Partidário e Eleitoral (R$ 0,5 bilhão). Do lado da receita, a tributação de big techs deve atingir empresas com R$ 100 milhões de receita no Brasil ou R$ 3 bilhões no mundo, com alíquota de 5% sobre o faturamento local e arrecadação prevista de R$ 7 bilhões; a CSLL dos bancos sobe de 20% para 25% (R$ 5 bilhões) e as rendas rurais entram no cálculo da alta renda (R$ 6 bilhões). O relator na Câmara será Paulo Pimenta.",
+            "Na política, Marianna Holanda e Flávia Maia apontam que a direita chega a 2027 podendo depender menos da família Bolsonaro. A maioria formada no STF pela validade da Lei da Dosimetria e o arquivamento de inquéritos (fake news, declarações sobre Covid) são vistos como um esforço de distensão que esvazia bandeiras bolsonaristas. Os filhos do ex-presidente atacam aliados como Nikolas Ferreira; Flávio, que foi para os Estados Unidos após a derrota de outubro, segue investigado, e Valdemar Costa Neto viajará para conversar com ele e Eduardo.",
+            "Há ainda dois temas institucionais. Gilmar Mendes propôs que ações penais originárias sigam ao plenário do STF quando dois ou mais ministros da turma estiverem impedidos, o que afeta o caso Master na 2ª Turma: Toffoli se declarou suspeito, Nunes Marques impedido, e restariam apenas Mendonça, Fux e Gilmar. Por fim, a Anvisa retirou do diretor Daniel Pereira, investigado pela PF por suposto favorecimento em processos de insumos para canetas emagrecedoras (GLP-1), a supervisão da Quarta Diretoria, que passa ao diretor-presidente Leandro Safatle, e criou uma força-tarefa para revisar decisões anteriores."
           ]
         },
         {
-          "newsletter": "Update Diário",
-          "titulo": "Pacote fiscal de R$ 80 bilhões mira isenções e emendas",
+          "newsletter": "Don't LAI to Me #181 (Fiquem Sabendo)",
+          "titulo": "Atendimentos por vício em apostas no SUS mais que dobram",
           "paragrafos": [
-            "O Update Diário trata o pacote fiscal com números diferentes dos do JOTA: segundo Mauro Benevides Filho, a proposta soma cerca de R$ 80 bilhões por ano a partir do Orçamento de 2027. Os pilares são um corte de benefícios tributários com gatilho acionado sempre que a dívida subir, um teto anual para pagamento de precatórios (o exemplo citado é de R$ 70 bilhões) e redução de emendas parlamentares, deixando de fora Previdência, BPC, Bolsa Família, abono e seguro-desemprego. O Congresso tem cerca de duas semanas até o recesso; na semana do atraso, o Ibovespa caiu 3,56% e o dólar fechou a R$ 5,70.",
-            "Outros destaques: a Justiça de Jundiaí negou o despejo imediato da Casas Bahia, em recuperação judicial com R$ 17,3 bilhões em dívidas, de um centro de distribuição alugado por R$ 4,6 milhões mensais; a Nasdaq e a NYSE Arca passaram a negociar ações 23 horas por dia, o que faz ADRs de Petrobras, Vale e Itaú reagirem com a B3 fechada; e o YouTube deixará de remunerar, nas assinaturas Premium e Music, faixas inteiramente geradas por IA.",
-            "Em notas rápidas: a segunda parcela do 13º deve ser paga até sexta, 18 de dezembro; o Banco Central liquidou a fintech BMP, sem cobertura do FGC; os primeiros leilões de baterias contrataram R$ 20,4 bilhões em 93 projetos; Chrome e Edge exibirão alertas em sites com certificados ECDSA P-256 a partir de março de 2027, após falhas de criptografia confirmadas por OpenAI e Anthropic; o GTA 6 faturou US$ 3,79 bilhões em 24 horas; a balança comercial teve superávit de US$ 7,66 bilhões em novembro; e os EUA perderam 6 mil vagas no mês. Na quarta (9), Fed (com alta de 0,25 ponto esperada) e Copom decidem juros no mesmo dia."
-          ]
-        },
-        {
-          "newsletter": "Folha de S.Paulo (Primeira Página)",
-          "titulo": "STF tem maioria para validar dosimetria que pode reduzir pena de Bolsonaro",
-          "paragrafos": [
-            "A newsletter matinal da Folha abre com a maioria formada no Supremo pela validade da Lei da Dosimetria, que permite reduzir penas de condenados pelo 8 de Janeiro e pela trama golpista, e dá destaque a uma reportagem em vídeo sobre brigadistas do Ibama combatendo incêndios subterrâneos em Autazes (AM).",
-            "Entre os demais títulos: a PF teria omitido, em julgamento, atuação de Alexandre de Moraes favorável a Daniel Vorcaro no caso Banco Master; o governo vai comprar alimentos para estoques diante do risco de alta de preços com o El Niño; construtoras freiam lançamentos para 2027 por juros altos e falta de mão de obra; Lula fez cirurgia plástica nas pálpebras e disse estar livre de câncer de pele; Milei acusou Lula de ter abraçado responsáveis por atentados na Argentina; e uma agência da OMS classificou o fumo de maconha como possível causa de câncer.",
-            "A edição traz ainda a conquista da Copa do Brasil pelo Palmeiras, um perfil da presidente Leila Pereira de olho no Mundial, um projeto de Walter Salles sobre Sócrates, uma entrevista com autora que se infiltrou na ultraesquerda francesa, a morte de uma candidata a miss três dias após concurso e pesquisa em que 72% das mulheres aprovam o veto às bets."
+            "A edição quinzenal da Fiquem Sabendo, produzida com base na Lei de Acesso à Informação, traz dois conjuntos de dados. O primeiro são três notas técnicas do Ministério da Justiça sobre a elaboração do ECA Digital (Lei 15.211/2025), incluindo uma com pedidos de alteração feitos pelo setor regulado e pela Polícia Federal. A agência também publicou os recursos que precisou apresentar para obter os documentos. O tema dialoga com o projeto de lei das big techs, aprovado na Câmara por substitutivo e agora no Senado, que dá ao Cade poder de fiscalizar as plataformas digitais.",
+            "O segundo destaque é um relatório sobre atendimentos no SUS por jogo patológico, em meio ao debate sobre a MP 1.394/2026, que proíbe as bets e vale até março. Entre janeiro e outubro de 2026, a atenção primária registrou 8.615 atendimentos (alta de 119%); os CAPS somaram 6.746 entre janeiro e agosto (alta de 142%); e as internações dobraram, de 60 para 120 no período de janeiro a julho. A agência ressalva que parte do aumento reflete mais serviços usando esses códigos e que os dados não separam apostas online de outros jogos. São Paulo lidera em internações por habitante, Alagoas na atenção primária e Paraíba nos CAPS; homens são 57% dos pacientes dos CAPS e 63% das internações. Edições anteriores mostraram que só 1% da tributação das bets foi ao Fundo Nacional de Saúde.",
+            "Na seção de repercussão, a newsletter cita uma coluna na Folha cobrando mais participação social no quarto mandato de Lula e uma reportagem da Agência Pública que usou a ferramenta Agenda Transparente para reconstruir o lobby da Palantir, cuja tecnologia passou a ser usada em projeto-piloto na AGU. A equipe também se reuniu com Geraldo Alckmin e os ministros Bruno Moretti e Dario Durigan sobre o combate aos supersalários, e a LAI completou 15 anos em novembro."
           ]
         },
         {
           "newsletter": "Brasis (Ajor)",
-          "titulo": "Lei da Dosimetria no STF e os coletores de sementes na Amazônia",
+          "titulo": "Pacote fiscal e seca que atinge todo o Amazonas",
           "paragrafos": [
-            "A curadoria da Ajor complementa a cobertura da Dosimetria com um ponto que as outras newsletters não exploram: segundo o Congresso em Foco, a aplicação da lei dependerá de decisão judicial em cada caso, e há obstáculos para reduzir a pena de 27 anos e três meses de Jair Bolsonaro, já que a Primeira Turma concluiu que ele cometeu os crimes em momentos distintos, com condutas autônomas, o que impediria a não soma das penas.",
-            "A edição destaca a campanha por uma ministra negra no STF, que reuniu mais de 157 mil assinaturas e quer entregar a petição a Lula antes da escolha para a vaga de Barroso, prevista para 2027; dados da Revista Afirmativa sobre a sub-representação negra em prefeituras, governos e no Senado; e o Radar Antigênero, que contou 954 vídeos contra direitos de mulheres e pessoas LGBTQIA+ no YouTube durante a eleição de 2026, quase oito vezes o registrado em 2022.",
-            "Há ainda reportagens sobre o corte de 82,6% na verba de gestão ambiental de Maceió em meio a recorde de calor; a luta dos Xikrin da Terra Indígena Trincheira Bacajá para serem consultados sobre a mina de ouro da Belo Sun na Volta Grande do Xingu; os últimos coletores de sementes nativas de Autazes (AM); estudantes de escola técnica do Rio que criaram baixos com madeira de paletes; os 85 anos de Ana Maria Machado; e as denúncias de comida estragada e falta de água no complexo prisional de Pinheiros, em São Paulo, com 5.186 presos para 2.485 vagas."
+            "A Brasis, curadoria de veículos digitais associados à Ajor, abre com o pacote fiscal: corte de 30% nas emendas sempre que a dívida subir em relação ao PIB e limite de 1,8% acima da inflação para o crescimento das despesas, com impacto de cerca de R$ 100 bilhões em 2027. O texto destaca uma contradição: o corte nas emendas renderia R$ 17,2 bilhões num momento em que o Congresso discute ampliar em pelo menos R$ 7,8 bilhões a verba para elas. A nova Cide sobre grandes plataformas digitais deve render R$ 7 bilhões em 2027, quase um terço dos R$ 22 bilhões em novas receitas, e R$ 29,6 bilhões até 2030. Um pesquisador da Unifesp, ouvido pela Agência Pública, defende que o projeto das big techs coloca as plataformas nas regras do jogo.",
+            "O outro destaque é a estiagem no Amazonas, que atinge 170.233 famílias e todos os 62 municípios do estado: 55 estão em emergência, entre eles Coari, Tefé e Parintins, e sete em alerta, incluindo Manaus. A seca dificulta o transporte de alimentos e o acesso de ribeirinhos à escola e à saúde, e o El Niño pode atrasar as chuvas. O Lago Coari baixou 10,98 metros entre julho e outubro; na seca de 2023, foram contadas ali 75 carcaças de botos.",
+            "Entre as outras histórias: a origem geológica das Cataratas do Iguaçu, que nasceram 21 km rio abaixo de onde estão hoje; o projeto Sertão Vivo, que prevê R$ 150,2 milhões para levar água a 38 mil famílias do semiárido sergipano, mas cujo dinheiro ainda não chegou (o BNDES marcou o início dos trâmites para 19 de dezembro); o Museu Indígena Kanindé, no Ceará, criado em 1995; uma entrevista com o pianista Francisco Pellegrini sobre música e atenção; e a 18ª Marcha dos Imigrantes, em São Paulo, que pediu direito de voto para estrangeiros residentes."
+          ]
+        },
+        {
+          "newsletter": "Folha de S.Paulo – Primeira Página",
+          "titulo": "Pacote de Lula aumenta tributos e trava gastos",
+          "paragrafos": [
+            "A newsletter matinal da Folha destaca a segunda fase do pacote fiscal, que combina aumento de tributos e trava de gastos. Pelas contas do jornal, as propostas devem gerar economia de até R$ 78 bilhões em 2027 e arrecadação adicional de R$ 22 bilhões. Trabuco afirmou que as medidas não são uma bala de prata, e a edição traz um explicativo sobre a segunda fase do ajuste.",
+            "Outras manchetes: uma decisão do STF elevou o salário de metade dos juízes federais; Valdemar Costa Neto viaja aos Estados Unidos para encontrar Eduardo Bolsonaro em meio a um racha no PL; Gilmar Mendes disse não achar necessário escolher uma mulher para o STF; o setor de seguros virou protagonista em fusões e aquisições; e, sob o chamado efeito Trabuco, o BC deve terminar 2026 com a Selic parada em 13,75%.",
+            "No mundo, o comércio de armas bateu recorde num cenário de guerras, e o Pará registrou em seis dias quase um terço das queimadas de todo o dezembro de 2025. A edição traz ainda reportagem em vídeo sobre um movimento neofascista italiano que mobiliza descendentes no Brasil, surfistas brasileiros com grande chance de levar o nono título mundial no Havaí, o Globo de Ouro sem filmes brasileiros entre os estrangeiros, a morte do último code talker indígena da Segunda Guerra, novas imagens do telescópio Roman e entidades judaicas que querem falar com Janja sobre Roger Waters na posse de Lula."
+          ]
+        },
+        {
+          "newsletter": "Forbes Daily (Forbes Brasil)",
+          "titulo": "Leila Pereira e as lições de gestão no futebol",
+          "paragrafos": [
+            "A Forbes Daily traz como destaque um perfil de Leila Pereira, presidente do Palmeiras, sobre como ela rompeu o ambiente predominantemente masculino dos dirigentes de futebol no Brasil e quais lições de gestão sua trajetória oferece.",
+            "Na área de finanças, o CEO da Mastercard no Brasil, Marcelo Tangione, explicou em entrevista a estratégia para eliminar as senhas nos pagamentos online até 2030 e apontou um mercado potencial de R$ 15 trilhões em transações corporativas no país. No setor imobiliário, a newsletter mostra que só três ações sobem na bolsa em 2026, JHSF, Adolpho Lindenberg e Rossi, enquanto outras 21 empresas do ramo acumulam perdas por causa dos juros altos e do crédito caro.",
+            "Completam a edição uma startup de US$ 500 milhões que promete automatizar processos empresariais usando menos IA, um perfil de Luana Lopes Lara, cofundadora da Kalshi, apontada entre as mulheres mais poderosas do mundo, e a nomeação de um novo diretor de IA e digital da AstraZeneca no Brasil. Há também conteúdo patrocinado da Dell Anno e da Ágora."
+          ]
+        },
+        {
+          "newsletter": "Update Diário",
+          "titulo": "Pacote fiscal mira bancos, agro e big techs; Bolsa cai",
+          "paragrafos": [
+            "O Update Diário resume o pacote fiscal com efeito estimado de R$ 100,4 bilhões em 2027, dos quais R$ 22 bilhões viriam de novos impostos. A justificativa é a dívida bruta, que chegou a 83,7% do PIB em outubro. Os bancos terão a CSLL elevada de 20% para 25% (R$ 5 bilhões), produtores rurais com renda acima de R$ 600 mil por ano passam a entrar no IR mínimo de até 10%, as big techs pagarão nova Cide (R$ 7 bilhões), e emendas e fundos partidário e eleitoral sofrem corte de 30%. O mercado reagiu mal: o Ibovespa caiu 0,83%, com bancos entre as maiores quedas, e analistas avaliam que mais de R$ 50 bilhões dependem de medidas difíceis de executar. Ainda não se sabe a alíquota da Cide nem quais títulos isentos serão taxados.",
+            "O Boletim Focus cortou pela oitava semana seguida a projeção de crescimento do PIB de 2027, de 0,90% para 0,71%, e elevou a inflação esperada de 5,19% para 5,32%, acima do teto da meta. A aposta é de Selic mantida em 13,75% nesta quarta e de 13% no fim de 2027. Na agenda, o Fed decide os juros às 16h de quarta (9) e o Copom a partir das 18h30; na sexta (11), o IBGE divulga o IPCA e o INPC de novembro, que define o reajuste do salário mínimo.",
+            "Nos negócios, a Nadir relança os pratos Duralex marrom em edição limitada para o Natal (receita de R$ 1,47 bilhão em 2025); a Renner lançou a Rê, assistente de IA que monta looks a partir de uma foto; e o Grupo Nomura, franqueado da Adidas, usou IA para transferir estoque entre lojas e prevê faturar até R$ 460 milhões em 2026. Em notas rápidas: 12 capitais têm feriado hoje; o Mubadala subiu para R$ 8 por ação a oferta pela Kepler Weber; o Motorola Signature 27 chega por R$ 10.999; os anúncios no ChatGPT já rodam a US$ 3 bilhões por ano; a Blue Origin captou US$ 10 bilhões e vale US$ 140 bilhões; a Justiça cobrou do ONS prazos para ligar o data center do TikTok no Ceará; e empresas estrangeiras passaram a exigir arbitragem internacional para investir no Brasil."
           ]
         },
         {
           "newsletter": "Lawletter",
-          "titulo": "STJ fixa prazo único de dez anos para revisão de benefícios do INSS",
+          "titulo": "OAB vai ao STF contra citações feitas por cartórios em Rondônia",
           "paragrafos": [
-            "A Lawletter abre com a decisão da Primeira Seção do STJ, por sete votos a dois no Tema Repetitivo 1.370: o prazo para revisar benefício previdenciário é único, de dez anos contados do mês seguinte ao primeiro pagamento, e o pedido administrativo ao INSS não suspende nem reinicia a contagem. Cai a tese do dez mais dez, aplicada pela TNU e pelo TRF4. O acórdão ainda não foi publicado.",
-            "Outros temas: a comissão especial da Câmara pode votar nesta terça (8) a PEC 32/2015, cujo parecer de Mendonça Filho reduz a maioridade penal para 16 anos para todos os crimes, com cumprimento de pena em unidades separadas e necessidade de 308 votos em dois turnos no Plenário; o STF derrubou regras do Espírito Santo que limitavam ICMS reduzido a alimentos produzidos no estado; o TJSP decidiu que escola não precisa fornecer auxiliar terapêutico a aluna com autismo, só o apoio pedagógico; e a Lei 15.566/2026 proíbe, a partir de junho de 2027, a venda de mamadeiras, bicos e chupetas com bisfenol-A, com multas de R$ 2 mil a R$ 1,5 milhão.",
-            "Na pauta da semana: CAE analisa a alíquota da CBS; o STF julga o monitoramento de conversas entre presos e advogados e o afastamento de militares com HIV; a Dosimetria tem 6 a 0 com o voto de Flávio Dino no domingo, faltando Fachin, Cármen Lúcia, Fux e Mendonça; e o STJ adiou para 2027 o caso do Airbnb em condomínios. Notas rápidas tratam de indenização por ofensa homofóbica em grupo de família e da suspensão de prazos com a Caixa no TRF4."
+            "A Lawletter abre com a decisão unânime do Conselho Pleno da OAB, em 7 de dezembro, de entrar na ADI 7.681, que contesta lei complementar de Rondônia que permite aos cartórios cumprir citações e intimações. Para a relatora, a lei pode ter invadido competência privativa da União sobre processo e registros públicos, além de criar riscos à validade dos atos e encarecer o acesso à Justiça. Outro destaque: o TRF4 manteve sentença que obriga União, Rio Grande do Sul e Sapiranga a reduzir a fila de cirurgias do hospital local, limitando a espera a 360 dias; passado esse prazo, os entes pagam o procedimento na rede privada.",
+            "Na esfera trabalhista, o TRT-MG manteve pensão vitalícia de 50% da remuneração e indenização à viúva de um operador de frigorífico que perdeu três dedos em acidente e morreu meses depois, aplicando responsabilidade objetiva e a ideia de concausa; o TST negou os agravos. No penal, o TJSP manteve a condenação por injúria racial e tentativa de homicídio de um homem que tentou esfaquear um passageiro no metrô, que foi protegido por um tablet; a pena ficou em sete anos, quatro meses e 20 dias. A edição atualiza ainda o placar da Lei da Dosimetria no STF: 6 a 0 pela validade, com julgamento virtual até 15 de dezembro.",
+            "No campo ambiental, o TJSC derrubou lei de Laguna que classificava capivaras e biguás como fauna nociva. Em tributário, um artigo explica que o armador de pesca pessoa física passou a ser tratado como produtor rural no IBS e na CBS, ficando fora da cobrança se faturar menos de R$ 3,6 milhões por ano. Nas notas rápidas: o MP do Rio pede R$ 2,15 milhões da escola Acadêmicos de Niterói por discriminação religiosa; cartas enviadas ao STF viraram 925 habeas corpus em 2025; a Controladoria de São Paulo afastou os responsáveis pelos contratos da decoração de Natal; e o Juizado do Torcedor do TJDFT fez cinco audiências durante a final da Copa do Brasil entre Grêmio e Palmeiras."
           ]
         },
         {
-          "newsletter": "Forbes Daily",
-          "titulo": "As 50 cidades com maior proximidade a serviços e empregos",
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Zuckerberg ultrapassa Sergey Brin e é o 4º mais rico",
           "paragrafos": [
-            "A Forbes Daily destaca um ranking das 50 cidades brasileiras com maior proximidade a serviços e empregos, baseado no índice IPSE do Instituto Mobilidade e Desenvolvimento Social, com dados de 2019. Também traz a cerimônia da 29ª edição do Empreendedor do Ano EY, em conteúdo patrocinado, e um estudo mostrando que a Geração Z mantém os shoppings como destino frequente.",
-            "Nas outras editorias: a trajetória de Aurelio Montes Jr. na vinícola chilena da família; entrevista com o CEO da Ânima Educação sobre IA e trabalho humano; uma startup que treina jogadores de videogame para operar tratores; e reportagem sobre a fila de jatos executivos, com carteiras de pedidos de US$ 62,9 bilhões e prazos de 18 a 26 meses. Há ainda conteúdo patrocinado sobre arquitetura biofílica em imóveis de alto padrão."
+            "Edição recebida no fim da tarde de segunda, 7 de dezembro. A Forbes Money destaca que Mark Zuckerberg passou Sergey Brin e se tornou a quarta pessoa mais rica do mundo: ganhou US$ 8,7 bilhões (alta de 4,02%) na segunda e chegou a cerca de US$ 223,7 bilhões. No sentido oposto, Elon Musk perdeu US$ 31,3 bilhões (queda de 3,64%), mas segue com fortuna estimada em US$ 827,7 bilhões.",
+            "Na economia brasileira, a newsletter informa que o economista Felipe Salto, sócio da Warren Investimentos e ex-diretor da Instituição Fiscal Independente do Senado, deve integrar a equipe de transição de Luiz Carlos Trabuco na Fazenda. Também resume o pacote fiscal de Lula, cujo pilar central é limitar a menos de 2% o crescimento real dos gastos quando a dívida subir, além de mudanças tributárias, corte de despesas administrativas e redução de emendas.",
+            "Entre as outras notícias: por que o governo dos Estados Unidos pode voltar a paralisar atividades; a Gol deve manter a capacidade estável no início de 2027, depois de crescer mais devagar em 2026; e a Tractebel nomeou Luciana Nabarrete CEO para Brasil, Chile e Canadá. Os conteúdos patrocinados tratam de arquitetura biofílica (VGLM) e do prêmio Empreendedor do Ano da EY."
           ]
         },
         {
-          "newsletter": "Forbes Money",
-          "titulo": "Geração Z gasta mais do que parece e muda estratégia dos shoppings",
+          "newsletter": "JOTA Últimas Notícias",
+          "titulo": "Reforma tributária muda a conta das holdings imobiliárias",
           "paragrafos": [
-            "A Forbes Money, enviada no fim da manhã, repete parte do cardápio da Forbes Daily, mas dá a manchete à Geração Z: com gasto projetado em US$ 12 trilhões até 2030, a geração mais digital não abandona as lojas físicas e exige experiências integradas entre canais, propósito e agilidade, o que reforça estratégias omnichannel e muda o planejamento dos shoppings.",
-            "Repete ainda o ranking de cidades com melhor acesso a serviços e emprego, os conteúdos patrocinados da EY e de paisagismo biofílico, e acrescenta a abertura do novo Lasai, restaurante no Rio, além da vinícola Montes e da fila para jatos privados."
+            "Edição recebida no fim da tarde de segunda, 7 de dezembro. O destaque do JOTA Últimas Notícias são os efeitos da reforma tributária sobre as holdings imobiliárias e o setor de locação: a análise deve considerar patrimônio, operações, aproveitamento de créditos e a necessidade de distribuir lucros. A edição também registra que a CNT pediu ao STF mais prazo para que as concessões de transporte adotem a escala 5x2, após o fim da 6x1, e que o STF formou maioria, com o voto de Flávio Dino, a favor da Lei da Dosimetria, que alivia penas dos condenados pelo 8 de janeiro.",
+            "Outras decisões: o STF barrou o pagamento fora do teto de indenização de transporte a juízes e promotores do Rio de Janeiro, confirmou liminar contra a exigência de informar a velocidade da internet na fatura e derrubou o adicional de 1% de ICMS em Sergipe; o STJ autorizou tributação menor sobre obras de concessionárias de energia; o Banco Central enxugou as normas para infraestruturas do mercado financeiro; a maioria do TSE votou por aprovar sem ressalvas as contas de campanha de Lula e Alckmin; e uma pesquisa mostrou que impostos altos e acesso fácil levam brasileiros ao mercado ilegal.",
+            "A seção de opinião reúne artigos sobre a volta do protecionismo, o desafio de Alckmin no novo ministério da Segurança Pública, a PEC da Segurança, aposentadoria e poupança, compliance a partir dos casos Theranos, Nvidia e Master, governança de estatais e agências reguladoras, decisões automatizadas por IA, a atuação da ANPD no caso Discord, financiamento climático, influenciadores financeiros e mineração."
           ]
         }
       ],
-      "por_que_importa": "O dia concentra duas decisões que mexem com o país inteiro. O pacote fiscal define se o governo consegue sinalizar controle da dívida antes do recesso, com o mercado já estressado (dólar a R$ 5,70) e Copom e Fed decidindo juros na quarta; as estimativas ainda divergem entre R$ 70 e R$ 80 bilhões, e a taxação de big techs pode virar novo foco de disputa. A Lei da Dosimetria, praticamente confirmada pelo STF, abre uma onda de pedidos de revisão de pena de condenados pelo 8 de Janeiro, embora o caso de Bolsonaro dependa de análise específica. Para quem acompanha o Judiciário, o prazo único do STJ para revisões do INSS tem efeito imediato sobre milhares de ações."
+      "por_que_importa": "O pacote fiscal domina a seção e é o tema com maior efeito prático: se aprovado, mexe no crédito bancário, na tributação de produtores rurais ricos, de títulos isentos e de big techs, e muda a dinâmica das emendas no Congresso, num momento de dívida em 83,7% do PIB. A reação negativa do mercado, a revisão para baixo do crescimento de 2027 e a expectativa de Selic parada em 13,75% na Superquarta mostram que a credibilidade da transição para Trabuco ainda está em jogo. No campo político e jurídico, a maioria do STF pela Lei da Dosimetria e o impasse de quórum no caso Master redesenham o ambiente institucional para 2027. Já a seca que atinge todo o Amazonas e a explosão de atendimentos por vício em apostas no SUS lembram custos sociais que pressionam o orçamento e a agenda regulatória."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "the news sports",
-          "titulo": "Palmeiras vence o Grêmio e é pentacampeão da Copa do Brasil",
+          "newsletter": "Sport Insider",
+          "titulo": "Decisão completa expõe como o City forjou receitas e enganou a liga",
           "paragrafos": [
-            "A the news sports abre com o jogaço de 6 a 5 do Betis sobre o Atlético de Madrid, com viradas sucessivas e gol da vitória aos 99 minutos. O destaque principal é a primeira final em jogo único da Copa do Brasil, no Mané Garrincha: o Palmeiras abriu o placar com Flaco López, de pênalti contestado por toque de mão de Wallace, e ampliou com Arias; o Grêmio diminuiu com Wallace aos 33 do segundo tempo, Vitor Roque foi expulso logo depois e o Palmeiras segurou a pressão para conquistar o pentacampeonato, oito dias depois da Libertadores. O título vale R$ 78 milhões (cerca de R$ 96 milhões no torneio), e a final bateu recordes de público e renda do ano. É o 13º título da era Abel Ferreira, que disse não querer pensar em despedida; na quarta, o time enfrenta o Toluca na semifinal do Intercontinental.",
-            "No Corinthians, o elenco ameaça não se reapresentar em 26 de dezembro por cerca de R$ 50 milhões em atrasos, enquanto Yuri Alberto busca rescindir na Justiça, numa conta que pode passar de R$ 200 milhões. No giro rápido: Verstappen venceu em Abu Dhabi e dedicou a vitória ao tio; Brock Purdy levou os 49ers a 11 vitórias e 1 derrota; um lutador polonês morreu após luta de boxe sem luvas; protesto de torcedores atrasou o jogo do Manchester United; River Plate goleou o Independiente por 6 a 1 com quatro gols de Ángel Correa; Lucas Pinheiro segue líder da Copa do Mundo de esqui alpino; Guto Miguel substitui João Fonseca, lesionado, na exibição contra Alcaraz; e Rafinha deixou a diretoria do São Paulo após ameaçar um jornalista. A agenda do dia tem Itália x Brasil nas quartas do Mundial Sub-17."
+            "A edição número 149 do Sport Insider abre com a decisão completa da comissão independente sobre o Manchester City, publicada pela Premier League no domingo (6): são 958 páginas e 37 apêndices, assinadas em 18 de setembro por Graeme McPherson, Raj Parker e David Stern. O veredito de setembro já apontava o clube culpado em 114 das 115 acusações; o que aparece agora é quem fez o quê. Um caso ilustrativo: em 2013, a demissão de Roberto Mancini gerou uma dívida de 20 milhões de libras e deixou o clube 9,9 milhões abaixo do exigido pelo fair play financeiro da Uefa. Em cinco dias, sem consultar patrocinadores, o City redigiu aditivos que somavam 9,5 milhões de libras em patrocínios de Abu Dhabi, incluindo 4 milhões por uma turnê nos EUA que já tinha ocorrido; os contratos foram assinados meses depois com datas retroativas de abril. O conselheiro Simon Pearce respondeu ao diretor financeiro Jorge Chumillas que o clube podia fazer o que quisesse; alegou depois que era sarcasmo, mas a comissão não aceitou e concluiu que a defesa do City foi inventada depois dos fatos.",
+            "Na seção de mercado, a newsletter conta que a Fifa usou a CCXP (3 a 6 de dezembro) para apresentar Zanara, uma arara, mascote da Copa do Mundo Feminina de 2027, no Brasil, ao lado de Marta, em painel da Globo que também promoveu a cinebiografia da jogadora. A estratégia mira as gerações Z e Alfa, e a agenda segue com o sorteio dos grupos, o lançamento da bola oficial e o álbum de figurinhas.",
+            "Outro destaque é a estreia da CloudWalk, dona da InfinitePay, no peito da camisa do Palmeiras na final da Copa do Brasil, divulgando não as maquininhas, mas o Pierre, agente de IA de finanças pessoais. O contrato de três anos substitui a Sportingbet, que saiu após a proibição das apostas online no Brasil; a casa de apostas pagava R$ 100 milhões fixos por ano, podendo chegar a R$ 170 milhões com bônus. Segundo apuração da newsletter, o fixo da CloudWalk é parecido, mas o variável não alcança o teto anterior.",
+            "Por fim, a liga francesa (LFP) adiou mais uma vez, na segunda (7), a escolha da emissora da Ligue 1 de 2027 a 2032. As primeiras ofertas ficaram abaixo do mínimo de 300 milhões de euros por temporada: a Disney+ ofereceu 250 milhões e subiu para 280 milhões, e a beIN ofereceu 218 milhões e depois fez proposta significativamente mais alta. A disputa virou negociação direta, com pagamentos escalonados, garantia equivalente a uma temporada bloqueada em conta, sublicenciamento e parte atrelada a assinantes. Canal+ e RMC Sport ficaram de fora. A edição traz ainda vagas de emprego no setor, de Minas Tênis Clube, Cuiabá, Grupo Dass e Federação Mexicana."
           ]
         },
         {
           "newsletter": "The Athletic Daily",
-          "titulo": "Barcelona vende cadeiras VIP de 300 mil euros para pagar o Camp Nou",
+          "titulo": "Arsenal explica finanças: renovações, demissões e empréstimo dos Kroenke",
           "paragrafos": [
-            "O resumo diário do The Athletic destaca o plano do Barcelona de vender pacotes de luxo, com cadeiras VIP a cerca de 300 mil euros, para ajudar a pagar uma reconstrução do Camp Nou que já custa 1,8 bilhão de euros. Traz ainda duas análises sobre o caso do Manchester City: o que o clube fará se perder o recurso e o que o relatório completo revela sobre figuras como Al Mubarak e Roberto Mancini.",
-            "Entre as notícias rápidas: Jordan Pickford foi multado em 90 mil libras por direção perigosa; Rory McIlroy cogita um período sabático após a Ryder Cup; um dirigente alemão revelou que Jamal Musiala teve um episódio de disfunção neurológica na Copa do Mundo; o regulador aprovou a compra de 38% do Liverpool por um consórcio liderado por Amit Bhatia; o maratonista Sabastian Sawe segue sem liberação após fratura por estresse; e St. Louis e Charlotte avançaram nos playoffs da MLS."
+            "A edição diária do The Athletic tem como manchete uma análise das finanças do Arsenal: o retorno do clube à elite europeia levou anos e custou caro, com novos contratos, cortes de funcionários e um empréstimo da família Kroenke, dona do clube. No mesmo dia, Declan Rice assinou contrato de cinco anos e virou o jogador mais bem pago do elenco.",
+            "O caso Manchester City também aparece em dois textos: um perfil de Simon Pearce, apontado como o arquiteto dos pagamentos fictícios do clube, e uma análise sobre se o novo regulador independente do futebol inglês terá força para afastar dirigentes ou até forçar a venda do clube. Há ainda um perfil de Amit Bhatia, novo homem forte do Liverpool após a entrada do consórcio de investidores, e um texto que defende que Barcelona e Real Madrid ainda exercem uma atração que a Premier League não iguala.",
+            "Entre as notas rápidas: Lionel Messi disse que perdeu a alegria de jogar e vai decidir o futuro ano a ano; Draymond Green comentou a antiga briga com Jordan Poole e reconheceu que o colega foi mais maduro do que ele; uma exibição da tenista Alex Eala bateu o recorde de público do tênis nas Filipinas; e Tyson Fury afirmou que vencer Anthony Joshua nem entraria entre suas cinco maiores vitórias."
+          ]
+        },
+        {
+          "newsletter": "The Analyst (Opta Analyst – Stat, Viz, Quiz)",
+          "titulo": "Garotos do Aston Villa buscam empate épico e Betis vence por 6 a 5",
+          "paragrafos": [
+            "A edição 203 do Stat, Viz, Quiz, da Opta, destaca o Aston Villa, que perdia por 3 a 0 em casa para o lanterna Crystal Palace a 12 minutos do fim e buscou o 3 a 3 com gols de três jovens que saíram do banco: Alysson, de 20 anos, Brian Madjo, de 17, e Ibrahim Mbaye, de 18, que empatou nos acréscimos. Somadas, as idades dão só 55 anos, e o Villa virou o primeiro time a ter três goleadores com menos de 21 anos num mesmo jogo da Premier League. Foi também a primeira vez que o Villa evitou a derrota após estar três gols atrás. Madjo, que também decidiu contra o Everton, é o quarto mais jovem a marcar em jogos seguidos da liga, atrás de Milner, Rooney e Macheda. Já o Palace, de Thomas Frank, nunca tinha deixado de vencer com três gols de vantagem.",
+            "A visualização da semana é o jogo que pode ter sido o mais maluco da história de La Liga: Real Betis 6 a 5 no Atlético de Madrid, no Metropolitano, com 11 gols, 10 goleadores e 16 jogadores com participação direta em gol. O Atlético abriu 2 a 0 (Pubill e Giuliano Simeone), Isco descontou, Ezzalzouli empatou 15 segundos após o intervalo, Cucho Hernández e Deossa fizeram 4 a 2, Baena e Jonathan David empataram, Grimaldo pôs o Atlético na frente de pênalti, Troy Parrott fez 5 a 5 e Ezzalzouli decidiu num contra-ataque no último minuto dos nove de acréscimo. Foram só cinco defesas em 16 chutes no alvo.",
+            "Na seção de perguntas, a Opta analisa a sequência de empates do Arsenal: cinco seguidos em todas as competições, algo inédito desde setembro de 1998, e quatro seguidos na Premier League, o último deles 1 a 1 com o Tottenham. Mesmo assim, o time de Arteta segue quatro pontos à frente. O recorde de empates de um campeão em 38 rodadas é do Manchester United de 1998-99, com 13; o Arsenal precisaria de mais 10 empates em 24 jogos para superá-lo.",
+            "O quiz traz outros dados da rodada: a derrota do Liverpool por 3 a 0 para o Chelsea foi a primeira de Andoni Iraola fora de casa desde dezembro de 2025; o Ipswich sofreu gol em 33 jogos seguidos, atrás só do West Brom de 2010-11, com 34; o Sunderland venceu o Newcastle por 1 a 0 e chegou a 12 jogos sem perder o clássico; e Gabriel Magalhães, com 22 gols, igualou Koscielny como zagueiro artilheiro do Arsenal na Premier League."
+          ]
+        },
+        {
+          "newsletter": "the news sports",
+          "titulo": "Os números por trás do penta do Palmeiras na Copa do Brasil",
+          "paragrafos": [
+            "A edição de terça do the news sports, escrita pelo analista DataFut, disseca o pentacampeonato do Palmeiras na Copa do Brasil sobre o Grêmio, em Brasília. Flaco López converteu um pênalti marcado pelo VAR aos 22 minutos, por mão de Wallace, e Jhon Arias fez o segundo aos 40, com assistência de Ramón Sosa. No intervalo, Renato Gaúcho abandonou a linha de cinco e colocou Gustavo Martins e Pavón; Pavón deu a assistência para Wallace descontar aos 34 do segundo tempo, e Vitor Roque foi expulso três minutos depois. O Grêmio teve mais posse (67% no segundo tempo), mas o Palmeiras finalizou mais (15 a 9), cobrou mais escanteios (11 a 2), somou 1,76 de gols esperados contra 0,7 e fez 18 faltas contra 7, quebrando o ritmo do rival.",
+            "Abel Ferreira venceu Renato nas três finais que disputaram (Copa do Brasil 2020, Libertadores 2021 e Copa do Brasil 2026). Segue como único técnico estrangeiro campeão do torneio e chegou ao 13º título em pouco mais de seis anos; no mesmo período, o Grêmio teve sete técnicos. Com o penta, o Palmeiras alcançou Grêmio e Flamengo, atrás só do Cruzeiro, com seis, e tem o melhor aproveitamento em finais: cinco títulos em seis. O clube soma Paulista, Libertadores e Copa do Brasil em 2026 e estreia no Intercontinental, em Doha, contra o Toluca na quarta (9); depois pode enfrentar o Mamelodi Sundowns e, na final de 16 de dezembro, o PSG. No Grêmio, Carlos Vinícius, artilheiro do ano com 23 gols, fez a despedida e vai para o Vasco, e a renovação de Renato já está em conversa.",
+            "Nas manchetes: Messi disse que pensa o futuro ano a ano e tenta reencontrar a vontade de jogar; Eduardo Saverin e Jeff Bezos receberam aval para comprar 38% do Liverpool, por cerca de 2,6 bilhões de dólares; Palmeiras e Santos disputam o meia Danilo, do Botafogo, que deve mais de R$ 40 milhões ao Santos; o São Paulo é alvo de denúncias sigilosas sobre condições de trabalho; Ricardinho deixou a Globo para ser executivo de futebol do Corinthians a partir de janeiro; o Newcastle ofereceu quase 30 milhões de euros pelo zagueiro Arthur Dias, do Athletico, também sondado pelo Barcelona.",
+            "No esporte americano, os Chargers, com 1 vitória e 11 derrotas e sem chance de playoffs, demitiram o coordenador ofensivo Mike McDaniel, e os Seahawks atropelaram os Cowboys por 36 a 10, com 208 jardas terrestres. Na enquete do dia anterior, 69% dos leitores apontaram Abel Ferreira como melhor técnico do futebol brasileiro no século 21. A agenda de hoje tem seis jogos da Champions às 17h, entre eles Barcelona x Manchester City e Aston Villa x PSG, além do Mundial de Clubes de vôlei feminino com Sesi Bauru e Osasco, e as semifinais da NBA Cup: Celtics x Hawks e Spurs x Grizzlies."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "Surpresas na NFL e o último chaveamento de 12 times do futebol universitário",
+          "titulo": "Campeões em crise: Knicks acumulam cinco derrotas seguidas",
           "paragrafos": [
-            "A Pulse destaca quatro surpresas da 13ª semana da NFL: os Browns de Shedeur Sanders bateram os Bengals de Joe Burrow por 27 a 10; os Patriots de Tommy DeVito venceram os Bills por 26 a 24 e são o único time a derrotar Buffalo nesta temporada; Brock Purdy, que viajou a Nova York um dia antes do jogo após o nascimento do segundo filho, lançou quatro touchdowns nos 33 a 23 sobre os Giants; e os Chargers de Justin Herbert, com 1 vitória e 11 derrotas, foram os primeiros eliminados dos playoffs.",
-            "No futebol americano universitário, saiu o último chaveamento do playoff de 12 times, com Georgia favorita, Wake Forest surpreendentemente com folga na primeira rodada e Alabama e Ohio State fora pela primeira vez; os jogos começam em 18 de dezembro. Michigan demitiu Kyle Whittingham após temporada de 6 a 6, com Kalen DeBoer como primeiro nome para substituí-lo. Há ainda o relatório de 958 páginas sobre o Manchester City, o 1 a 1 entre Tottenham e Arsenal com golaço de Kudus, a eleição de Dusty Baker e Bruce Bochy ao Hall da Fama do beisebol, Scottie Scheffler campeão do Hero World Challenge usando três caddies, dois gols de Thomas Müller pelo Vancouver e a lesão de ligamento de Claire Hutton, da seleção americana."
+            "A Pulse, newsletter geral do The Athletic, abre com a derrota do Dallas Cowboys para os Seahawks por 36 a 10 na segunda à noite. Dak Prescott, aos 33 anos, vive a melhor temporada da carreira apesar de nove interceptações, mas a defesa sofreu 30 pontos só no primeiro tempo, mesmo após o coordenador Christian Parker entregar a chamada das jogadas a Mike Pettine. As chances de playoff do Dallas caíram para 4%, e a newsletter fala em mais um ano desperdiçado do auge de Prescott.",
+            "O tema central é a fase ruim dos New York Knicks, campeões da NBA há seis meses, após 53 anos de jejum. Com quase o mesmo elenco, o time começou 0-3, fez 12-3 nos 15 jogos seguintes e agora perdeu cinco seguidas; está com 12-11 e em 15º no ranking de força. Para o colunista Zach Harper, o time não acerta bolas de três e se perde nos momentos decisivos. Numa Conferência Leste muito forte, o autor duvida que um campeão saia da repescagem.",
+            "Nas notícias: Kalen DeBoer disse não ter interesse em deixar o Alabama pelo Michigan (tem 29 vitórias e 11 derrotas em três anos) e demitiu o coordenador ofensivo Ryan Grubb; os Chargers, com 1-11, demitiram Mike McDaniel; e a família Buss está perto de vender o restante das ações dos Lakers ao consórcio liderado por Josh Kushner, com Jeanie Buss deixando o comando. Emmanuel Clase, do Guardians, foi condenado em todas as acusações do escândalo de apostas, e Luis Ortiz em uma; Jontay Porter disse ter apostado cerca de 500 milhões de dólares antes do banimento; Scottie Barnes fez 54 pontos, a maior marca da temporada.",
+            "Mais notas: Jeremiah Smith, de Ohio State, lidera os finalistas do Heisman; o quarterback Austin Simmons, de Missouri, vai ao draft; ainda há milhares de ingressos para Fury x Joshua na sexta; o jogador de polo aquático Ryder Dodd passa bem após mal-estar na final da NCAA; e a atleta etíope de obstáculos Frehiwot Gesese morreu aos 20 anos. A programação recomenda Manchester City x Barcelona na Champions, Houston x Alabama no basquete universitário, as semifinais da NBA Cup e Oilers x Wild na NHL, além de reportagem sobre suspeitas envolvendo o filho de Joe Dumars nos Pelicans."
           ]
         },
         {
           "newsletter": "The Athletic FC",
-          "titulo": "Relatório completo acusa dirigentes do City de mentir à comissão",
+          "titulo": "Regulador inglês abre avaliação de idoneidade de dirigentes do City",
           "paragrafos": [
-            "A edição de futebol do The Athletic é dedicada ao caos em Manchester. A versão sem tarjas da decisão sobre as mais de 100 infrações financeiras do City entre 2009 e 2018 acusa o CEO Ferran Soriano e o conselheiro Simon Pearce de desonestidade perante a comissão, aponta pagamentos por fora de quase 8,9 milhões de libras a Roberto Mancini e de 7,4 milhões a Yaya Touré, e mostra que o clube gastou cerca de 420 milhões de libras em contratações depois de receber, em julho, a versão preliminar da decisão. O dono, o xeque Mansour, foi isentado. O City nega tudo e vai recorrer.",
-            "No United, cerca de 100 torcedores, alguns encapuzados, bloquearam o ônibus do time no centro de treinamento em protesto contra os Glazer, e o jogo contra o Coventry começou com uma hora e 35 minutos de atraso; o United venceu, mas perdeu Leny Yoro lesionado logo no início. Outras notas: Pellegrino Matarazzo recusou sondagem para treinar a seleção dos EUA; Real Madrid e Mourinho querem manter Endrick, que pediu empréstimo; o Arsenal segue líder com quatro pontos de vantagem, apesar de cinco empates seguidos; a Netflix amplia sua aposta em esportes com a Copa do Mundo feminina de 2027 e a luta Joshua x Fury; a Inglaterra se classificou para o Mundial feminino; e o goleiro Leo Weinkauf marcou o gol de empate do Hannover aos 95 minutos."
+            "A newsletter de futebol do The Athletic, assinada por Phil Hay, abre com o regulador independente do futebol inglês (IFR), que anunciou avaliações formais de idoneidade dos dirigentes do Manchester City citados na decisão sobre as violações financeiras entre 2009 e 2018. A comissão acusou pessoas de mentir e criticou duramente o presidente Khaldoon Al Mubarak e o CEO Ferran Soriano. Em tese, o IFR pode afastar dirigentes e até forçar donos a vender o clube. O City nega e recorre. Simon Pearce, conselheiro do clube e ponte entre Manchester e os Emirados, aparece 860 vezes no documento de 958 páginas e é apontado como arquiteto do esquema de contratos fictícios, que inflou receitas e reduziu custos em mais de 900 milhões de libras. O técnico Enzo Maresca disse que aceitou o cargo sem perguntar sobre as acusações.",
+            "No resumo de notícias: a primeira convocação dos EUA pós-Pochettino tem 24 jogadores da MLS entre 26, e o interino Steve Cherundolo comanda o amistoso de domingo contra a Jamaica; Messi, aos 39 anos, disse à ESPN que tenta reencontrar o prazer de jogar após a morte do pai, em agosto, e decidirá ano a ano; Declan Rice renovou e virou o mais bem pago do Arsenal; o árbitro somali Omar Artan, barrado nos EUA durante a Copa, apita Thun x Gent na Conference League; o Manchester United mantém a rotina antes de enfrentar o RB Leipzig apesar dos protestos de torcedores; a federação alemã revelou que a condição neurológica de Jamal Musiala já preocupava na Copa; e Jordan Pickford foi multado em 90 mil libras por direção imprudente.",
+            "A edição discute por que a Premier League não empolgou após 14 rodadas, numa corrida pelo título que o autor considera morna. Michael Cox contou só cerca de cinco atuações realmente impressionantes, como a goleada do Brighton sobre o Arsenal. Entre as causas citadas estão o equilíbrio maior da liga, o calendário sem pausa por causa do Mundial de Clubes de 2025 e da Copa de 2026, e as interrupções do VAR. Na Itália, a Lazio lidera a Série A, invicta há 14 jogos, mas convive com a polêmica do lateral Romano Floriani Mussolini, bisneto do ditador, cujo gol no 2 a 2 com a Atalanta provocou gritos de Mussolini de parte da torcida.",
+            "Outros destaques: sugestões de reforços baratos para o United em janeiro, como Jaka Bijol, do Leeds; o consórcio com Jeff Bezos recebeu aval para comprar 38% do Liverpool, liderado de fato por Amit Bhatia, o que pode ser o começo do fim do Fenway Sports Group no clube; o Vancouver Whitecaps vive grande fase, mas ainda se discute levar a franquia para fora do Canadá; o sorteio da Copa do Mundo Feminina de 2027 acontece na sexta, com transmissão da Netflix; e, no Mundial sub-17, três quartas de final foram aos pênaltis, e o Brasil caiu diante de grande defesa do goleiro italiano Carlo Galliera."
           ]
         }
       ],
-      "por_que_importa": "O Palmeiras consolida uma temporada histórica, com Libertadores e Copa do Brasil em oito dias e a chance de mais um título no Intercontinental, enquanto o Corinthians vive uma crise financeira que ameaça a pré-temporada. Lá fora, o relatório completo do caso City pode redefinir o equilíbrio da Premier League e servir de precedente para o controle financeiro no futebol, e a NFL entra na reta final com Bills e Bengals pressionados e 49ers como favoritos."
+      "por_que_importa": "O caso Manchester City deixou de ser só uma punição esportiva: com a decisão completa publicada e o regulador independente avaliando a idoneidade de dirigentes, ele pode virar um precedente sobre quem pode comandar e ser dono de clubes na Inglaterra. No Brasil, o penta do Palmeiras na Copa do Brasil fecha uma temporada histórica e leva o clube ao Intercontinental, com estreia já na quarta e possível final contra o PSG. Ao mesmo tempo, o negócio do futebol se reorganiza: a saída das bets abre espaço para fintechs nas camisas, a Ligue 1 negocia uma TV abaixo do esperado e investidores como Jeff Bezos entram no Liverpool. Para fechar, o futuro de Messi, a sequência de empates do Arsenal na liderança e a crise dos Knicks mostram que o calendário esportivo segue cheio de incertezas."
     },
     {
       "nome": "Cultura",
-      "itens": [],
-      "por_que_importa": ""
+      "itens": [
+        {
+          "newsletter": "the news business",
+          "titulo": "Como a A24 virou um estúdio de 5 bilhões de dólares",
+          "paragrafos": [
+            "O case do dia da the news business conta como a A24 deixou de ser a queridinha do cinema independente e virou uma empresa de cerca de 5 bilhões de dólares. Nesta segunda, o estúdio anunciou uma rodada de investimento de 400 milhões de dólares. O gatilho para o texto é o documentário Tudo Pode Ser Visto, que acompanha Elizabeth Holmes nos 34 dias antes de ela ser presa por fraude. O filme estreou em 16 de outubro, teve a segunda maior estreia da história para um documentário não musical, se aproxima de 120 milhões de dólares de bilheteria no mundo e ameaça o favoritismo de A Odisseia ao Oscar de Melhor Filme de 2027.",
+            "A newsletter refaz a trajetória. A A24 foi fundada em 2012 por Daniel Katz, David Fenkel e John Hodges e começou só distribuindo filmes prontos. Um dos primeiros acertos foi Spring Breakers. Depois vieram as apostas em cinema autoral, como Moonlight, que custou 1,5 milhão de dólares e venceu La La Land no Oscar de 2017. O marketing virou parte da experiência: parceria com o Templo Satânico para A Bruxa, réplica em cerâmica da mão de Fale Comigo vendida a 110 dólares e um perfil falso no Tinder para Ex Machina. Isso criou uma comunidade de fãs, com programa de membros pago. No catálogo estão Euphoria, Marty Supreme e Backrooms, que custou cerca de 10 milhões e arrecadou 400 milhões de dólares.",
+            "A ambição cresceu. Em 2024, um aporte liderado pela Thrive Capital avaliou a A24 em 3,5 bilhões de dólares. Em junho de 2026, o Google investiu cerca de 75 milhões numa parceria de ferramentas de IA para cinema, o que irritou parte dos fãs. O dinheiro novo deve bancar a expansão internacional e a entrada em música, teatro e produtos de consumo. O estúdio também prepara projetos caros, como a adaptação de Elden Ring, com orçamento perto de 200 milhões. O desafio, segundo o texto, é crescer sem perder a identidade independente.",
+            "Outros destaques da edição: as negociações de fusão entre Tesla e SpaceX foram suspensas por divergência sobre o preço, e a ação da Tesla cai cerca de 11%. A EMS lança duas novas dosagens da caneta Ozivy, de semaglutida, já passou de 1 bilhão de reais em vendas e mira 3 bilhões em 2027. A Blue Origin, de Jeff Bezos, chegou a 140 bilhões de dólares de valor de mercado depois de levantar mais de 10 bilhões. Em notas curtas: o New York Times compra o Letterboxd por 330 milhões de dólares, a CoreWeave levanta 9,5 bilhões e os irmãos Batista compram 49,7% da rede de rádios TMC por 23 milhões de reais. Também estreou em Los Angeles Gods Don't Give Gifts, de Zack London, apontado pela CBS como o primeiro filme feito com imagens geradas por IA a chegar aos cinemas. Vozes, trilha e edição foram feitas por pessoas. Na curiosidade do dia, a Forbes lista as 13 celebridades mortas que mais faturaram em 2026, com 637 milhões de dólares somados."
+          ]
+        },
+        {
+          "newsletter": "Érico Borgo (Cartas do Borgo)",
+          "titulo": "Érico Borgo ganha uma caneta tinteiro e volta à escrita à mão",
+          "paragrafos": [
+            "Na carta desta terça, intitulada Ganhei uma caneta tinteiro, Érico Borgo conta que ganhou a caneta de presente e brinca, no subtítulo, que já se sente um monge copiando um códice no século quatro. A ideia central é a volta ao prazer analógico de escrever à mão.",
+            "O corpo do e-mail não tem texto, só uma imagem vertical grande, provavelmente a página escrita à mão com a própria caneta. Por isso não foi possível resumir o conteúdo da carta além do título e do subtítulo. A leitura completa está no Substack Cartas do Borgo, que segue gratuito."
+          ]
+        },
+        {
+          "newsletter": "GQ Brasil",
+          "titulo": "Dez peças versáteis para as festas de fim de ano",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 7 de dezembro. A newsletter semanal da GQ Brasil tem como tema principal 10 peças para usar nas festas de fim de ano. A proposta, assinada pela produtora de conteúdo Sofia Hermoso, é renovar o guarda-roupa com consciência e apostar em itens versáteis que sirvam para várias ocasiões. O e-mail chegou com boa parte do texto como modelo de diagramação, ainda com texto provisório, então os detalhes de cada peça não aparecem.",
+            "As outras seções que dá para identificar são a Vitrine GQ, com lançamentos da semana de Gucci, Louis Vuitton e Dior; uma matéria sobre estudos que mostram efeitos do cigarro eletrônico na saúde sexual; e chamadas de beleza, saúde e fitness, como parar de fumar e ganhar massa muscular. Há ainda o lembrete da capa com Pharrell Williams, diretor criativo da linha masculina da Louis Vuitton, e a coluna em que leitores mandam dúvidas sobre sexo para especialistas."
+          ]
+        },
+        {
+          "newsletter": "Cris Dias (Clube Boa Noite Internet)",
+          "titulo": "O jardim murado da Apple pode virar uma prisão, diz Doctorow",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 7 de dezembro. No clube de leitura Boa Noite Internet, Cris Dias resume e comenta o capítulo sobre o iPhone do livro Enshittification, de Cory Doctorow. A tese é que a Apple, apesar da fama de empresa do bem que vende aparelhos em vez de vigiar clientes, passou pelas mesmas três fases de degradação vistas antes com Facebook e Amazon: primeiro o produto foi bom para os usuários, depois para as empresas que dependiam dele e, por fim, só para a própria Apple.",
+            "O texto lembra que o iPhone foi revolucionário porque herdou do iPod a ideia de que a tecnologia deve simplesmente funcionar. Ele era um jardim murado que só roda programas autorizados, com uma App Store de curadoria, e por isso era mais seguro que o Android, de regras mais frouxas. Doctorow reconhece que o iPhone vigiava menos e teve menos escândalos de roubo de dados. Mas acha conveniente o discurso de que a Apple, por ganhar dinheiro e não atenção, estaria sempre do lado do usuário.",
+            "O preço dessa proteção é o aprisionamento. Mensagens, notas, livros e músicas ficam presos à plataforma, e trocar de sistema fica cada vez mais caro. Enquanto a Apple for um ditador benevolente, o muro protege. Se ela se voltar contra o usuário, ele vira uma prisão. Cris conta que esse, além do preço, é o motivo de não usar Apple. Ele cita o exemplo de usar o laptop como caixa de som do celular por bluetooth, um padrão aberto que a Apple costuma ignorar ou adaptar para empurrar o próprio ecossistema."
+          ]
+        },
+        {
+          "newsletter": "YOUPIX",
+          "titulo": "YOUPIX relança curso de marketing de influência em três versões",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 7 de dezembro. A YOUPIX anuncia a reformulação do IMP, seu programa de formação em marketing de influência. A mudança responde a críticas de que o curso parecia feito só para grandes marcas com verbas milionárias. Agora ele tem três versões, todas com desconto de pré-venda até 31 de dezembro.",
+            "O IMP Essentials, para iniciantes, tem 14 aulas curtas e um assistente de IA que ajuda a montar a primeira campanha. Sai de 297 por 252 reais e 45 centavos. O IMP Strategy, para marcas e agências com verbas maiores, tem cerca de 30 aulas, mais de 25 ferramentas do método que a YOUPIX usa nas consultorias e acesso à comunidade. Sai de 1.997 por 1.697 reais e 45 centavos. O IMP Experience inclui encontros presenciais em São Paulo, acompanhamento do plano ao longo do ano e ingresso para o YOUPIX Summit 2027. Sai de 6.470 por 4.852 reais e 50 centavos.",
+            "As aulas começam em fevereiro de 2027, mas quem compra já entra na comunidade. O desconto chega a 25%. É, em essência, um e-mail promocional, mas mostra como a influência está se firmando como disciplina de marketing para empresas de todos os portes."
+          ]
+        },
+        {
+          "newsletter": "DataCamp The Output",
+          "titulo": "Engenheiro de IA é a profissão que mais cresce, aponta DataCamp",
+          "paragrafos": [
+            "A edição 25 da The Output, da DataCamp, apresenta um relatório baseado em 5,5 milhões de vagas, com dados da Lightcast de janeiro de 2024 a abril de 2026. As vagas de engenheiro de IA cresceram 376% entre o início de 2024 e o fim de 2025, quase cinco vezes mais em dois anos. Desde meados de 2025, já há mais vagas para engenheiros de IA do que para cientistas de dados. Entre os mais de 21 milhões de alunos da plataforma, o número dos que escolhem essa carreira é quatro vezes e meia maior que no início de 2024.",
+            "A surpresa é o conteúdo do trabalho. A maioria desses profissionais não treina modelos: constrói produtos sobre modelos treinados por outros. Em 649 vagas das empresas da lista Forbes AI 50, as funções de construção superam as de treinamento na proporção de dois para um, e só 11% delas citam habilidades de treinamento. O trabalho se divide em três frentes: implantar IA no negócio do cliente, construir a plataforma em que ela roda e colocar IA no produto da própria empresa. Agentes de IA aparecem em sete de cada dez vagas.",
+            "Os empregadores pedem primeiro engenharia de software, depois IA e por último diploma. Dois terços das vagas exigem experiência em software, normalmente cinco anos. De três a quatro em cada dez nem pedem habilidade em IA, porque as empresas esperam ensinar. Só um quarto cita diploma, e quase nenhuma exige doutorado. O conselho para 2027 é aprender código, depois aplicações sobre modelos e por fim agentes.",
+            "A edição também destaca o Ergo, primeiro modelo de fronteira com pesos abertos da Amazon, voltado a agentes de programação e de baixo custo, num momento em que Anthropic, OpenAI e Google mantêm seus melhores modelos fechados. Traz ainda um guia para escolher modelos de IA indo além dos benchmarks, uma série de eventos gratuitos com líderes de Volkswagen, GEICO e Rivian, um webinar em 17 de dezembro sobre o que esperar da IA em 2027 e a promoção de fim de ano com 50% de desconto."
+          ]
+        }
+      ],
+      "por_que_importa": "A seção mostra a cultura e a tecnologia cada vez mais misturadas com dinheiro e plataformas. A rodada de 400 milhões de dólares da A24, a compra do Letterboxd pelo New York Times e a estreia de um filme feito com imagens de IA indicam que o público fiel e a curadoria viraram ativos valiosos. Ao mesmo tempo, cresce o debate sobre o uso de IA na criação. A leitura de Doctorow feita por Cris Dias lembra que plataformas fechadas cobram um preço em autonomia, uma reflexão útil num ano de ecossistemas cada vez mais trancados. Já os dados da DataCamp e o novo curso da YOUPIX mostram o mercado de trabalho se reorganizando em torno de agentes de IA e do marketing de influência, enquanto a GQ e Érico Borgo oferecem o contraponto do consumo consciente e do prazer analógico de escrever à mão."
     }
   ],
   "radar": [
     {
-      "assunto": "STF forma maioria pela Lei da Dosimetria",
+      "assunto": "Segunda etapa do pacote fiscal de Lula (R$ 100,4 bi em 2027)",
       "secao": "Notícias",
-      "nota": "Abre caminho para reduzir penas de centenas de condenados pelo 8 de Janeiro, com o caso de Bolsonaro ainda em aberto."
+      "nota": "Tema central de seis newsletters, mexe com impostos de bancos, agro e big techs e com as emendas, e depende do Congresso antes do recesso."
     },
     {
-      "assunto": "Segunda parte do pacote fiscal chega ao Congresso",
+      "assunto": "Superquarta: Fed e Copom decidem juros na quarta (9)",
       "secao": "Notícias",
-      "nota": "Entre R$ 70 e R$ 80 bilhões em medidas precisam avançar em duas semanas, com o mercado pressionado."
+      "nota": "A Selic deve ficar em 13,75% e uma alta do Fed pode adiar os cortes no Brasil, com o Focus já prevendo PIB de só 0,71% em 2027."
     },
     {
-      "assunto": "Copom e Fed decidem juros na quarta (9)",
-      "secao": "Notícias",
-      "nota": "Manutenção da Selic em 13,75% é esperada, enquanto o Fed pode subir os juros americanos."
-    },
-    {
-      "assunto": "Palmeiras é pentacampeão da Copa do Brasil",
+      "assunto": "Decisão completa do caso Manchester City e avaliação do regulador sobre seus dirigentes",
       "secao": "Esportes",
-      "nota": "Segundo título em oito dias e 13º da era Abel, antes da semifinal do Intercontinental na quarta."
+      "nota": "Três newsletters tratam do tema, que pode levar ao afastamento de Al Mubarak e Soriano e testar a força do novo regulador inglês."
     },
     {
-      "assunto": "STJ fixa prazo único para revisão no INSS",
+      "assunto": "STF forma maioria pela Lei da Dosimetria e debate quórum no caso Master",
       "secao": "Notícias",
-      "nota": "Decisão repetitiva derruba a tese do dez mais dez e afeta milhares de aposentados."
+      "nota": "O placar de 6 a 0 alivia penas do 8 de janeiro e ajuda a reorganizar a direita, enquanto impedimentos de ministros travam o caso Master."
     },
     {
-      "assunto": "Lula negocia ministérios com quatro partidos",
-      "secao": "Notícias",
-      "nota": "Define a base do próximo governo, com Kassab cotado para Cidades e João Campos para Ciência e Tecnologia."
-    },
-    {
-      "assunto": "Relatório completo do caso Manchester City",
+      "assunto": "Palmeiras pentacampeão da Copa do Brasil e estreia no Intercontinental contra o Toluca",
       "secao": "Esportes",
-      "nota": "Acusações de mentira contra dirigentes aumentam a pressão antes do recurso do clube."
+      "nota": "Abel Ferreira chega ao 13º título, e o clube começa na quarta a disputa de um título mundial que pode terminar contra o PSG."
     },
     {
-      "assunto": "Câmara pode votar maioridade penal aos 16 anos",
+      "assunto": "Seca atinge os 62 municípios do Amazonas",
       "secao": "Notícias",
-      "nota": "PEC na comissão especial atinge todos os crimes e pode ir ao Plenário no mesmo dia."
+      "nota": "São 170 mil famílias afetadas, 55 cidades em emergência e risco para a fauna aquática, com o El Niño podendo atrasar as chuvas."
     },
     {
-      "assunto": "Crise salarial no Corinthians",
+      "assunto": "Rodada da Champions League com Barcelona x Manchester City e Aston Villa x PSG",
       "secao": "Esportes",
-      "nota": "Elenco ameaça boicotar a reapresentação por cerca de R$ 50 milhões em atrasos."
+      "nota": "Os jogos são hoje às 17h e o City entra em campo sob o peso das revelações sobre suas finanças."
+    },
+    {
+      "assunto": "Atendimentos por vício em apostas disparam no SUS",
+      "secao": "Notícias",
+      "nota": "Alta de até 142% nos CAPS reforça o debate sobre a MP que proíbe as bets e vale até março."
+    },
+    {
+      "assunto": "Racha no PL e futuro da família Bolsonaro",
+      "secao": "Notícias",
+      "nota": "Valdemar vai aos Estados Unidos encontrar Flávio e Eduardo em meio a ataques a aliados como Nikolas Ferreira."
+    },
+    {
+      "assunto": "Mudanças de dono e de dinheiro: Bezos no Liverpool, CloudWalk no Palmeiras e direitos de TV da Ligue 1",
+      "secao": "Esportes",
+      "nota": "Novos investidores e o fim do patrocínio das bets estão redesenhando as receitas dos clubes."
+    },
+    {
+      "assunto": "Messi diz que decidirá o futuro ano a ano",
+      "secao": "Esportes",
+      "nota": "Aos 39 anos, o craque admite ter perdido a alegria de jogar, o que abre a dúvida sobre sua aposentadoria."
     }
   ],
   "fontes": [
+    "Forbes Money (Forbes Brasil)",
     "JOTA Principal",
-    "Update Diário",
-    "Folha de S.Paulo",
+    "Don't LAI to Me #181 (Fiquem Sabendo)",
     "Brasis (Ajor)",
+    "Folha de S.Paulo – Primeira Página",
+    "Forbes Daily (Forbes Brasil)",
+    "Update Diário",
     "Lawletter",
-    "Forbes Daily",
-    "Forbes Money",
-    "the news sports",
+    "JOTA Últimas Notícias",
+    "Sport Insider",
     "The Athletic Daily",
+    "The Analyst (Opta Analyst – Stat, Viz, Quiz)",
+    "the news sports",
     "The Athletic Pulse",
-    "The Athletic FC"
+    "The Athletic FC",
+    "the news business",
+    "Érico Borgo (Cartas do Borgo)",
+    "GQ Brasil",
+    "Cris Dias (Clube Boa Noite Internet)",
+    "YOUPIX",
+    "DataCamp The Output"
   ],
-  "aviso": "Nenhuma newsletter de Cultura chegou desde a última edição.",
-  "audio": "audio/2026-12-07.mp3",
-  "audio_duracao": "4:03"
+  "aviso": "",
+  "audio": "audio/2026-12-08.mp3",
+  "audio_duracao": "4:16"
 }
