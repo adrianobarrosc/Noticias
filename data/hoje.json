@@ -1,250 +1,261 @@
 {
-  "data": "2026-12-09",
-  "data_extenso": "Quarta-feira, 9 de dezembro de 2026",
-  "total_emails": 18,
-  "gerado_em": "2026-12-09T15:05:19-03:00",
+  "data": "2026-12-10",
+  "data_extenso": "Quinta-feira, 10 de dezembro de 2026",
+  "total_emails": 19,
+  "gerado_em": "2026-12-10T15:05:19-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Congresso vota pacote fiscal e reduz corte nas emendas para R$ 11 bilhões",
-    "linha_fina": "Acordo poupa emendas individuais e de comissão, Alcolumbre tenta acabar com o Fundo Eleitoral e o mercado segue cético com o ajuste via impostos."
+    "titulo": "Câmara aprova Cide das big techs e Senado fixa CBS em 10,5%",
+    "linha_fina": "Pacote fiscal entra na reta final com IR de 5% em LCI e LCA novas, enquanto a PEC que corta emendas fica para esta quinta."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "JOTA Principal",
-          "titulo": "Congresso vota pacote fiscal e busca escapar do corte de emendas",
+          "newsletter": "JOTA – Últimas Notícias",
+          "titulo": "CAE do Senado aprova CBS de 10,5% para 2027",
           "paragrafos": [
-            "A edição desta quarta do JOTA, assinada por Felipe Seligman e Alexandre Aragão, abre com a votação, prevista para hoje, dos projetos centrais da agenda fiscal do governo para 2027. Diante de um pacote que vai da tributação de big techs ao corte de emendas e à redução de gastos de custeio, deputados e senadores priorizam preservar os recursos que mandam para suas bases. A resistência é maior no Senado, onde Davi Alcolumbre articula o fim do Fundo Eleitoral e a volta do financiamento privado de campanhas como alternativa à tesourada nas emendas, o que pouparia cerca de R$ 10 bilhões mas enfrenta dirigentes partidários. Outras saídas discutidas: reduzir o corte para algo como 15% ou blindar as emendas de bancada.",
-            "Nos bastidores, a queixa dos parlamentares é a falta de uma proposta de contenção de gastos no Judiciário, sobretudo com supersalários; a cobrança busca pressionar os magistrados, já que sem acordo prévio o STF poderia suspender medidas do Legislativo. Isso travou o envio do projeto do governo sobre supersalários e ameaça o prazo de 60 dias. A newsletter lembra que o financiamento empresarial acabou em 2015 por decisão do STF e que, ao extinguir o fundo e manter as emendas, os parlamentares enfraqueceriam os presidentes de partido. O clima de lua de mel entre centrão e governo, em meio à montagem do quarto mandato de Lula, favorece até medidas antes rejeitadas, como a alta da CSLL de bancos.",
-            "O JOTA traz ainda: a bancada ruralista, pela voz de Pedro Lupion, admite dificuldade para derrubar a tributação de LCA com o centrão alinhado ao governo; o convite do futuro ministro da Fazenda, Luiz Carlos Trabuco, ao economista Felipe Salto, ex-IFI, reforça a leitura de um ajuste gradual; o relator Eduardo Braga apresenta hoje o parecer da alíquota da CBS, adiado porque a Fazenda discordou dos números; e Alexandre de Moraes habilitou o deputado eleito Major Vitor Hugo como advogado de Bolsonaro, mas negou visitas, vendo desvio de finalidade para driblar a proibição de atividade político-partidária. Um informe pago da CropLife critica a antecipação de tributos sobre defensivos fabricados no país."
+            "Edição recebida na noite de quarta, 9 de dezembro. O boletim vespertino do JOTA abriu com a aprovação, na Comissão de Assuntos Econômicos do Senado, da alíquota de 10,5% para a CBS em 2027, proposta pelo relator Eduardo Braga com base numa revisão do chamado hiato de conformidade e dos anos usados no cálculo. Também em destaque: a AGU cobra R$ 29,5 milhões de dez influenciadores que divulgaram bets, e a IATA projeta prejuízo de US$ 500 milhões para as companhias aéreas da América Latina em 2027.",
+            "Na política, o JOTA registra que o Senado articula o fim do fundo eleitoral com a volta do financiamento empresarial de campanhas. Entre os assuntos do dia, a Primeira Turma do STF confirmou decisão contra o retorno do Sicobe (controle de produção) no setor de bebidas; o agro reclama de um centrão 'entregue ao governo' e tenta uma alternativa à taxação de LCA; a Fazenda prevê Cide sobre big techs apenas acima de um faturamento mínimo; o BC diz que a nova resolução de cessão de crédito é o primeiro passo para consolidar normas; e um motorista que usou o ChatGPT para adulterar o documento do carro acabou preso numa blitz.",
+            "A seção de opinião trouxe artigos sobre a Cide-Digital, a PEC do ajuste fiscal e os precatórios, o novo regulamento da CBS e do IBS, o endividamento das famílias na agenda do BC, o avanço chinês no financiamento internacional, o bloqueio de sites de apostas, o mercado livre de energia e o papel de madrastas e padrastos no Direito de Família. Um informe pago do Sindigás tratou de pobreza energética: a lenha ainda respondeu por quase 21% da energia usada nas casas em 2025."
           ]
         },
         {
-          "newsletter": "Brasis (Ajor)",
-          "titulo": "Maioridade penal aos 16 avança e Natal de SP vira caso de investigação",
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Fed sinaliza mais altas de juros nos EUA em 2027",
           "paragrafos": [
-            "A curadoria da Ajor destaca que a comissão especial da Câmara aprovou, por 22 a 7, a PEC que reduz a maioridade penal de 18 para 16 anos. Pelo parecer de Mendonça Filho (PL-PE), a mudança vale para qualquer crime, não só os hediondos, com penas proporcionais cumpridas em locais separados dos adultos e possibilidade de converter unidades socioeducativas em prisões. A PEC precisa de 308 votos em dois turnos no plenário. Ouvida pela Alma Preta, a Rede Justiça Criminal lembra que 73,7% dos adolescentes no sistema socioeducativo são negros e que a medida tende a ampliar o encarceramento e sobrecarregar mães solo negras.",
-            "A edição traz ainda reportagens regionais: a Amazônia Latitude discute por que a fumaça das queimadas no Pará, que levou Santarém a decretar emergência em saúde e suspender aulas, comove menos que as enchentes do Sul, algo que um geógrafo chama de racismo ambiental; a InfoAmazonia mostra que a seca extrema na Volta Grande do Xingu passou de 45 para 195 dias por ano com Belo Monte, sem acordo entre Ibama e Norte Energia sobre a vazão. Há também a história do quilombo de Lagoa de Melquíades e Amâncio, na Bahia.",
-            "Na seção de investigação, a piauí revela que o Instituto Agon, responsável por parte da decoração de Natal de São Paulo (alvo de inquérito do MP por R$ 19,7 milhões), recebeu outros R$ 19,4 milhões da prefeitura em projetos com cotações suspeitas, incluindo erros idênticos entre empresas concorrentes. Fecham a edição: a decisão do STJ que passa ao Ibama o licenciamento do antigo Comperj, o alerta sobre adolescentes expostos a livros de dark romance pelo BookTok, um podcast sobre a cultura evangélica difusa (55% dos sem religião ouvem gospel) e plataformas que conectam clientes a trancistas."
-          ]
-        },
-        {
-          "newsletter": "Folha de S.Paulo – Primeira Página",
-          "titulo": "Governo aceita reduzir corte nas emendas parlamentares",
-          "paragrafos": [
-            "A manchete da Folha é o acordo entre Congresso e governo para reduzir o corte em emendas: a redução incidirá apenas sobre as emendas de bancadas regionais, preservando as individuais e as de comissão. O jornal também destaca que o pacote do ajuste permite aos bancos abater mais impostos e que a Câmara aprovou a tramitação acelerada das medidas de aumento de arrecadação.",
-            "Entre os demais destaques: a decisão do STF de limitar penduricalhos acabou elevando o salário de juízes federais; o Tesouro vai emitir até R$ 4,2 bilhões em títulos de dívida na China (panda bonds); o governo articula com europeus a retomada do trem-bala Rio-São Paulo; a comissão especial aprovou a PEC da maioridade penal aos 16 anos; e o grupo de Guilherme Boulos anunciou a saída do PSOL rumo ao PT.",
-            "No exterior, o Hezbollah convocou greve e protesto contra o governo do Líbano, e a Folha nota que o governo de extrema direita em um estado alemão tem só homens, dois deles com passado neonazista. Completam a edição: nova regra do MEC que obriga escolas a identificar alunos superdotados mesmo sem laudo, a progressão de Robinho ao regime semiaberto, a estreia do Palmeiras no Mundial, a morte de Vinicius Drumond reabrindo o rastro de homicídios do jogo do bicho no Rio, um projeto que cria taxa diária de R$ 15 para turistas no Rio e o mapeamento da maior floresta marinha tropical do mundo, na Bahia."
-          ]
-        },
-        {
-          "newsletter": "Forbes Daily (Forbes Brasil)",
-          "titulo": "Juros altos, reforma tributária e risco fiscal desenham 2027 das empresas",
-          "paragrafos": [
-            "A Forbes Daily abre com especialistas analisando o cenário de 2027 para quem comanda empresas no Brasil: juros elevados, a transição da reforma tributária e a incerteza fiscal como principais riscos, e as estratégias para atravessá-los.",
-            "O restante da edição mistura negócios e estilo de vida: a primeira colheita regenerativa certificada de champanhe da Maison Telmont, vinícola apoiada por Leonardo DiCaprio; dicas para sobreviver às festas de fim de ano da empresa; a tendência das \"lit girls\", que trocam a moda pelos livros como símbolo de status; o carro mais rápido do mundo que pode ser pilotado sem carteira; e o ranking de quem mais ganhou dinheiro em 2026 entre os dez mais ricos. Há conteúdos patrocinados sobre um novo cartão de alta renda do Banco do Brasil e sobre a história digital do Banco Sofisa, além de um dado de mercado: entre as incorporadoras na bolsa, só JHSF, Adolpho Lindenberg e Rossi têm retorno positivo em 2026."
-          ]
-        },
-        {
-          "newsletter": "Update Diário",
-          "titulo": "Escala 5x2 começa dia 16 e C&A se antecipa",
-          "paragrafos": [
-            "O Update Diário abre lembrando que faltam sete dias para a nova jornada de trabalho: a partir de 16 de dezembro, máximo de 42 horas semanais e duas folgas. A C&A já migrou suas 345 lojas para a escala 5x2, apostando em escalas por demanda e mais autoatendimento para chegar ao Natal com tudo rodando; já a Abear, das aéreas, diz que 60 dias de transição não bastam e vê risco de voos cancelados nas férias. Para quem ganha R$ 3 mil, o valor da hora sobe de R$ 13,64 para R$ 14,29.",
-            "Na política, o relator da PEC do ajuste, Mauro Benevides Filho, disse que o corte nas emendas de 2027 ficará em cerca de R$ 11 bilhões, todo nas de bancada, contra os R$ 17 bilhões (30%) propostos pelo governo; a Amobitec, de iFood, Uber e 99, critica a contribuição de 5% sobre a receita das plataformas, que deve render R$ 7 bilhões. A newsletter conclui que, quanto menor o corte de gastos, mais o pacote depende de impostos novos. Abre ainda com o dado de que um consórcio saudita pode pagar US$ 10 bilhões pelo Manchester United.",
-            "Outros destaques: a Amazon triplica entregas no mesmo dia e faz entregas em 15 minutos em partes de São Paulo; o Instagram chegou às TVs no Brasil; o calendário do INSS de 2027 saiu; a Mottu virou unicórnio com aporte liderado pela Uber; o Nubank quer um \"Pix global\" com stablecoins; o TeamViewer pede atualização urgente por falha grave; o Canva lançou a assistente Cora; o FMI diz que adiar o ajuste sai mais caro, com o Brasil liderando o peso dos juros na receita (23,5% até 2031). O case do dia é o iFood Envios, que usa a frota ociosa fora dos picos e bateu 1 milhão de pedidos. Na agenda: Fed às 16h e Copom a partir das 18h30, além da votação da alíquota da CBS no Senado."
+            "Edição recebida na noite de quarta, 9 de dezembro. A Forbes Money abriu com o Federal Reserve revisando para cima as projeções de crescimento e de inflação dos Estados Unidos, com dirigentes passando a prever juros mais altos no próximo ano. No placar de bilionários do dia, Elon Musk ganhou US$ 8,4 bilhões e chegou a US$ 865,1 bilhões, enquanto Steve Ballmer perdeu US$ 4,8 bilhões.",
+            "No Brasil, a newsletter destacou a CBS de 10,5% aprovada no Senado, abaixo do cálculo do TCU, e o Banco do Brasil, que após rever o lucro de 2026 para até R$ 11 bilhões aposta na renegociação de dívidas rurais para retomar resultados em 2027 e prevê cortar até 2,5 mil vagas. Houve ainda dois conteúdos patrocinados, sobre os 65 anos do Banco Sofisa e o novo cartão de alta renda do BB com a Mastercard, e notas sobre uma calculadora de IA para decisões de quimioterapia no câncer de mama, ataque hacker a serviços de água nos EUA e a queda das vendas de casas usadas americanas ao menor nível em quase 16 anos."
           ]
         },
         {
           "newsletter": "Lawletter",
-          "titulo": "Maioridade penal passa na comissão e CBS segue sem alíquota",
+          "titulo": "OAB vai ao STF contra as novas custas da Justiça Federal",
           "paragrafos": [
-            "A Lawletter detalha a aprovação, por 22 a 7, da PEC 32/2015 na comissão especial: a redução para 16 anos alcança todos os crimes, PT, PSOL e PCdoB questionam a constitucionalidade, e mesmo se promulgada a mudança não seria imediata, já que o Congresso teria até 180 dias para votar a lei regulamentadora e atos anteriores seguiriam regidos pelo ECA. A votação no plenário depende de Hugo Motta.",
-            "Sobre a reforma tributária, faltam 23 dias para a cobrança da CBS e a alíquota ainda não foi fixada. O cálculo do TCU chegou a 11,3%, o relator Eduardo Braga achou alto e pediu mais tempo; se o Senado não decidir, vale provisoriamente a referência do TCU, o que na prática deixaria a CBS em 11,2% em 2027 e 2028. Em direito ambiental, um advogado orienta quem usa a licença por adesão e compromisso a guardar provas do cumprimento das condicionantes enquanto o STF não julga a lei do licenciamento.",
-            "A edição traz ainda o caso do TRT-2 que multou em 10% do valor da causa uma empresa que escondeu texto em fonte branca numa peça para manipular a IA da Justiça do Trabalho (prompt injection), com ofícios à OAB e ao MPF; o entendimento do TJSP de que o habite-se não livra a construtora da multa por atraso se o imóvel não é entregue; o STJ, que vai fixar tese sobre dano moral em ação de improbidade; o TST, que enquadrou como bancários engenheiros que avaliavam imóveis no BB; e o TRF4, que dispensou comprovante de residência para pessoa em situação de rua. No resumo rápido, a nova lei que dá até dez anos para produtores rurais renegociarem dívidas."
+            "A Lawletter desta quinta abriu com a ofensiva da OAB no Supremo contra a nova tabela de custas da Justiça Federal e do STJ, que passa a valer em 1º de janeiro. Pela conta da entidade, o piso das ações cíveis sobe de cerca de R$ 10 para R$ 193 e o teto passa de quase R$ 2 mil para mais de R$ 107 mil, o que dificultaria o acesso à Justiça. Uma segunda ação contesta o repasse de 15% das custas a fundos do MPU e da DPU. O relator, Cristiano Zanin, pediu informações com urgência ao Planalto e ao Congresso.",
+            "Sobre a CBS, a newsletter explica que a alíquota de 10,5% fica abaixo dos 11,3% do TCU porque o relator aposta em menos sonegação com o split payment, e que a alíquota efetiva média sobre o consumo das famílias seria de 7,1%. Se a resolução não fosse aprovada até 22 de dezembro, valeria o número do TCU. Um quadro didático lembrou que a declaração tributária continua obrigatória mesmo sem imposto a pagar.",
+            "Nas decisões: o TJSP absolveu um homem condenado a oito anos com base apenas num reconhecimento feito na delegacia sem seguir o Código de Processo Penal; o TST mandou pagar em dobro os salários de uma supervisora dispensada após afastamento por fibromialgia, por dispensa discriminatória; e o STJ decidiu que milhas com valor econômico entram na herança, derrubando a regra do Smiles que as cancelava. Um artigo defende que franqueadoras comprovem com documentos o uso do fundo de propaganda. No resumo rápido: o STF validou a consulta prévia a povos indígenas sem poder de veto, a AGU processa influenciadores de bets e avança no Senado o projeto que garante sustentação oral em habeas corpus."
           ]
         },
         {
-          "newsletter": "Forbes Money (Forbes Brasil), edição de 8/12",
-          "titulo": "Citi diz que ajuste via imposto é menos eficiente e só vê Selic caindo em 2028",
+          "newsletter": "Update Diário",
+          "titulo": "Relator troca IOF por IR de 5% em LCI e LCA novas",
           "paragrafos": [
-            "Edição recebida na noite de terça, 8 de dezembro. A Forbes Money destaca a avaliação do economista-chefe do Citi de que um ajuste fiscal baseado em impostos é menos eficiente; com juros altos e expectativas de inflação desancoradas, o banco projeta PIB de apenas 0,8% em 2027 e cortes na Selic só em 2028.",
-            "A edição registra que o dólar subiu mais de 1% com a desconfiança fiscal e a expectativa pela Superquarta de Fed e Copom, e que o pacote frustrou o mercado por não dar clareza sobre a trajetória da dívida pública. Também cita a proposta de taxar em 5% as receitas de big techs, o ranking dos pilotos mais bem pagos da Fórmula 1, o fato de 25 das 100 mulheres mais poderosas do mundo atuarem em negócios ligados ao agro e o sobe e desce dos bilionários (Elon Musk ganhou US$ 35,5 bilhões no dia). Há conteúdos patrocinados sobre a nova loja da Dell Anno e o novo aplicativo da Ágora."
+            "O Update Diário abriu com a proposta do relator do pacote fiscal na Câmara, Cláudio Cajado, de cobrar 5% de Imposto de Renda sobre rendimentos de LCI, LCA, CRI e CRA emitidos depois da lei, no lugar do IOF que o governo queria por decreto. Quem já tem esses títulos segue isento. Para atender a Frente Parlamentar da Agropecuária, o relator tirou a renda rural do imposto mínimo das altas rendas, item que valia R$ 6 bilhões. A Cide-Digital de 5% sobre big techs ficou, com alíquota menor para quem emprega muito com carteira, e o texto ainda libera a venda de cigarros eletrônicos, tributados como cigarro. O Mercado Livre diz que a Cide lhe custaria R$ 1,5 bilhão em 2027.",
+            "Em juros, o Copom manteve a Selic em 13,75% pela segunda reunião seguida, sem indicar quando volta a cortar, com inflação projetada acima do teto da meta; nos EUA o Fed subiu a taxa para a faixa de 4% a 4,25% e prevê mais duas altas em 2027, o que encurta o diferencial que atrai dólares ao Brasil. O Nubank prometeu retorno sobre o patrimônio acima de 40% até 2031 e anunciou recompra de US$ 2 bilhões, e a Abrainc listou 61 cidades pequenas onde a faixa 2 do Minha Casa, Minha Vida travou porque a obra não cabe no teto de preço.",
+            "Nas notas: o salário mínimo deve ir de R$ 1.621 para cerca de R$ 1.744; a Cosan vendeu 10% da Rumo à chinesa Cofco por R$ 3,4 bilhões; a Globo vai encerrar o Cartola FC após 21 anos; o Spotify demitiu 400 pessoas; o app Moises abriu estúdio gratuito em São Paulo; e o governo Trump vai investigar JBS e National Beef. O case do dia foi a Prati-Donaduzzi, que certificou fábrica para vender genéricos na Europa a partir de 2028. Na agenda, a votação em Israel da coalizão que pode tirar Netanyahu e o IPCA de novembro, nesta sexta."
           ]
         },
         {
-          "newsletter": "Forbes Money (Forbes Brasil), edição de 9/12",
-          "titulo": "Musk lidera ganhos entre os dez mais ricos do mundo em 2026",
+          "newsletter": "Forbes Daily (Forbes Brasil)",
+          "titulo": "Abrainc diz que tributar LCI pode tirar 1,4 milhão de compradores",
           "paragrafos": [
-            "A edição desta quarta da Forbes Money traz o balanço de 2026 entre os dez maiores bilionários: Elon Musk acrescentou US$ 164 bilhões à fortuna, enquanto Larry Ellison perdeu US$ 95 bilhões. Outra reportagem mostra o que os super-ricos querem em suas casas e como a arquitetura autoral, com projetos assinados que valorizam mais, ganhou espaço em São Paulo.",
-            "O resto é mais leve ou patrocinado: o novo cartão de alta renda do Banco do Brasil com a Mastercard, a trajetória do Banco Sofisa no digital, as \"lit girls\", a rota do onigiri em São Paulo e o carro mais rápido do mundo que dispensa carteira. Em relação à Forbes Daily, repete parte das pautas e não traz notícias econômicas novas."
+            "A Forbes Daily destacou o alerta do presidente da Abrainc: a cobrança sobre a LCI prevista no pacote fiscal encareceria o crédito habitacional e poderia tirar até 1,4 milhão de compradores do mercado, com efeito líquido negativo de cerca de R$ 2 bilhões na arrecadação. É um contraponto direto à mudança do relator, que trocou o IOF por um IR de 5% só para títulos novos.",
+            "A edição trouxe ainda o perfil de Greg Abel, sucessor de Warren Buffett, sob cuja gestão as ações da Berkshire sobem 16%, mais que o dobro do S&P 500; a entrevista com os filhos de Mauricio de Sousa sobre a sucessão de um império de gibis e licenças avaliado em R$ 2 bilhões, que projeta crescer 60% em três anos; o Salon du Chocolat trazido ao Brasil com meta de R$ 20 milhões em negócios; os 25 anos da estilista Adriana Degreas; e dois patrocinados, um episódio do Forbes Cast sobre IA e empreendedorismo e outro sobre mulheres donas de negócios no iFood."
+          ]
+        },
+        {
+          "newsletter": "Brasis (Ajor)",
+          "titulo": "PF não vê indício penal contra Mendonça no caso Master",
+          "paragrafos": [
+            "A Brasis, curadoria do jornalismo digital independente, abriu com os relatórios da Polícia Federal entregues ao STF sobre menções a quatro ministros na investigação do Banco Master. No único documento público, sobre André Mendonça, a PF diz não haver elementos de relevância penal, embora a análise não esteja concluída. Em seguida, o Senado informou ao STF que suspendeu R$ 79,4 milhões em emendas de Flávio Bolsonaro, que viajou aos EUA sem avisar a Casa, depois de ser intimado a entregar o passaporte; Flávio Dino entendeu que o mandato exercido do exterior nessas condições não é legítimo.",
+            "A newsletter tratou ainda da alta dos alimentos, que gerou mais de 325 mil publicações nas redes em novembro; segundo especialistas, o efeito do El Niño nos preços deve ficar mais forte no início de 2027, e o BC estima meio ponto a mais de inflação. A jornada máxima cai de 44 para 42 horas em 16 de dezembro e chegará a 40 em dezembro de 2027, alcançando ao menos 46,6 milhões de trabalhadores.",
+            "Nas outras histórias: a ceramista Irinéia, do quilombo de Muquém, em Alagoas; a disputa de um vereador de Rio Branco por uma fazenda de 4,2 mil hectares sobreposta a área de seringueiros no Amazonas; as rondas de moradores contra incêndios num assentamento em Santarém; a absolvição do museólogo Mário Chagas, afastado do Museu da República na gestão do acervo afro-brasileiro Nosso Sagrado; um podcast com o escritor Thallys Braga; e um estudo da PUC-Rio mostrando que brasileiros confiam mais que anglófonos em assistentes de voz que explicam suas decisões."
+          ]
+        },
+        {
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Mauricio de Sousa vira império de R$ 2 bilhões",
+          "paragrafos": [
+            "A segunda Forbes Money do período, recebida nesta quinta, repetiu como manchete a entrevista exclusiva com os filhos de Mauricio de Sousa sobre a sucessão e os planos da empresa, que soma R$ 2 bilhões com gibis e licenciamentos e mira crescer 60% em três anos. Também reaproveitou o perfil de Greg Abel, cuja gestão já rende à Berkshire o dobro do S&P 500.",
+            "Completam a edição os patrocinados sobre IA e empreendedorismo (Berthier Ribeiro-Neto e Vitor Olivier no Forbes Cast) e sobre empreendedoras no iFood, além de notas sobre Marcella Tranchesi, que triplicou seu negócio de bolos caseiros, os 25 anos de Adriana Degreas e o Salon du Chocolat no Brasil. Em relação à Forbes Daily, não há notícia nova de peso: é uma seleção com outra ordem."
+          ]
+        },
+        {
+          "newsletter": "JOTA Principal",
+          "titulo": "Lula prioriza ajuste fiscal possível e deixa bandeiras para 2027",
+          "paragrafos": [
+            "A edição 376 do JOTA Principal analisa que Lula aproveita seu melhor momento de governabilidade para aprovar um ajuste fiscal viável, enquanto promessas como a tarifa zero no transporte ficam para 2027. A Câmara aprovou o projeto da Cide sobre big techs e do IR sobre LCI e LCA, medidas antes barradas, num clima de lua de mel com o centrão, que espera ganhar espaço no novo governo; o próprio relator, Claudio Cajado, foi indicado pelo PP para a Esplanada. A MP do fim das bets, porém, caiu no limbo, e o governo teme um Congresso mais à direita no ano que vem.",
+            "No Senado, a votação da PEC com a segunda parte do ajuste, que corta emendas, foi adiada para esta quinta depois de quase cinco horas de sessão e um impasse sobre o Fundeb e um fundo com recursos do pré-sal, temas que vão a votação em destaque. Já a resolução da CBS de 10,5% foi aprovada no plenário em votação simbólica e segue direto para promulgação; ela também fixa em 39,6% o redutor para compras governamentais.",
+            "O Senado aprovou ainda a regulação do vídeo sob demanda, com cota de 10% de obras brasileiras e uma exceção criticada pelo setor audiovisual; o governo tenta votar na semana que vem a regulação concorrencial dos mercados digitais, enquanto o marco da IA segue sem data. Edson Fachin arquivou um inquérito contra Bolsonaro sobre vazamento de investigação sigilosa, e a AGU pede R$ 29,5 milhões de dez influenciadores, entre eles Raquel Brito, por propaganda de bets proibidas."
+          ]
+        },
+        {
+          "newsletter": "Radar InfoMoney",
+          "titulo": "Anvisa aprova duas novas canetas emagrecedoras",
+          "paragrafos": [
+            "O Radar InfoMoney reuniu as matérias mais lidas da semana. No topo, a Anvisa aprovou duas novas canetas para tratamento da obesidade, e 18 produtos com semaglutida já têm registro após a queda da patente, o que acirra a concorrência nesse mercado. Também em destaque: a Colômbia avança com imposto de 40% sobre o lucro de grandes empresas e uma coluna sobre o suposto almoço grátis do mercado em 2027.",
+            "Completam a lista: decisões de fim de ano que reduzem o IR de 2027; empresas pagando mais de US$ 200 mil para profissionais que vigiam erros da IA; um processo contra a OpenAI por um ataque no Canadá que o ChatGPT não impediu; um robô militar humanoide apresentado pela China; a ação do MP para retirar a réplica da Estátua da Liberdade de uma loja da Havan; o perdão póstumo de Trump a Billie Holiday; carteiras antigas de bitcoin que movimentaram US$ 1,2 bilhão; os limites legais para não deixar herança aos filhos; e um curso gratuito de IA."
           ]
         }
       ],
-      "por_que_importa": "O dia é decisivo para o ajuste fiscal: o Congresso vota o pacote com o corte de emendas encolhido para cerca de R$ 11 bilhões, o que desloca o peso do ajuste para impostos novos sobre bancos, agro e big techs, justamente o que o mercado vê como menos eficiente. Isso coincide com a Superquarta de Fed e Copom e com o dólar em alta, e o desenho final pode influenciar juros e crescimento em 2027. Em paralelo, a PEC da maioridade penal e a alíquota da CBS, que precisa estar definida antes de janeiro, mostram um Congresso acelerando pautas de grande impacto às vésperas do recesso."
+      "por_que_importa": "O pacote fiscal entrou na reta final e mexe direto no bolso: a Câmara aprovou a Cide das big techs e o IR de 5% em LCI e LCA novas, o Senado concluiu a CBS de 10,5% e vota hoje a PEC que corta emendas. As newsletters divergem no foco: Update e JOTA explicam o que muda e o jogo político com o centrão; a Forbes traz o alerta do setor imobiliário; a Lawletter detalha os efeitos jurídicos da CBS e das novas custas judiciais, que encarecem processar a partir de janeiro. No pano de fundo, Copom parado em 13,75% e Fed subindo juros reduzem o espaço para alívio monetário em 2027, enquanto o caso Master e as emendas de Flávio Bolsonaro mantêm o STF no centro do noticiário político."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "the news sports",
-          "titulo": "Palmeiras estreia no Mundial e Inter deve até a faxineiros",
-          "paragrafos": [
-            "A the news sports abre com a estreia do Palmeiras na Copa Intercontinental, contra o Toluca, hoje às 14h; se passar também pelo Mamelodi Sundowns no sábado, o time de Abel Ferreira chega à final contra o PSG. Na enquete de ontem, 38% dos leitores apostaram que o Palmeiras perde a final.",
-            "O destaque do futebol brasileiro é a crise do Internacional, rebaixado à Série B: segundo a ESPN, o clube informou à Justiça mais de R$ 16,5 milhões em dívidas com funcionários como pedreiros, faxineiros e vigilantes, com dívida total perto de R$ 900 milhões, e há relatos de jogadores pagando salários de funcionários e até meias. O presidente Alessandro Barcellos sai em janeiro.",
-            "Nas manchetes: o volante André comunicou ao Corinthians a possibilidade de rescisão por salários atrasados e negocia com o Napoli; Spurs e Celtics fazem a final da NBA Cup; Messi virou boneco Ken; o São Paulo paga a última parcela da dívida com Daniel Alves; Cole Palmer e Morgan Rogers foram expulsos de um hotel de luxo; André Jardine está perto do Orlando City; o Tigres quer Fernando Diniz; a GE TV superou a CazéTV em audiência no Brasileirão; e Mozart volta ao Mirassol. A agenda do dia inclui Arsenal x Real Madrid e Liverpool x Porto pela Champions."
-          ]
-        },
-        {
           "newsletter": "The Athletic FC",
-          "titulo": "Raphinha decide contra o City e vira o melhor do mundo no momento",
+          "titulo": "Golaço de Mbappé derruba o Arsenal na Champions",
           "paragrafos": [
-            "A newsletter de futebol do The Athletic, escrita por Phil Hay, defende que Raphinha é hoje o melhor jogador do mundo em forma: o gol da vitória do Barcelona por 2 a 1 sobre o Manchester City foi seu 26º no clube na temporada, e ele passou em branco em só seis jogos. O texto lembra que o Barça já cogitou vendê-lo e que ele brigou pela transferência do Leeds em 2022.",
-            "Na Champions, o PSG empatou com o Aston Villa no fim e o Bayern perdeu de 5 a 3 para o Slavia Praga em casa, ficando em 16º. O noticiário inclui os ônibus usados como isca pelo Manchester United para evitar protestos, a Fifa ainda devendo a quem revendeu ingressos da Copa de 2026, o painel de arbitragem da Premier League admitindo erros a favor do Arsenal contra o City, Robbie Keane perto do NYCFC e a polêmica sobre torcedores no futebol feminino inglês.",
-            "Há ainda a vitória histórica do Betis por 6 a 5 sobre o Atlético de Madrid, placar inédito nas cinco grandes ligas desde 1992, a análise de que o famoso gol de Thiago contra o Porto em 2021 tocou no gramado, a crise do Real Madrid desde o clássico e a lesão no tendão de Aquiles do presidente Florentino Pérez."
-          ]
-        },
-        {
-          "newsletter": "The Athletic Daily",
-          "titulo": "United usa ônibus-isca para driblar protestos de torcedores",
-          "paragrafos": [
-            "O resumo diário do The Athletic destaca como o Manchester United recorreu a ônibus-isca, horários antecipados e polícia no centro de treinamento para evitar protestos antes do jogo contra o RB Leipzig, que terminou 1 a 1 com boas atuações de Mount e Zirkzee.",
-            "Também lista um relatório global sobre premiação e estrutura no futebol feminino, o painel que considerou irregular o empate do Arsenal contra o City, um teste de cronômetro de oito segundos para o segundo saque no tênis, a garantia de Seb Coe de que o novo estádio do United não depende de ficar na primeira divisão, vaias a Pat Cummins na Austrália, a fase ruim do Real Madrid e um resumo da rodada da Champions com a derrota do Bayern e uma briga generalizada."
+            "A newsletter de futebol do The Athletic, assinada por Phil Hay, abriu com a vitória do Real Madrid por 4 a 2 sobre o Arsenal, em Londres. Mbappé marcou aos 87 segundos e, depois, fez um gol descrito como dos maiores da história da Champions: arrancou do próprio campo, ganhou de Konsa na força e na velocidade, cortou o zagueiro e finalizou. O Arsenal insistiu na linha alta e na marcação individual e foi punido; o Real manteve campanha perfeita e Mourinho chegou ao jogo de número 200 no clube. O Inter fez um golaço com Dimarco, mas perdeu para o Dortmund no último lance, e o Porto virou sobre o Liverpool em Anfield: pela primeira vez desde 2014-15, nenhum inglês venceu na rodada.",
+            "No noticiário: a Suprema Corte espanhola manteve a absolvição de Daniel Alves, e o Barcelona cancelou a entrevista que ele daria no Camp Nou; o Manchester City se opôs a que rivais custeiem a defesa da Premier League em eventuais processos; a Ligue 1 fechou contrato de TV de 1,25 bilhão de libras com a beIN e encerra seu streaming próprio; Christian Eriksen se aposentou aos 34 anos; o técnico do Norwich, Philippe Clement, se afastou para tratar um câncer; a liga saudita vai ampliar o limite de estrangeiros de 10 para 16; e André Jardine deve assumir o Orlando City.",
+            "A edição mostrou ainda que a seleção masculina dos EUA está há dois anos, 34 jogos seguidos, sem atuar fora de casa, um recorde mundial, e que a Copa do Mundo feminina de 2027 terá premiação dobrada, cerca de US$ 220 milhões, ainda muito abaixo da masculina. Também: Raphinha pode ameaçar o recorde de 50 gols de Messi em La Liga, Messi virou boneco Ken da Mattel e a torcida do Betis jogou milhares de ursinhos de pelúcia no gramado para doação."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "Final da NBA Cup será Spurs x Celtics",
+          "titulo": "Polêmica dos músculos de plástico agita o fisiculturismo",
           "paragrafos": [
-            "A Pulse abre com a final da NBA Cup definida: os Celtics venceram os Hawks por 111 a 97 e os Spurs passaram pelos Grizzlies por 109 a 91; a decisão é na sexta, em Indianápolis. A newsletter nota que os dois últimos campeões da NBA jogaram a final da Copa. O texto principal trata do impacto de LeBron James na Filadélfia, com os 76ers líderes do Leste (18 a 6).",
-            "No noticiário: um ex-funcionário processa a Universidade da Carolina do Norte acusando o ex-gerente Michael Lombardi de racismo e Bill Belichick de omissão; Michigan conversou com Jake Dickert, do Wake Forest, para técnico; o Vikings perdeu Andrew Van Ginkel; Eli Manning e Gronkowski avançaram no Hall da Fama; o Indiana Fever contratou Becky Bonner como gerente-geral; e Tyson Fury boicota a BBC antes da luta com Anthony Joshua. Há também um simulador do sorteio da Copa do Mundo feminina de 2027, marcado para sexta."
+            "A Pulse, de Chris Branch, abriu com uma investigação sobre o fisiculturismo: a campeã Sarah Villegas virou pária depois de acusar uma colega de injetar plástico nas pernas para aumentar o volume dos músculos. Não é proibido pelas regras, mas expõe uma controvérsia maior sobre os limites do esporte. Em seguida, um debate sobre qual reconstrução é mais promissora na NFL, a do Colts (3 vitórias e 9 derrotas, já em reformulação total) ou a do Eagles (4 e 8, com mais talento e mais salários comprometidos).",
+            "Nas notícias: o técnico Jake Dickert admitiu ao elenco do Wake Forest que conversa com Michigan; o ex-jogador da NBA Malik Beasley se declarou culpado de manipular jogadas para apostas; o grupo Bally's processa o Athletics pelo estádio de Las Vegas; Tyreek Hill foi suspenso pelo resto da temporada; o futuro do programa Inside the NBA está em dúvida; a McLaren recorre de punição a Lando Norris em Abu Dhabi; e Madison Keys está fora do Australian Open de 2027. Entre as leituras recomendadas, a dieta de 30 mil calorias de cavalos olímpicos, uma crítica dura a Jerry Jones e um teste de relógio de oito segundos para o saque no tênis."
           ]
         },
         {
-          "newsletter": "MoneyCall (The Athletic)",
-          "titulo": "Quem substitui Troy Aikman no Monday Night Football?",
+          "newsletter": "the news sports",
+          "titulo": "Palmeiras vence o Toluca e avança no Intercontinental",
           "paragrafos": [
-            "A newsletter semanal de negócios do esporte, de Dan Shanoff, discute quem pode substituir Troy Aikman ao lado de Joe Buck na ESPN depois da Super Bowl: Greg Olsen aparece como opção sensata, Peyton Manning como sonho difícil e Travis Kelce como caro demais. Aikman, que saiu em meio a desentendimentos com Buck, pode virar dirigente na NFL.",
-            "Outros temas: o sorteio da Copa feminina de 2027, primeira transmissão da Netflix; a Fifa ainda sem parceiro de TV nos EUA para a Copa de 2030, com a ESPN fora; o lockout da MLB sem solução; a expansão da NBA, com Las Vegas cada vez mais perto; e a discussão sobre a perda de importância dos bowls no futebol americano universitário. Em números, Michigan deve pagar cerca de US$ 35 milhões ao técnico demitido Kyle Whittingham, e o Bears x Lions de Ação de Graças teve 50,2 milhões de espectadores."
+            "A tns sports abriu com o Pipe Masters, no Havaí, que decide os títulos mundiais de surfe até 20 de dezembro, com cinco brasileiros na briga: Gabriel Medina, Yago Dora, Italo Ferreira, Miguel Pupo e Luana Silva. O principal assunto foi a eleição de Jalen Brunson, do Knicks, como Atleta do Ano da revista TIME, depois de liderar a pontuação dos playoffs (28,4 por jogo) e marcar 45 pontos no jogo do título contra o Spurs; ele é só o quarto escolhido de segunda rodada do draft a virar MVP das finais.",
+            "A newsletter tratou do projeto que vai recriar com inteligência artificial a final da Sul-Americana de 2016 entre Chapecoense e Atlético Nacional, a ser exibida em 26 de janeiro com renda para as famílias das vítimas, iniciativa muito criticada nas redes como mórbida. Também registrou o fim do Cartola FC após 21 anos, por resultados financeiros negativos, com cerca de 30 demissões.",
+            "No giro de manchetes: o Palmeiras venceu o Toluca por 2 a 1, gols de Flaco López e Ramón Sosa, e enfrenta o Mamelodi Sundowns na semifinal do Intercontinental; o São Paulo está perto de fechar com Rafael Guanaes, do Mirassol; Daniel Alves teve a absolvição confirmada sem possibilidade de recurso; o volante André obteve liminar para rescindir com o Corinthians e pode sair de graça; e uma revista com a primeira capa de Michael Jordan foi leiloada por R$ 3,2 milhões. A agenda do dia incluiu Europa League, a decisão do Pipe Masters, o Mundial feminino de vôlei e Patriots x Vikings na NFL."
           ]
         },
         {
-          "newsletter": "The Athletic (NFL – mais lidas da semana)",
-          "titulo": "Rodgers, McCarthy e a corrida dos playoffs lideram a semana na NFL",
+          "newsletter": "Opta Analyst",
+          "titulo": "Mbappé pode viver a melhor fase da carreira",
           "paragrafos": [
-            "E-mail de seleção com as reportagens de NFL mais lidas da semana: a rixa antiga entre Aaron Rodgers e Mike McCarthy; bastidores sobre as dificuldades de Sam Darnold, o futuro de Mike Tomlin e a chance de Shedeur Sanders; a revisão dos níveis de quarterbacks, com a ascensão de J.J. McCarthy e a queda de Justin Herbert; a multa de US$ 550 mil aos Saints por atrasar o jogo após lesão de Tyler Shough; e o quadro dos playoffs depois da vitória dos Patriots sobre os Bills."
+            "A Opta Analyst usou os números para perguntar se Mbappé vive o melhor momento da carreira, depois dos dois gols no início dos 4 a 2 do Real sobre o Arsenal, com destaque para a disputa vencida contra Konsa no segundo gol. É o mesmo jogo destacado pelo The Athletic, aqui com abordagem estatística.",
+            "A seleção semanal trouxe ainda: uma Premier League talvez mais imprevisível que nunca, com Manchester United na zona de rebaixamento, Arsenal oscilando e Brighton em quarto; cenários bons e ruins para a Inglaterra no sorteio da Copa feminina de 2027, nesta sexta; dicas de Fantasy para a rodada 15; o que o Tottenham de Roberto De Zerbi pode alcançar depois de dominar o clássico do norte de Londres; e os sinais de fragilidade defensiva do Manchester City na liga feminina inglesa."
+          ]
+        },
+        {
+          "newsletter": "Negócios do Esporte (Cesar Grafietti)",
+          "titulo": "Recuperação judicial vira licença para gastar no futebol",
+          "paragrafos": [
+            "Cesar Grafietti volta às recuperações judiciais no futebol e alerta para uma possível enxurrada de pedidos de clubes, SAFs e associações em 2027. O ponto central é que a lei de recuperação judicial não foi pensada para o esporte e que juízes, sem conhecer a indústria, acabam suspendendo pagamentos e sanções esportivas enquanto os clubes seguem contratando.",
+            "O exemplo é a Ponte Preta, punida pela ANRESF, da qual o autor é diretor, com transfer ban por atrasos de salários e encargos desde 2025. O clube foi rebaixado na Série B, conseguiu uma cautelar para suspender a sanção e já soma 14 contratações para 2027. Para Grafietti, o transfer ban protege a competição e não um credor específico; ele propõe alternativas como teto de folha e limite de contratações durante a recuperação, e pede que a Justiça respeite a autonomia esportiva prevista na Constituição."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Daily",
+          "titulo": "Por que Messi virou boneco Ken antes de Cristiano Ronaldo",
+          "paragrafos": [
+            "O resumo diário do The Athletic destacou a escolha de Messi pela Mattel para a coleção de bonecos Ken, justificada pela influência dele na moda e no entretenimento. Também listou: Ben Ainslie dizendo que a briga com Jim Ratcliffe criou um clima de cerco na campanha britânica da America's Cup; o Manchester United acertando jogos de pré-temporada no Vietnã; o rival de Infantino na FIFA, Philippe Diallo, desistindo de ir ao sorteio da Copa feminina no Rio; e a expectativa de volta de Van Dijk contra o Leeds.",
+            "Entre as análises, a goleada do Real sobre o Arsenal, Manchester como cidade reconstruída por dinheiro de Abu Dhabi e agora sob a sombra do caso do City, a anatomia dos protestos de torcedores do United e como o processo contra o City pode afetar sua vaga na Champions, além do recuo do Barcelona sobre a entrevista de Daniel Alves."
           ]
         }
       ],
-      "por_que_importa": "O Palmeiras entra em campo hoje no Mundial com a chance de chegar a uma final contra o PSG, o principal assunto do futebol brasileiro na semana. Ao mesmo tempo, a crise do Internacional mostra como a dívida pode atingir até os funcionários mais modestos de um clube grande. Lá fora, a fase de Raphinha e a noite de Arsenal x Real Madrid movimentam a Champions, enquanto a NBA Cup e a sucessão de Aikman na ESPN mostram como o calendário e a TV pesam no negócio do esporte americano."
+      "por_que_importa": "Mbappé dominou o dia: o golaço contra o Arsenal aparece em três newsletters, com leituras diferentes, crônica no The Athletic, números na Opta e viral no the news. Para o torcedor brasileiro, o Palmeiras está a dois jogos do título intercontinental e o mercado nacional ferve com Guanaes no São Paulo e a saída de André do Corinthians via Justiça. O texto de Grafietti ajuda a entender o pano de fundo: decisões judiciais que suspendem punições esportivas podem distorcer a disputa em 2027. O fim do Cartola e a confirmação da absolvição de Daniel Alves completam a pauta."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "Herói Clube",
-          "titulo": "Morre Frank Miller, gênio que redefiniu os quadrinhos",
+          "newsletter": "YOUPIX",
+          "titulo": "Geração Z chega aos 30 sem se sentir adulta",
           "paragrafos": [
-            "Edição recebida na noite de terça, 8 de dezembro. Odair Braz Junior lamenta a morte de Frank Miller, aos 69 anos, no domingo (6), divulgada na terça. O texto o coloca como talvez o quadrinista mais influente da história, lembra que ele salvou o Demolidor do cancelamento nos anos 1980 e cita Ronin, Batman: O Cavaleiro das Trevas, Batman: Ano Um, A Queda de Murdock, Elektra Assassina, Sin City e 300.",
-            "O autor destaca a influência de Miller no cinema, de Sin City e 300 ao Batman de Ben Affleck, e encerra com uma lista de HQs fundamentais do artista."
+            "Edição recebida na noite de quarta, 9 de dezembro. A YOUPIX apresentou o estudo 'GenZ Faz 30 Anos', do Observatório de Novas Gerações da Trope-se, que ouviu 6.934 jovens de 17 a 30 anos. Só 39% se sentem totalmente adultos, e mesmo entre 26 e 30 anos 42% sentem que falta algo. A renda pesa: 34% se sentem adultos entre quem ganha até R$ 2 mil, contra 68% na faixa de R$ 10 mil a R$ 20 mil, e 71% apontam a responsabilidade financeira como o principal marco.",
+            "A mensagem para marcas e agências é que essa geração trabalha, faz contas e planeja, e não se reconhece em comunicação pensada para adolescentes. A pesquisa virou a série documental 'Logo na Minha Vez', da Exame com a Trope-se, em quatro episódios; o primeiro, sobre moradia, já está no YouTube e o segundo sai em 14 de dezembro."
           ]
         },
         {
-          "newsletter": "JUDÃO",
-          "titulo": "O difícil adeus a Frank Miller e a criação de Elektra",
+          "newsletter": "CESAR Insights",
+          "titulo": "CESAR vira Centro Nacional de Supercomputação",
           "paragrafos": [
-            "Edição recebida na noite de terça, 8 de dezembro. O JUDÃO também noticia a morte de Frank Miller, informando como causa doença cardiovascular por aterosclerose, e oferece uma leitura mais crítica: além das obras-primas, lembra as polêmicas dos últimos 25 anos, como O Cavaleiro das Trevas 2, declarações desastradas e sinais de saúde frágil, e cita a parceria com o brasileiro Rafael Grampá e as três vindas à CCXP.",
-            "O autor relata ter visto o primeiro painel de Miller na CCXP em 2015 e republica um longo artigo sobre a criação de Elektra: a Nova York decadente dos anos 1970 como inspiração, a estreia de Miller como roteirista do Demolidor em 1981, a morte e o retorno da personagem, o acordo informal que a manteve longe do Demolidor por mais de dez anos e a frase do artista de que as versões posteriores \"não são ela\"."
+            "Na última edição do ano, o CESAR, do Recife, celebrou o reconhecimento pelo Ministério da Ciência e Tecnologia como Centro Nacional de Processamento de Alto Desempenho, o segundo do Nordeste. Com isso, passa a integrar a rede nacional de supercomputação, ligada ao Plano Brasileiro de Inteligência Artificial, para apoiar pesquisa científica e soluções tecnológicas.",
+            "A newsletter trouxe ainda textos sobre as competências que equipes precisam para trabalhar com IA, o potencial do chamado comércio agêntico no setor financeiro e o alerta de um pesquisador da CESAR School de que concluir tarefas com IA não é o mesmo que aprender. Resumiu os aprendizados do festival REC'n'Play 2026, convidou para o CISSA Experience de cibersegurança, gratuito e híbrido, em 10 e 11 de dezembro, e registrou parcerias em computação quântica, o programa Recife Resolve com a prefeitura e a festa de 30 anos da instituição, com frevo do Maestro Spok."
           ]
         },
         {
-          "newsletter": "Clube Boa Noite Internet (Cris Dias)",
-          "titulo": "Twitter, de festa aberta a plataforma zumbi",
+          "newsletter": "YPX News #85 (YOUPIX)",
+          "titulo": "Vem Aí 2027: a creator economy precisa mostrar a conta",
           "paragrafos": [
-            "Edição recebida na noite de terça, 8 de dezembro. Cris Dias resume e comenta o capítulo sobre o Twitter do livro Enshittification, de Cory Doctorow: o único dos quatro estudos de caso em que a degradação deu prejuízo à própria dona sem matar o serviço, o que o autor chama de plataforma zumbi. A primeira fase foi de API aberta, ferramentas de terceiros e recursos criados pelos usuários, como retuíte, hashtag e respostas com arroba.",
-            "A segunda fase veio com os anúncios em 2008 e a exposição a governos autoritários, como o da Turquia; a terceira, com a compra por Elon Musk e a demissão da maior parte da moderação. Cris corrige um número do livro: os US$ 22,4 bilhões citados eram o que Musk precisava pôr do próprio bolso, enquanto o empréstimo dos bancos foi de US$ 13 bilhões, e lembra as vendas do X para a xAI e da xAI para a SpaceX."
+            "A YPX News adiantou o relatório 'Vem Aí 2027', dividido em seis capítulos. No balanço das apostas anteriores, duas se confirmaram (TikTok Shop e creators como a nova Hollywood, com a CazéTV transmitindo a Copa) e duas falharam (o Instagram segue dominante, com 97% das marcas fechando trabalhos lá, e a publicidade isolada não acabou). Pela primeira vez desde 2017, a importância da influência no plano de comunicação recuou, de 82% para 79% dos anunciantes, e a falta de prova de retorno continua sendo a barreira.",
+            "O YouTube já tem 22,2% do consumo de vídeo nas casas medidas, contra 54% da TV aberta, mas só 35% das marcas o citam entre as plataformas onde mais contratam. No varejo, o TikTok Shop multiplicou por 102 as vendas diárias em um ano e 42% das marcas já usam afiliados, mas creators enfrentam devoluções, taxas e prazos de pagamento de até 120 dias. A YOUPIX resume o ano com a ideia de que a novidade de 2027 é mostrar os números, e aposta em afiliados mais transparentes, mais verba para o YouTube, reconhecimento oficial da profissão e prazos de pagamento justos.",
+            "Também na edição: a reflexão sobre profissionais que terceirizam tanto para a IA que só repassam recados, a parceria que permite comprar anúncios na Netflix pela rede de publicidade do Mercado Livre, usando dados de 131 milhões de compradores, e o uso de collabs no Instagram nas eleições para furar bolhas."
           ]
         },
         {
-          "newsletter": "Splash – Dicas de Filmes e Séries (UOL)",
-          "titulo": "CCXP26 bate recordes e tem Robert Downey Jr. de surpresa",
+          "newsletter": "the news business",
+          "titulo": "Dario Amodei é a Personalidade do Ano da TIME",
           "paragrafos": [
-            "Em edição especial, Fernanda Talarico faz um diário da CCXP26: 300 mil visitantes em cinco dias, 140 marcas, mais de 300 horas de programação, cerca de 450 artistas no Artists' Valley e impacto estimado de mais de R$ 1 bilhão para São Paulo. O ponto alto foi o primeiro dia inteiro dedicado a um estúdio, o Marvel Day, com Robert Downey Jr. surgindo de surpresa no painel de Vingadores: Doutor Destino, que estreia em 17 de dezembro.",
-            "Ela também conta as entrevistas com Pedro Pascal e Anthony Mackie, com a equipe de Aranhaverso e com Aya Cash e Jensen Ackles sobre Vought: A Origem, derivado de The Boys, e um painel sobre K-zumbi. A CCXP27 já tem data: de 2 a 5 de dezembro de 2027."
+            "A tns business destacou que a revista TIME escolheu Dario Amodei, fundador da Anthropic, como Personalidade do Ano; segundo a newsletter, a empresa abriu capital na Nasdaq em novembro valendo cerca de US$ 1,5 trilhão. O case do dia foi a virada do skincare de luxo do discurso antienvelhecimento para a longevidade da pele: Dior, L'Oréal, Clarins e Estée Lauder investem em pesquisa sobre células, a categoria responde por 6% das unidades e mais de 27% da receita, e no Brasil Natura e Boticário têm projetos próprios. O texto pondera que resultados de laboratório não garantem efeito no rosto e que as marcas terão de provar o que prometem.",
+            "No giro de manchetes: iFood e Mercado Livre alertam para perda de empregos e alta de tarifas com a Cide sobre big techs, aprovada na Câmara; a Samsung compra a americana Modexus, de refrigeração para data centers, por US$ 14,5 bilhões; e a venda de 10% da Rumo à Cofco reduz em cerca de 30% a dívida da Cosan. Nas notas, o salário simbólico de US$ 1 de Jensen Huang, a compra de uma distribuidora canadense pela WEG, os cortes do Spotify, o tombo da Stellantis na bolsa, a venda da fatia do Goldman na iugu e a meta de US$ 250 bilhões da DeepSeek em IPO."
           ]
         }
       ],
-      "por_que_importa": "A morte de Frank Miller domina a cultura pop: duas newsletters a tratam com abordagens diferentes, uma de homenagem e outra de balanço crítico, e o peso da obra dele no cinema de super-herói é evidente às vésperas da estreia de Vingadores: Doutor Destino, que foi a grande atração da CCXP. O texto sobre o Twitter oferece uma chave útil para entender a crise das plataformas digitais."
+      "por_que_importa": "Cultura hoje é sobretudo comportamento, mídia e tecnologia. A YOUPIX mostra uma geração que adia a vida adulta por falta de renda e um mercado de creators que cresce mas ainda não prova retorno. O reconhecimento do CESAR coloca o Nordeste na rede nacional de supercomputação ligada à IA, e a escolha de Dario Amodei pela TIME mostra a inteligência artificial no centro do debate público."
     }
   ],
   "radar": [
     {
-      "assunto": "Congresso vota pacote fiscal com corte menor nas emendas",
+      "assunto": "Pacote fiscal: Câmara aprova Cide e IR em LCI/LCA; Senado conclui CBS e vota PEC",
       "secao": "Notícias",
-      "nota": "Tema de seis newsletters: corte cai para cerca de R$ 11 bi e o ajuste passa a depender mais de impostos novos."
+      "nota": "Assunto de seis newsletters, mexe em investimentos, preços e emendas a partir de janeiro."
     },
     {
-      "assunto": "Superquarta: Fed e Copom decidem juros hoje",
+      "assunto": "Copom mantém Selic em 13,75% e Fed sobe juros nos EUA",
       "secao": "Notícias",
-      "nota": "Com o dólar em alta e o Citi prevendo PIB de 0,8% em 2027, o tom dos bancos centrais pesa sobre o mercado."
+      "nota": "Juros altos nos dois países reduzem o espaço para cortes no Brasil em 2027."
     },
     {
-      "assunto": "PEC da maioridade penal aos 16 anos vai ao plenário",
+      "assunto": "OAB vai ao STF contra novas custas da Justiça Federal",
       "secao": "Notícias",
-      "nota": "Aprovada por 22 a 7 na comissão, vale para todos os crimes e precisa de 308 votos em dois turnos."
+      "nota": "Tabela que vale em janeiro pode multiplicar o custo de processar."
     },
     {
-      "assunto": "Palmeiras estreia no Mundial contra o Toluca",
+      "assunto": "PF, caso Master e emendas suspensas de Flávio Bolsonaro",
+      "secao": "Notícias",
+      "nota": "STF segue no centro da crise política de fim de ano."
+    },
+    {
+      "assunto": "Mbappé brilha nos 4 a 2 do Real sobre o Arsenal",
       "secao": "Esportes",
-      "nota": "Jogo às 14h abre o caminho para uma possível final contra o PSG."
+      "nota": "Gol histórico citado em três newsletters; ingleses sem vitória na rodada."
     },
     {
-      "assunto": "Alíquota da CBS ainda indefinida a 23 dias da cobrança",
+      "assunto": "Palmeiras vence o Toluca e pega o Sundowns na semifinal",
+      "secao": "Esportes",
+      "nota": "Clube brasileiro a dois jogos do título intercontinental."
+    },
+    {
+      "assunto": "Jornada cai para 42 horas em 16 de dezembro",
       "secao": "Notícias",
-      "nota": "Sem decisão do Senado, vale a referência do TCU, de cerca de 11,2% na prática."
+      "nota": "Afeta ao menos 46,6 milhões de trabalhadores."
     },
     {
-      "assunto": "Escala 5x2 entra em vigor no dia 16",
-      "secao": "Notícias",
-      "nota": "Varejo se adapta antes do Natal e as aéreas alertam para risco de cancelamento de voos."
-    },
-    {
-      "assunto": "Champions: Raphinha decide contra o City; hoje tem Arsenal x Real",
+      "assunto": "Globo encerra o Cartola FC após 21 anos",
       "secao": "Esportes",
-      "nota": "Barcelona em grande fase, Bayern em crise e uma rodada decisiva para a fase de liga."
+      "nota": "Fim de um hábito de milhões de torcedores, com cerca de 30 demissões."
     },
     {
-      "assunto": "Crise financeira do Internacional",
+      "assunto": "Recuperações judiciais e transfer ban no futebol",
       "secao": "Esportes",
-      "nota": "Rebaixado, o clube deve R$ 16,5 milhões a funcionários e cerca de R$ 900 milhões no total."
-    },
-    {
-      "assunto": "Final da NBA Cup: Spurs x Celtics",
-      "secao": "Esportes",
-      "nota": "Qualquer um será campeão inédito na sexta, e a Copa tem antecipado os finalistas da NBA."
+      "nota": "Caso Ponte Preta antecipa disputas de 2027 entre Justiça e regulação esportiva."
     }
   ],
   "fontes": [
-    "JOTA Principal",
-    "Brasis (Ajor)",
-    "Folha de S.Paulo – Primeira Página",
-    "Forbes Daily (Forbes Brasil)",
-    "Update Diário",
-    "Lawletter",
+    "JOTA – Últimas Notícias",
     "Forbes Money (Forbes Brasil)",
-    "the news sports",
+    "Lawletter",
+    "Update Diário",
+    "Forbes Daily (Forbes Brasil)",
+    "Brasis (Ajor)",
+    "JOTA Principal",
+    "Radar InfoMoney",
     "The Athletic FC",
-    "The Athletic Daily",
     "The Athletic Pulse",
-    "MoneyCall (The Athletic)",
-    "The Athletic (NFL)",
-    "Herói Clube",
-    "JUDÃO",
-    "Clube Boa Noite Internet (Cris Dias)",
-    "Splash – Dicas de Filmes e Séries (UOL)"
+    "the news sports",
+    "Opta Analyst",
+    "Negócios do Esporte (Cesar Grafietti)",
+    "The Athletic Daily",
+    "YOUPIX",
+    "CESAR Insights",
+    "YPX News (YOUPIX)",
+    "the news business"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-09.mp3",
-  "audio_duracao": "3:50"
+  "audio": "audio/2026-12-10.mp3",
+  "audio_duracao": "4:34"
 }
