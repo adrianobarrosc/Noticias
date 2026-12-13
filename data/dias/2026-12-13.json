@@ -1,0 +1,33 @@
+{
+  "data": "2026-12-13",
+  "data_extenso": "Domingo, 13 de dezembro de 2026",
+  "total_emails": 0,
+  "gerado_em": "2026-12-13T15:02:00-03:00",
+  "manchete": {
+    "secao": "Notícias",
+    "titulo": "Nenhuma newsletter nova neste domingo",
+    "linha_fina": "Os marcadores de Notícias, Esportes e Cultura não tinham e-mails pendentes; o que chegar entra na próxima edição."
+  },
+  "secoes": [
+    {
+      "nome": "Notícias",
+      "itens": [],
+      "por_que_importa": ""
+    },
+    {
+      "nome": "Esportes",
+      "itens": [],
+      "por_que_importa": ""
+    },
+    {
+      "nome": "Cultura",
+      "itens": [],
+      "por_que_importa": ""
+    }
+  ],
+  "radar": [],
+  "fontes": [],
+  "aviso": "Nenhum e-mail novo nos marcadores de newsletters desde a última edição.",
+  "audio": "audio/2026-12-13.mp3",
+  "audio_duracao": "0:39"
+}
