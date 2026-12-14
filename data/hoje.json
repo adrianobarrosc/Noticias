@@ -1,33 +1,210 @@
 {
-  "data": "2026-12-13",
-  "data_extenso": "Domingo, 13 de dezembro de 2026",
-  "total_emails": 0,
-  "gerado_em": "2026-12-13T15:02:00-03:00",
+  "data": "2026-12-14",
+  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
+  "total_emails": 12,
+  "gerado_em": "2026-12-14T15:05:20-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Nenhuma newsletter nova neste domingo",
-    "linha_fina": "Os marcadores de Notícias, Esportes e Cultura não tinham e-mails pendentes; o que chegar entra na próxima edição."
+    "titulo": "STF decide escala 5x2 a dois dias da jornada de 42 horas",
+    "linha_fina": "Dino vota por manter o início na quarta, enquanto empresários e PGR pedem mais prazo."
   },
   "secoes": [
     {
       "nome": "Notícias",
-      "itens": [],
-      "por_que_importa": ""
+      "itens": [
+        {
+          "newsletter": "JOTA Principal",
+          "titulo": "Lula vai ao G20 como contraponto a Trump e prepara novos ministros",
+          "paragrafos": [
+            "O JOTA abre a semana com Lula em Miami para a 18ª Cúpula do G20, presidida pelos Estados Unidos. O presidente chega disposto a marcar distância de Donald Trump e a se apresentar como contrapeso aos americanos nas Américas. Recebeu dez pedidos de reuniões bilaterais, deve ter um encontro trilateral com Canadá e México e não descarta conversas com Xi Jinping ou com o próprio Trump. O Brasil negocia com o Canadá seu primeiro acordo comercial fora do Mercosul, que pode sair no primeiro trimestre de 2027.",
+            "Segundo a newsletter, Lula está pronto para não assinar a declaração final caso o texto contrarie as posições brasileiras sobre multilateralismo, clima e transição energética. A presidência americana do G20 retirou expressões como mudança do clima dos textos e não convidou a África do Sul, o que, na visão do Itamaraty, tira legitimidade da cúpula. Diplomatas contrastam o provável fracasso com o G20 brasileiro de 2024, que terminou com declaração conjunta.",
+            "Na volta, Lula deve anunciar mais ministros. As negociações com o centrão estão avançadas: Gilberto Kassab (PSD) é cotado para as Cidades e o deputado Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais; o PT deve ficar com Casa Civil (Camilo Santana), Saúde (Alexandre Padilha) e Desenvolvimento Social (Gleisi Hoffmann). Uma análise da edição observa que, liberado de disputar eleições, Lula promete reformas política e do Judiciário e o fim dos supersalários, mas terá de negociar com quem mais se beneficia do arranjo atual; a desidratação da PEC do ajuste, que reduziu de 30% para 10% o corte nas emendas, é citada como exemplo. A deputada Jandira Feghali (PC do B) defende trazer o centro para dentro da formulação das políticas.",
+            "Na agenda da semana: o Congresso vota amanhã a LDO de 2027, com meta de superávit de 0,5% do PIB, e 34 vetos (entre eles os do ECA Digital), e na quinta o novo Orçamento, que passa a limitar o crescimento real das despesas a 1,8%. O STF julga até terça as ações sobre a escala 5x2. Flávio Dino enviou ao presidente do STF, Edson Fachin, trecho de investigação da PF que cita o Instituto Iter, do qual André Mendonça foi sócio; Mendonça reagiu falando em tentativa de intimidação. O BC divulga a ata do Copom (Selic mantida em 13,75%) na terça e o Relatório de Política Monetária na quinta; o PLP que reajusta a tabela do Simples pode ser votado; e o TST julga hoje o Tema 98, sobre promoção por antiguidade."
+          ]
+        },
+        {
+          "newsletter": "Brasis (Ajor)",
+          "titulo": "Dino vota pela 5x2 e o desenho da Esplanada do Lula 4",
+          "paragrafos": [
+            "A curadoria da Ajor destaca o voto antecipado de Flávio Dino para manter o início da escala 5x2 nesta quarta, com jornada de 42 horas semanais sem redução salarial. Pelo voto, as empresas podem distribuir as horas em cinco dias de oito horas e 24 minutos sem convenção coletiva; outros arranjos dependem de negociação, e excepcionalmente sindicatos e patrões podem acertar oito folgas por mês.",
+            "Com base em levantamento do Nexo, a edição mostra que, dos 22 nomes anunciados ou cotados para o quarto mandato de Lula, 12 são do PT, seis de outros partidos e quatro sem filiação; só quatro são mulheres. Até agora foram confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública. Camilo Santana, Guilherme Boulos e Reginaldo Lopes são esperados na Casa Civil, na Secretaria-Geral e na Secom, e o PT deve comandar as quatro pastas de maior orçamento.",
+            "Outros destaques: análise da Gênero e Número sobre as 22 deputadas eleitas pelo PL e os temas comuns de suas campanhas; o reconhecimento, pelo Brasil, perante a Corte Interamericana, de que violou direitos de Luiza Melinho, mulher trans que esperou quase um ano por resposta da Justiça após o SUS negar a cirurgia, primeiro caso sobre saúde da população trans na Corte; e reportagem da Carta Amazônia com a Alma Preta sobre a falta de saneamento, creches e pediatras na primeira infância negra em Macapá e no Marajó.",
+            "Na investigação do dia, a Sumaúma cruzou dados de satélite e do Cadastro Ambiental Rural e achou 3.083 imóveis no Pará atingidos por fogo que receberam 4,04 bilhões de reais em crédito rural desde 2018, 92,5% do Banco da Amazônia e do Banco do Brasil, com gado rastreado até frigoríficos da JBS. Há ainda a primeira vitória judicial de moradores de Arroio dos Ratos (RS) contra a mineradora Copelmi, entrevista com o quadrinista Liniers sobre o papel das mulheres nos quadrinhos, o romance Indetectável, de Celsim P.S., sobre a chegada da aids, e pesquisa mostrando que ter conta em mais de cinco bancos é quase tão comum quanto ter em um só."
+          ]
+        },
+        {
+          "newsletter": "Update Diário",
+          "titulo": "Semana de regra nova: 5x2, Cide-Digital e conta de luz por horário",
+          "paragrafos": [
+            "O Update resume a semana como de regras novas para quem emprega, vende e viaja. O destaque é a escala 5x2: o STF julga hoje e amanhã as ações da CNI e da CACB, que pedem mais prazo e regra própria para pequenas empresas, enquanto a PGR pediu dois meses a mais. Se nada mudar, a jornada máxima cai para 42 horas na quarta, o divisor da hora passa de 220 para 210, encarecendo a hora trabalhada, e o limite chega a 40 horas em dezembro de 2027. Quem tem empregado com carteira, inclusive doméstico, precisa da escala de quarta pronta.",
+            "O iFood estima que a Cide-Digital, contribuição sobre receita de plataformas aprovada no pacote fiscal, vai tirar 60 milhões de pedidos por ano do delivery mesmo com o redutor que derruba a alíquota de 5% para 1,25% para serviços essenciais com muitos empregados formais; promete subir taxas e cortar promoções a partir de abril. A Aneel aprovou a Tarifa Hora Certa, energia mais cara em três horas no início da noite, válida a partir de 2028 para quem consome 500 kWh ou mais, cerca de 5,7 milhões de unidades. E uma minuta do MDIC pode cobrar até 25% da receita de quem vende carro importado sem fábrica no país; a Abeifa projeta alta de 33% a 45% nos preços.",
+            "Em notas rápidas: o IPCA subiu 0,36% em novembro e acumula 4,82% em 12 meses, acima do teto da meta, com o tomate em alta de 172% no ano; o Congresso promulgou a PEC do ajuste, que segura cerca de 70 bilhões de reais por ano; a PF passou a exigir conta gov.br individual para emitir passaporte, inclusive de crianças; a OpenAI lançou um novo modelo que entende áudio e vídeo; e a cúpula do G20 acontece no resort de Trump em Doral, sem a África do Sul."
+          ]
+        },
+        {
+          "newsletter": "Lawletter",
+          "titulo": "Emenda 143 muda as ações contra o INSS",
+          "paragrafos": [
+            "A Lawletter abre com a Emenda Constitucional 143, que veio com o ajuste fiscal e vale desde domingo. Ela fixa a data do pedido administrativo ao INSS como marco inicial do pagamento de benefícios previdenciários e assistenciais, suspende a ação por até 60 dias quando surgir documento que o INSS não analisou e obriga o juiz que contrariar laudo técnico do órgão a justificar a divergência. Ainda faltam leis para regular o cálculo de renda do BPC e a perícia judicial. A dica aos advogados é levar tudo ao INSS antes de ajuizar.",
+            "Sobre a 5x2, detalha o voto de Dino nas ADIs 8041, 8042, 8051 e 8052: a Emenda 141 entra na primeira etapa na quarta, com jornada de até oito horas e 24 minutos em cinco dias sem hora extra até 15 de dezembro de 2027 onde não houver acordo, e 90 dias para renegociar contrapartidas. No processo penal, o STJ mandou refazer o júri de um réu absolvido por clemência que a defesa não pediu, seguindo o Tema 1.087 do STF. O TRF3 pôs sob sigilo total a ação da OAB-SP contra a plataforma de IA jurídica Enter, para proteger segredos comerciais.",
+            "No direito digital, o Senado aprovou e enviou à sanção a regulação do streaming: nova Condecine de até 3% do faturamento (0,8% para plataformas de compartilhamento de vídeo), isenção abaixo de 4,8 milhões de reais e cota de 10% de títulos brasileiros, começando em 2%. A pauta da semana inclui a súmula vinculante que exige estimativa de impacto orçamentário de leis, o fim do julgamento da Lei da Dosimetria, a regra do Marco Civil sobre dados de conexão e a idade mínima para laqueadura e vasectomia. No express: STJ suspende prazos de 20 de dezembro a 31 de janeiro, o setor de serviços pede ao STF adiar a CBS e o caso Master volta ao ministro André Mendonça."
+          ]
+        },
+        {
+          "newsletter": "Forbes Money",
+          "titulo": "Pré-mercado de olho na Selic e nos juros americanos",
+          "paragrafos": [
+            "A edição de pré-mercado da Forbes chama atenção para os indicadores que podem mexer com os ativos nesta segunda, com foco nas expectativas para a Selic, com a ata do Copom saindo amanhã, e para os juros nos Estados Unidos. O texto editorial principal repete o tema do dia: a LCI pode perder vantagem sobre o CDB porque o pacote fiscal prevê imposto de 5% sobre rendimentos de títulos hoje isentos.",
+            "O restante é majoritariamente conteúdo patrocinado: a Aço Verde do Brasil, em Açailândia (MA), com 728 mil toneladas de capacidade anual, investiu 38 milhões de reais em melhoramento genético florestal e pesquisa em biocarbono; e a Checkmate Property, de um empresário brasileiro, atua no mercado imobiliário da Grande Boston. Entre outras notícias, a história do monograma da Louis Vuitton, hotéis históricos em Florença e Roma e o perfil de Sidney Klajner à frente do Einstein."
+          ]
+        },
+        {
+          "newsletter": "Forbes Daily",
+          "titulo": "LCI pode perder vantagem sobre o CDB com o pacote fiscal",
+          "paragrafos": [
+            "A Forbes Daily tem a mesma manchete da edição Money, sobre a tributação de 5% em títulos hoje isentos, como LCI, que reduz sua vantagem frente ao CDB. A diferença está nos demais destaques: o perfil do cirurgião Sidney Klajner, presidente do Einstein desde 2016, que divide a rotina entre a medicina e a gestão da expansão do hospital; quem é a bilionária da bet365 que comprou um imóvel de 1,7 bilhão de reais na Flórida; e um debate em Roma em que cientistas questionam a classificação de alimentos ultraprocessados.",
+            "Também traz conteúdos patrocinados sobre a Aço Verde do Brasil, a Checkmate Property e o lançamento dos servidores HPE ProLiant Gen13 com processadores AMD EPYC voltados a cargas de inteligência artificial."
+          ]
+        }
+      ],
+      "por_que_importa": "A semana é decisiva em três frentes que afetam o bolso e a rotina. A escala 5x2 começa na quarta e o STF decide até terça se mantém a data, o que obriga empresas e empregadores domésticos a reorganizar escalas já. O pacote fiscal começa a ter efeitos concretos: tributação de LCI e LCA, Cide-Digital sobre aplicativos, possível sobretaxa a importados e novas regras para ações contra o INSS. E Brasília fecha o ano votando LDO, Orçamento e vetos enquanto Lula monta o ministério do quarto mandato, ampliando o espaço do centrão, e usa o G20 para se contrapor a Trump. Com IPCA acima do teto e ata do Copom amanhã, os juros seguem no centro da agenda econômica."
     },
     {
       "nome": "Esportes",
-      "itens": [],
-      "por_que_importa": ""
+      "itens": [
+        {
+          "newsletter": "the news sports",
+          "titulo": "Hugo Calderano é o primeiro sul-americano campeão do WTT Finals",
+          "paragrafos": [
+            "O destaque esportivo do fim de semana é Hugo Calderano, primeiro sul-americano a vencer o WTT Finals, torneio que reúne os 16 melhores mesatenistas do mundo. Depois de eliminar o número 1 do mundo nas quartas, ele bateu o japonês Shunsuke Togami por 4 sets a 3 na final, fechando o último set em 11 a 2. É o maior título da carreira e o 13º no total.",
+            "A edição dedica espaço à eliminação do Palmeiras nos pênaltis para o Mamelodi Sundowns no Mundial de Clubes e revisita a polêmica da Copa Rio de 1951: a FIFA reconheceu o título em 2007, mas não o equipara ao Mundial e ao Intercontinental. No UFC 335, Diego Lopes, manauara radicado no México, nocauteou Charles do Bronx em 58 segundos e virou o novo BMF, com desabafo contra quem o chama de mexicano; Alex Poatan nocauteou o russo Pavlovich e mira o tri.",
+            "No giro de manchetes: o Brasil vai enfrentar Nova Zelândia, Coreia do Norte e Áustria ou El Salvador na Copa do Mundo Feminina de 2027, com estreia em 24 de junho no Maracanã; o Celtics venceu o Spurs por 94 a 84 e levou a NBA Cup, com Tatum MVP; o VakifBank foi pentacampeão mundial de vôlei em São Paulo sem perder sets; o Flamengo anunciou Joaquín Papa como técnico e Eduardo Barroca como coordenador; o Santos aguarda Cuca e monitora Renato Gaúcho, Diniz e Dorival; e Rafael Câmara ganhou a ultrapassagem do mês na F1. A abertura comenta a semifinal do Paulistão Feminino em que o Palmeiras eliminou o São Paulo nos pênaltis."
+          ]
+        },
+        {
+          "newsletter": "The Athletic FC",
+          "titulo": "Pochettino afunda com o Manchester United",
+          "paragrafos": [
+            "A newsletter de futebol do The Athletic foca na crise do Manchester United de Mauricio Pochettino, que perdeu por 2 a 1 para o Crystal Palace, até então o pior time da Premier League, com dois gols de Mateta. O United só não é lanterna pelo saldo e tem o pior início desde 1930; dos seis colunistas consultados, cinco acham que o time não cai. O próximo jogo é contra o Arsenal, fora. Enquanto isso, a seleção americana, ex-time de Pochettino, goleou a Jamaica por 4 a 0 em amistoso sob o interino Steve Cherundolo.",
+            "O Manchester City começa hoje a apelação contra as punições por violar regras financeiras da liga, em meio a investigação de reguladores britânicos sobre sua auditoria. Em campo, empatou com o Chelsea num jogo em que, segundo a BBC, a bola rolou só 49 segundos em mais de dez minutos tomados pelo VAR. Outras notas: golaço de Vinicius Junior na goleada de 5 a 0 do Real Madrid sobre o Osasuna; Barcelona 6 a 0 no Málaga com gol de Raphinha; vitória da Lazio no clássico de Roma; aposentadoria de Hugo Lloris; e situação considerada insustentável de Alexander-Arnold no Real.",
+            "A edição questiona se a FIFA seguiu as próprias regras no sorteio da Copa Feminina, que colocou os Estados Unidos num grupo da morte com Suécia, Irlanda e Filipinas, e mostra a final da MLS entre Vancouver Whitecaps e New England Revolution."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Pulse",
+          "titulo": "49ers e Bills disparam numa rodada maluca da NFL",
+          "paragrafos": [
+            "A edição geral do The Athletic resume a 14ª semana da NFL: os 49ers, com 12 vitórias e uma derrota, garantiram o título da NFC Oeste ao bater os Rams por 27 a 12, e os Bills venceram os Packers por 40 a 37, elevando a 61% a chance de terminar como primeiro da AFC. Bengals, Seahawks e Broncos também venceram, e os Dolphins, com uma vitória em 13 jogos, lideram a corrida pela primeira escolha do draft. O texto se diverte com um touchdown atrapalhado dos Bears e com o pior onside kick da história, dos Raiders.",
+            "No universitário, Penn State eliminou a invicta Nebraska no vôlei feminino pelo segundo ano seguido, e LSU venceu o Houston, número 1 do país, fora de casa. Notas: hole-in-one de LeBron James no golfe, Maryland fez 57 a 0 no primeiro tempo do basquete feminino, aposentadoria de Tim Ream e retirada de células cancerígenas da pálpebra de Lindsey Vonn, que diz estar bem. Na agenda, Hull City e Tottenham pela Premier League e Steelers e Jaguars na NFL."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Daily",
+          "titulo": "Apelação do City começa e Vasseur deixa a Ferrari",
+          "paragrafos": [
+            "O resumo diário do The Athletic traz como novidades a renúncia imediata de Fred Vasseur ao comando da equipe Ferrari na Fórmula 1 e a contratação do neozelandês Beauden Barrett pelo Bristol Bears, possivelmente a maior transferência da história do rúgbi inglês. Repete o início da apelação do Manchester City e cita a suspensão de um ex-finalista do Mundial de Dardos e de um agente por irregularidades.",
+            "Destaca ainda a vitória do Arsenal por 4 a 1 sobre o Bournemouth, com dois gols de Odegaard, que deixou os Gunners seis pontos à frente na liderança; a coluna sobre o VAR em City e Chelsea; a derrota do United para o Palace; e uma análise das finanças dos grandes clubes europeus com a ideia de teto salarial na Premier League."
+          ]
+        }
+      ],
+      "por_que_importa": "Hugo Calderano assina um feito inédito para o esporte sul-americano e se firma como um dos grandes atletas brasileiros da temporada, num fim de semana em que o Palmeiras saiu cedo do Mundial e reacendeu o debate sobre a Copa Rio. No exterior, a apelação do Manchester City pode redefinir a Premier League e a crise do United ganha contornos históricos. Para o calendário de 2027, o sorteio define o caminho da seleção feminina na Copa em casa."
     },
     {
       "nome": "Cultura",
-      "itens": [],
-      "por_que_importa": ""
+      "itens": [
+        {
+          "newsletter": "The Update by HSM Management",
+          "titulo": "A dívida cultural que as empresas carregam para 2027",
+          "paragrafos": [
+            "Edição recebida na noite de domingo, 13 de dezembro. A HSM parte de uma tradição natalina ucraniana para discutir cultura organizacional e apresenta o conceito de dívida cultural, explorado no relatório Global Human Capital Trends 2026 da Deloitte: o passivo acumulado quando a empresa privilegia resultados imediatos, seja contratando só gente parecida com o chefe, seja com demissões mal feitas, sobrecarga e promessas descumpridas. Boeing, Wells Fargo, Uber, Volkswagen e WeWork aparecem como exemplos de dívidas que estouraram.",
+            "Com base em artigo da Harvard Business Review assinado por consultores da Korn Ferry, o texto defende uma ambidestria cultural, que garante operação confiável hoje e capacidade de mudar amanhã, com cinco caminhos: medir impacto e não atividade, tornar a experimentação norma, distribuir a autoridade, integrar a organização e valorizar a velocidade de aprendizagem. Propõe trocar o culture fit pelo culture add e cita a pesquisa da SHRM com 27 mil trabalhadores que identificou oito tipos de cultura.",
+            "Como casos de referência, analisa Nubank e Anthropic, cujos líderes, Cristina Junqueira e Dario Amodei, foram destacados pela Forbes e pela Time. Ambas nasceram contestando seus setores e combinam coesão com diversidade de ideias; o Nubank reduziu o turnover de 20% para 12% no Brasil enquanto acelerava contratações. A edição fecha com o caso Theranos como exemplo de cultura do medo."
+          ]
+        },
+        {
+          "newsletter": "the conquer times",
+          "titulo": "Última edição do ano propõe descanso longe das telas",
+          "paragrafos": [
+            "A newsletter da Conquer se despede até janeiro com uma edição sobre desacelerar. A partir do filme Ponte para Terabítia, convida o leitor a identificar seu próprio refúgio, longe do celular, e lembra que o brasileiro passa em média nove horas e treze minutos por dia online.",
+            "Sugere três práticas para as festas: uma refeição por dia sem celular, uma noite por semana sem redes e um dia inteiro sem internet, além de uma lista pessoal de atividades offline. Comenta o medo de ficar por fora e oferece um guia gratuito sobre vida com mais calma e intenção."
+          ]
+        }
+      ],
+      "por_que_importa": "As duas edições tratam de como trabalhamos e vivemos: a HSM alerta que culturas homogêneas ou baseadas em pressão acumulam um passivo que cobra caro na hora de se transformar, tema central com a chegada da IA; a Conquer lembra, no fim do ano, que descanso e tempo offline também são parte da produtividade."
     }
   ],
-  "radar": [],
-  "fontes": [],
-  "aviso": "Nenhum e-mail novo nos marcadores de newsletters desde a última edição.",
-  "audio": "audio/2026-12-13.mp3",
-  "audio_duracao": "0:39"
+  "radar": [
+    {
+      "assunto": "Escala 5x2: STF julga até terça e jornada de 42 horas começa na quarta",
+      "secao": "Notícias",
+      "nota": "Afeta diretamente milhões de contratos de trabalho a dois dias da estreia."
+    },
+    {
+      "assunto": "Lula no G20 de Miami e montagem do ministério do quarto mandato",
+      "secao": "Notícias",
+      "nota": "Define a relação com os Estados Unidos e o peso do centrão no novo governo."
+    },
+    {
+      "assunto": "Congresso vota LDO, Orçamento de 2027 e 34 vetos nesta semana",
+      "secao": "Notícias",
+      "nota": "Fecha a moldura fiscal do próximo ano antes do recesso."
+    },
+    {
+      "assunto": "Pacote fiscal na prática: Cide-Digital, LCI tributada e importados mais caros",
+      "secao": "Notícias",
+      "nota": "Mexe em preços de delivery, investimentos e carros a partir de 2027."
+    },
+    {
+      "assunto": "Ata do Copom e Relatório de Política Monetária com IPCA acima do teto",
+      "secao": "Notícias",
+      "nota": "Sinaliza o rumo da Selic, hoje em 13,75%."
+    },
+    {
+      "assunto": "Emenda 143 muda as regras das ações contra o INSS",
+      "secao": "Notícias",
+      "nota": "Altera o marco de pagamento de benefícios e o rito judicial previdenciário."
+    },
+    {
+      "assunto": "Hugo Calderano conquista o WTT Finals",
+      "secao": "Esportes",
+      "nota": "Primeiro título sul-americano no torneio que fecha a temporada do tênis de mesa."
+    },
+    {
+      "assunto": "Palmeiras eliminado pelo Mamelodi Sundowns no Mundial",
+      "secao": "Esportes",
+      "nota": "Queda precoce do representante brasileiro reabre o debate sobre a Copa Rio."
+    },
+    {
+      "assunto": "Apelação do Manchester City e crise histórica do United de Pochettino",
+      "secao": "Esportes",
+      "nota": "Os dois clubes de Manchester vivem a pior fase em décadas."
+    },
+    {
+      "assunto": "Diego Lopes nocauteia Charles do Bronx e Poatan vence no UFC 335",
+      "secao": "Esportes",
+      "nota": "Muda a hierarquia brasileira no UFC e acende polêmica sobre identidade."
+    },
+    {
+      "assunto": "Sorteio da Copa Feminina de 2027 define rivais do Brasil",
+      "secao": "Esportes",
+      "nota": "Seleção estreia em 24 de junho contra a Nova Zelândia no Maracanã."
+    }
+  ],
+  "fontes": [
+    "JOTA Principal",
+    "Brasis (Ajor)",
+    "Update Diário",
+    "Lawletter",
+    "Forbes Money",
+    "Forbes Daily",
+    "the news sports",
+    "The Athletic FC",
+    "The Athletic Pulse",
+    "The Athletic Daily",
+    "The Update by HSM Management",
+    "the conquer times"
+  ],
+  "aviso": "",
+  "audio": "audio/2026-12-14.mp3",
+  "audio_duracao": "4:10"
 }
