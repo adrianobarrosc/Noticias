@@ -233,5 +233,7 @@
     "The Output (DataCamp)",
     "New York Magazine"
   ],
-  "aviso": "Áudio não gerado hoje: a API de voz do Gemini retornou erro 429 (cota diária de requisições esgotada)."
+  "aviso": "Áudio parcial: cobre a abertura e as Notícias; Esportes, Cultura e o Radar do Dia ficaram de fora por limite de cota da API de voz.",
+  "audio": "audio/2026-12-15.mp3",
+  "audio_duracao": "2:35"
 }
