@@ -1,12 +1,12 @@
 {
-  "data": "2026-12-14",
-  "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
-  "total_emails": 12,
-  "gerado_em": "2026-12-14T15:05:20-03:00",
+  "data": "2026-12-15",
+  "data_extenso": "Terça-feira, 15 de dezembro de 2026",
+  "total_emails": 15,
+  "gerado_em": "2026-12-15T15:04:43-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "STF decide escala 5x2 a dois dias da jornada de 42 horas",
-    "linha_fina": "Dino vota por manter o início na quarta, enquanto empresários e PGR pedem mais prazo."
+    "titulo": "Morre Raoni, o cacique que levou a Amazônia ao mundo",
+    "linha_fina": "Líder kayapó morreu aos 94 anos, menos de um mês após ver demarcada a terra onde nasceu."
   },
   "secoes": [
     {
@@ -14,197 +14,224 @@
       "itens": [
         {
           "newsletter": "JOTA Principal",
-          "titulo": "Lula vai ao G20 como contraponto a Trump e prepara novos ministros",
+          "titulo": "Projeto contra supersalários trava antes de chegar ao Congresso",
           "paragrafos": [
-            "O JOTA abre a semana com Lula em Miami para a 18ª Cúpula do G20, presidida pelos Estados Unidos. O presidente chega disposto a marcar distância de Donald Trump e a se apresentar como contrapeso aos americanos nas Américas. Recebeu dez pedidos de reuniões bilaterais, deve ter um encontro trilateral com Canadá e México e não descarta conversas com Xi Jinping ou com o próprio Trump. O Brasil negocia com o Canadá seu primeiro acordo comercial fora do Mercosul, que pode sair no primeiro trimestre de 2027.",
-            "Segundo a newsletter, Lula está pronto para não assinar a declaração final caso o texto contrarie as posições brasileiras sobre multilateralismo, clima e transição energética. A presidência americana do G20 retirou expressões como mudança do clima dos textos e não convidou a África do Sul, o que, na visão do Itamaraty, tira legitimidade da cúpula. Diplomatas contrastam o provável fracasso com o G20 brasileiro de 2024, que terminou com declaração conjunta.",
-            "Na volta, Lula deve anunciar mais ministros. As negociações com o centrão estão avançadas: Gilberto Kassab (PSD) é cotado para as Cidades e o deputado Isnaldo Bulhões (MDB-AL) para a Secretaria de Relações Institucionais; o PT deve ficar com Casa Civil (Camilo Santana), Saúde (Alexandre Padilha) e Desenvolvimento Social (Gleisi Hoffmann). Uma análise da edição observa que, liberado de disputar eleições, Lula promete reformas política e do Judiciário e o fim dos supersalários, mas terá de negociar com quem mais se beneficia do arranjo atual; a desidratação da PEC do ajuste, que reduziu de 30% para 10% o corte nas emendas, é citada como exemplo. A deputada Jandira Feghali (PC do B) defende trazer o centro para dentro da formulação das políticas.",
-            "Na agenda da semana: o Congresso vota amanhã a LDO de 2027, com meta de superávit de 0,5% do PIB, e 34 vetos (entre eles os do ECA Digital), e na quinta o novo Orçamento, que passa a limitar o crescimento real das despesas a 1,8%. O STF julga até terça as ações sobre a escala 5x2. Flávio Dino enviou ao presidente do STF, Edson Fachin, trecho de investigação da PF que cita o Instituto Iter, do qual André Mendonça foi sócio; Mendonça reagiu falando em tentativa de intimidação. O BC divulga a ata do Copom (Selic mantida em 13,75%) na terça e o Relatório de Política Monetária na quinta; o PLP que reajusta a tabela do Simples pode ser votado; e o TST julga hoje o Tema 98, sobre promoção por antiguidade."
+            "A edição abre com o contraste de dezembro: o governo Lula aprovou rapidamente o pacote de ajuste fiscal, mas o projeto para cortar supersalários no funcionalismo enfrenta resistência já na formulação. A análise no Congresso deve ficar para 2027, porque esta é a última semana de trabalhos e a prioridade é o Orçamento. O entorno de Hugo Motta condiciona o avanço a uma articulação fina entre os Poderes, pelo risco de o STF declarar a medida inconstitucional. Nem a economia esperada é clara: o ministro Bruno Moretti falou em R$ 3 bilhões, outros integrantes do governo em R$ 15 a 20 bilhões, e a falta de dados do Legislativo e do Judiciário pode deixar o texto sem estimativa. Há ainda movimentos de magistrados para reajustar o salário dos ministros do STF, o que teria efeito cascata sobre o teto.",
+            "No G20, Lula fez discurso duro: criticou o unilateralismo e alertou para uma possível bolha de inteligência artificial, dizendo que as grandes empresas do setor vivem uma \"perigosa promiscuidade acionária\" ao financiarem umas às outras. O Planalto avalia que a ausência da África do Sul tira legitimidade da cúpula, aposta que não haverá documento de consenso e admite não assinar um texto final. O maior atrito deve ser a sessão de hoje sobre energia, da qual os EUA retiraram termos como transição energética e mudança do clima.",
+            "Na frente fiscal, a Comissão Mista de Orçamento aprovou a atualização de receita que estima em R$ 15,1 bilhões, em 2027, o ganho do PL 6.155/26 (a segunda etapa do ajuste), abaixo dos R$ 18 bilhões anunciados pelo governo. O relator Neto Carletto atribui a diferença a mudanças no texto e a projeções mais conservadoras; o relatório da LOA e a LDO de 2027 devem ser votados nesta semana.",
+            "No STF, a proposta de Gilmar Mendes para impedir policiais e militares em gabinetes, salvo na segurança, tem maioria de 6 a 1, mas Mendonça pediu vista. O julgamento virou troca de ataques: Fux acusou casuísmo e criticou Fachin e Moraes; Mendonça disse que a regra mira investigações em seu gabinete, como os casos Master e INSS; Gilmar rebateu em seu voto. Faltam Cármen Lúcia e Nunes Marques. Sobre o caso Master, a PGR deve deixar para 2027 tanto a denúncia contra Daniel Vorcaro e outros quanto o parecer sobre investigar ministros do STF citados em relatórios da PF.",
+            "A edição se despede do cacique Raoni Mẽtyktire, morto ontem aos 94 anos em Peixoto de Azevedo (MT), após meses de cuidados paliativos. O obituário lembra o primeiro contato com não indígenas em 1954, o papel na Constituinte de 1988, na demarcação dos territórios Mẽbêngôkre e na luta contra as hidrelétricas do Xingu, e que ele morreu menos de um mês depois de receber de Lula a demarcação da Terra Indígena Kapôt Nhinore, onde nasceu."
           ]
         },
         {
           "newsletter": "Brasis (Ajor)",
-          "titulo": "Dino vota pela 5x2 e o desenho da Esplanada do Lula 4",
+          "titulo": "Raoni: quase um século de luta pela floresta",
           "paragrafos": [
-            "A curadoria da Ajor destaca o voto antecipado de Flávio Dino para manter o início da escala 5x2 nesta quarta, com jornada de 42 horas semanais sem redução salarial. Pelo voto, as empresas podem distribuir as horas em cinco dias de oito horas e 24 minutos sem convenção coletiva; outros arranjos dependem de negociação, e excepcionalmente sindicatos e patrões podem acertar oito folgas por mês.",
-            "Com base em levantamento do Nexo, a edição mostra que, dos 22 nomes anunciados ou cotados para o quarto mandato de Lula, 12 são do PT, seis de outros partidos e quatro sem filiação; só quatro são mulheres. Até agora foram confirmados Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança Pública. Camilo Santana, Guilherme Boulos e Reginaldo Lopes são esperados na Casa Civil, na Secretaria-Geral e na Secom, e o PT deve comandar as quatro pastas de maior orçamento.",
-            "Outros destaques: análise da Gênero e Número sobre as 22 deputadas eleitas pelo PL e os temas comuns de suas campanhas; o reconhecimento, pelo Brasil, perante a Corte Interamericana, de que violou direitos de Luiza Melinho, mulher trans que esperou quase um ano por resposta da Justiça após o SUS negar a cirurgia, primeiro caso sobre saúde da população trans na Corte; e reportagem da Carta Amazônia com a Alma Preta sobre a falta de saneamento, creches e pediatras na primeira infância negra em Macapá e no Marajó.",
-            "Na investigação do dia, a Sumaúma cruzou dados de satélite e do Cadastro Ambiental Rural e achou 3.083 imóveis no Pará atingidos por fogo que receberam 4,04 bilhões de reais em crédito rural desde 2018, 92,5% do Banco da Amazônia e do Banco do Brasil, com gado rastreado até frigoríficos da JBS. Há ainda a primeira vitória judicial de moradores de Arroio dos Ratos (RS) contra a mineradora Copelmi, entrevista com o quadrinista Liniers sobre o papel das mulheres nos quadrinhos, o romance Indetectável, de Celsim P.S., sobre a chegada da aids, e pesquisa mostrando que ter conta em mais de cinco bancos é quase tão comum quanto ter em um só."
+            "A curadoria do jornalismo digital independente dedica a edição a Raoni. A Repórter Brasil reconstitui episódios das transformações na Amazônia que o cacique testemunhou, da infância numa floresta sem estradas ao reconhecimento, em novembro, da TI Kapôt Nhĩnore como posse permanente dos povos Mẽbêngôkre e Yudjá. Na piauí, o antropólogo Pedro Cesarino compara sua trajetória às de Gandhi e Mandela e destaca que a atuação política era inseparável do papel de pajé, com os sonhos como forma de conhecimento. O Nexo lembra a turnê de 1989 com Sting por 17 países, o documentário indicado ao Oscar em 1979 e a oposição a Belo Monte; a Agência Pública resgata entrevista de 2018; a Sumaúma havia publicado um tributo em setembro. Lula decretou luto oficial de três dias, e Macron lamentou a perda de um amigo.",
+            "Diferentemente do JOTA, que trata Raoni em obituário factual, a Brasis traz a dimensão espiritual e internacional do líder e a cobrança que ele fazia ao próprio Lula pela demora nas demarcações.",
+            "Outras histórias: moradores de Porto Alegre tentam salvar 23 mil metros quadrados de Mata Atlântica ameaçados por um hipermercado (Sul21); estudantes da UFMG pedem sepultamento de um corpo usado há 25 anos nas aulas de anatomia, possivelmente vindo do Hospital Colônia de Barbacena (Ponte); estudo da Unicamp mostra que, se as florestas protegidas da Amazônia deixarem de absorver carbono, as emissões brasileiras podem ficar até 26% acima da meta de 2035 (Bori); cineastas lançaram o movimento \"Veta, Lula!\" contra a regulação do streaming, cuja contribuição efetiva pode ficar abaixo de 1% do faturamento (Farofafá); um podcast investiga a expansão das escolas cívico-militares; e a Lupa expõe vendedores de suplementos que se passam por médicos no WhatsApp."
           ]
         },
         {
-          "newsletter": "Update Diário",
-          "titulo": "Semana de regra nova: 5x2, Cide-Digital e conta de luz por horário",
+          "newsletter": "Forbes Money (tarde de terça)",
+          "titulo": "Ata do Copom: economia esfria, mas cortes de juros ficam longe",
           "paragrafos": [
-            "O Update resume a semana como de regras novas para quem emprega, vende e viaja. O destaque é a escala 5x2: o STF julga hoje e amanhã as ações da CNI e da CACB, que pedem mais prazo e regra própria para pequenas empresas, enquanto a PGR pediu dois meses a mais. Se nada mudar, a jornada máxima cai para 42 horas na quarta, o divisor da hora passa de 220 para 210, encarecendo a hora trabalhada, e o limite chega a 40 horas em dezembro de 2027. Quem tem empregado com carteira, inclusive doméstico, precisa da escala de quarta pronta.",
-            "O iFood estima que a Cide-Digital, contribuição sobre receita de plataformas aprovada no pacote fiscal, vai tirar 60 milhões de pedidos por ano do delivery mesmo com o redutor que derruba a alíquota de 5% para 1,25% para serviços essenciais com muitos empregados formais; promete subir taxas e cortar promoções a partir de abril. A Aneel aprovou a Tarifa Hora Certa, energia mais cara em três horas no início da noite, válida a partir de 2028 para quem consome 500 kWh ou mais, cerca de 5,7 milhões de unidades. E uma minuta do MDIC pode cobrar até 25% da receita de quem vende carro importado sem fábrica no país; a Abeifa projeta alta de 33% a 45% nos preços.",
-            "Em notas rápidas: o IPCA subiu 0,36% em novembro e acumula 4,82% em 12 meses, acima do teto da meta, com o tomate em alta de 172% no ano; o Congresso promulgou a PEC do ajuste, que segura cerca de 70 bilhões de reais por ano; a PF passou a exigir conta gov.br individual para emitir passaporte, inclusive de crianças; a OpenAI lançou um novo modelo que entende áudio e vídeo; e a cúpula do G20 acontece no resort de Trump em Doral, sem a África do Sul."
-          ]
-        },
-        {
-          "newsletter": "Lawletter",
-          "titulo": "Emenda 143 muda as ações contra o INSS",
-          "paragrafos": [
-            "A Lawletter abre com a Emenda Constitucional 143, que veio com o ajuste fiscal e vale desde domingo. Ela fixa a data do pedido administrativo ao INSS como marco inicial do pagamento de benefícios previdenciários e assistenciais, suspende a ação por até 60 dias quando surgir documento que o INSS não analisou e obriga o juiz que contrariar laudo técnico do órgão a justificar a divergência. Ainda faltam leis para regular o cálculo de renda do BPC e a perícia judicial. A dica aos advogados é levar tudo ao INSS antes de ajuizar.",
-            "Sobre a 5x2, detalha o voto de Dino nas ADIs 8041, 8042, 8051 e 8052: a Emenda 141 entra na primeira etapa na quarta, com jornada de até oito horas e 24 minutos em cinco dias sem hora extra até 15 de dezembro de 2027 onde não houver acordo, e 90 dias para renegociar contrapartidas. No processo penal, o STJ mandou refazer o júri de um réu absolvido por clemência que a defesa não pediu, seguindo o Tema 1.087 do STF. O TRF3 pôs sob sigilo total a ação da OAB-SP contra a plataforma de IA jurídica Enter, para proteger segredos comerciais.",
-            "No direito digital, o Senado aprovou e enviou à sanção a regulação do streaming: nova Condecine de até 3% do faturamento (0,8% para plataformas de compartilhamento de vídeo), isenção abaixo de 4,8 milhões de reais e cota de 10% de títulos brasileiros, começando em 2%. A pauta da semana inclui a súmula vinculante que exige estimativa de impacto orçamentário de leis, o fim do julgamento da Lei da Dosimetria, a regra do Marco Civil sobre dados de conexão e a idade mínima para laqueadura e vasectomia. No express: STJ suspende prazos de 20 de dezembro a 31 de janeiro, o setor de serviços pede ao STF adiar a CBS e o caso Master volta ao ministro André Mendonça."
-          ]
-        },
-        {
-          "newsletter": "Forbes Money",
-          "titulo": "Pré-mercado de olho na Selic e nos juros americanos",
-          "paragrafos": [
-            "A edição de pré-mercado da Forbes chama atenção para os indicadores que podem mexer com os ativos nesta segunda, com foco nas expectativas para a Selic, com a ata do Copom saindo amanhã, e para os juros nos Estados Unidos. O texto editorial principal repete o tema do dia: a LCI pode perder vantagem sobre o CDB porque o pacote fiscal prevê imposto de 5% sobre rendimentos de títulos hoje isentos.",
-            "O restante é majoritariamente conteúdo patrocinado: a Aço Verde do Brasil, em Açailândia (MA), com 728 mil toneladas de capacidade anual, investiu 38 milhões de reais em melhoramento genético florestal e pesquisa em biocarbono; e a Checkmate Property, de um empresário brasileiro, atua no mercado imobiliário da Grande Boston. Entre outras notícias, a história do monograma da Louis Vuitton, hotéis históricos em Florença e Roma e o perfil de Sidney Klajner à frente do Einstein."
+            "A ata do Copom, publicada hoje, reforça a manutenção da Selic em 13,75% e afasta cortes no curto prazo: o Banco Central reconhece a desaceleração da economia, mas segue preocupado com riscos inflacionários para 2027.",
+            "A edição também traz o Itaú Private, que soma R$ 1,2 trilhão em ativos de clientes e, um ano após baixar a régua de entrada para R$ 10 milhões, aposta em hiperpersonalização, experiências exclusivas e mais diversificação. Completam a seleção dois conteúdos patrocinados (Intelbras, com soluções integradas de segurança e conectividade, e Marko Roll-on, de coberturas metálicas para construção civil) e chamadas para o hotel Mirante da Ópera, em Manaus, com paredes de floresta, para um levantamento de 30 instituições que destinam fortunas do agro e para o fundo da Kinea."
           ]
         },
         {
           "newsletter": "Forbes Daily",
-          "titulo": "LCI pode perder vantagem sobre o CDB com o pacote fiscal",
+          "titulo": "Kinea levanta R$ 844 milhões para apostar em prédios de aluguel",
           "paragrafos": [
-            "A Forbes Daily tem a mesma manchete da edição Money, sobre a tributação de 5% em títulos hoje isentos, como LCI, que reduz sua vantagem frente ao CDB. A diferença está nos demais destaques: o perfil do cirurgião Sidney Klajner, presidente do Einstein desde 2016, que divide a rotina entre a medicina e a gestão da expansão do hospital; quem é a bilionária da bet365 que comprou um imóvel de 1,7 bilhão de reais na Flórida; e um debate em Roma em que cientistas questionam a classificação de alimentos ultraprocessados.",
-            "Também traz conteúdos patrocinados sobre a Aço Verde do Brasil, a Checkmate Property e o lançamento dos servidores HPE ProLiant Gen13 com processadores AMD EPYC voltados a cargas de inteligência artificial."
+            "O destaque é o novo fundo imobiliário da Kinea, o KNPL11, que levantou R$ 844 milhões em parceria com a Brookfield para investir em prédios residenciais de aluguel, mirando a classe média pressionada pelos juros altos que dificultam a compra da casa própria.",
+            "A edição traz ainda o perfil de Joel Jota, ex-nadador que virou influenciador e empresário, com 6,6 milhões de seguidores, 7 milhões de livros vendidos e participação num grupo que projeta faturar R$ 1,4 bilhão em 2026; o alerta de que ataques cibernéticos com uso de IA chinesa cresceram 20 vezes; um projeto contra falsificação de charutos premium, mercado em que, segundo a reportagem, 80% são réplicas; além das mesmas pautas da Forbes Money (Itaú Private, hotel em Manaus e os patrocinados de Intelbras e Marko Roll-on)."
+          ]
+        },
+        {
+          "newsletter": "Update Diário",
+          "titulo": "Apagão derruba WhatsApp, Instagram e Facebook na madrugada",
+          "paragrafos": [
+            "Os apps da Meta ficaram fora do ar na madrugada de segunda no Brasil, nos EUA e na Índia, com mais de 30 mil relatos no Downdetector; caíram também o Gerenciador de Anúncios, o WhatsApp Business e a Meta AI. A empresa citou problema técnico sem detalhar. É a terceira grande queda de 2026, o que expõe a dependência de quem vende pelo WhatsApp.",
+            "A Smiles vai subir a Tarifa Especial pela primeira vez em seis anos: a partir de 5 de abril de 2027, clientes Diamante e Magno pagarão até 45 mil milhas por trecho nacional (hoje 35 mil), e o Ouro, até 55 mil; também facilitou a categoria Magno e criou status vitalício. O Boletim Focus elevou pela quarta semana a inflação esperada para 2026, a 5,20%, acima do teto de 4,5%, e cortou o PIB de 2027 para 0,70%. A Raízen chegou a subir mais de 20% na Bolsa ao detalhar como pagará parte dos R$ 61,4 bilhões renegociados.",
+            "A Havan antecipou a escala 5x2 e contratará de 2 mil a 3 mil pessoas para manter as 203 lojas abertas das 9h às 22h, com custo de mão de obra estimado 15% maior. Em notas: a segunda parcela do 13º precisa ser paga até sexta (18); a China habilitou mais sete frigoríficos brasileiros; Mastercard e Edenred lançaram um app de pedágio free flow pela placa; o STF tem 3 a 0 para manter o início da escala 5x2 nesta quarta; e Trump e Xi jantam hoje no fim do G20, com a trégua comercial vencendo em 10 de janeiro."
+          ]
+        },
+        {
+          "newsletter": "Lawletter",
+          "titulo": "STF tem maioria para tirar policiais dos gabinetes, mas vista adia regra",
+          "paragrafos": [
+            "A newsletter jurídica detalha o julgamento sobre policiais em gabinetes do STF: a proposta de Gilmar Mendes proíbe policiais e militares em cargos de confiança, salvo segurança, e tem 6 a 1 (Fachin, Moraes, Zanin, Toffoli e Dino com Gilmar; Fux divergiu). Mendonça pediu vista e tem até 90 dias para devolver o caso; até lá, votos podem mudar. Em relação ao JOTA, a Lawletter foca nos aspectos regimentais e explica o que é o pedido de vista.",
+            "Outras decisões: o TST anulou a demissão de um gerente do Bradesco dispensado a sete meses da estabilidade pré-aposentadoria, após 32 anos de banco; o TJSP manteve condenação de SulAmérica e Qualicorp a pagar integralmente terapia de autismo fora da rede quando não há clínica credenciada apta, mais R$ 10 mil por danos morais; e o STJ reafirmou que intimação só por WhatsApp não autoriza prisão de devedor de pensão. A Lawletter também lista as melhores faculdades de Direito no Enade 2025, com UFC e UFPI no topo e a FGV Direito Rio como única privada entre as dez.",
+            "Num bloco tributário, lembra que a CBS de 2027 terá alíquota de referência de 10,5%, que a taxação das big techs (Cide-Digital de 5%, CSLL de bancos a 25% e IR de 5% sobre LCI e LCA novas) espera sanção até 4 de janeiro, que o Imposto Seletivo entra em fevereiro e que a posse de Lula será, pela primeira vez, em 5 de janeiro."
+          ]
+        },
+        {
+          "newsletter": "Forbes Money (noite de segunda)",
+          "titulo": "Santander prevê Selic a 12,5% e PIB fraco em 2027",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 14 de dezembro. O destaque são as perspectivas do Santander para 2027: Selic a 12,5% e PIB crescendo 0,8%, com o conselho de não abandonar a diversificação só porque o CDI está alto, e oportunidades em renda fixa, Bolsa e exterior.",
+            "A edição resume também a abertura do G20 em Miami, com Lula criticando o protecionismo e alertando para a bolha de IA, enquanto Trump convidou Putin por vídeo e negociou envio de petróleo a Pequim. O CEO da Rappi negou que a empresa esteja à venda no Brasil, apesar de reportagem do Valor sobre a contratação de banco. No mercado, o Ibovespa caiu quase 1%, à mínima desde janeiro, e o dólar subiu a R$ 5,77. Elon Musk ganhou US$ 51,3 bilhões no dia, chegando a US$ 916,3 bilhões. Há ainda patrocinados da siderúrgica AVB, da Checkmate Property e de HPE e AMD, além de chamadas sobre o CEO da Anthropic e o maior fabricante de brinquedos do mundo."
           ]
         }
       ],
-      "por_que_importa": "A semana é decisiva em três frentes que afetam o bolso e a rotina. A escala 5x2 começa na quarta e o STF decide até terça se mantém a data, o que obriga empresas e empregadores domésticos a reorganizar escalas já. O pacote fiscal começa a ter efeitos concretos: tributação de LCI e LCA, Cide-Digital sobre aplicativos, possível sobretaxa a importados e novas regras para ações contra o INSS. E Brasília fecha o ano votando LDO, Orçamento e vetos enquanto Lula monta o ministério do quarto mandato, ampliando o espaço do centrão, e usa o G20 para se contrapor a Trump. Com IPCA acima do teto e ata do Copom amanhã, os juros seguem no centro da agenda econômica."
+      "por_que_importa": "O dia junta três frentes que afetam o bolso e as instituições: o BC sinaliza juros altos por mais tempo com inflação acima do teto, o que encarece crédito em 2027; o pacote fiscal entrega menos receita do que o prometido e a taxação das big techs ainda depende de sanção; e o STF expõe divisões internas justamente quando o caso Master toca ministros. A morte de Raoni encerra um capítulo da história indígena e ambiental do país, e a escala 5x2 começa amanhã, mudando a rotina de empresas e trabalhadores."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
           "newsletter": "the news sports",
-          "titulo": "Hugo Calderano é o primeiro sul-americano campeão do WTT Finals",
+          "titulo": "Vasseur deixa a Ferrari; Jorginho depõe à Conmebol",
           "paragrafos": [
-            "O destaque esportivo do fim de semana é Hugo Calderano, primeiro sul-americano a vencer o WTT Finals, torneio que reúne os 16 melhores mesatenistas do mundo. Depois de eliminar o número 1 do mundo nas quartas, ele bateu o japonês Shunsuke Togami por 4 sets a 3 na final, fechando o último set em 11 a 2. É o maior título da carreira e o 13º no total.",
-            "A edição dedica espaço à eliminação do Palmeiras nos pênaltis para o Mamelodi Sundowns no Mundial de Clubes e revisita a polêmica da Copa Rio de 1951: a FIFA reconheceu o título em 2007, mas não o equipara ao Mundial e ao Intercontinental. No UFC 335, Diego Lopes, manauara radicado no México, nocauteou Charles do Bronx em 58 segundos e virou o novo BMF, com desabafo contra quem o chama de mexicano; Alex Poatan nocauteou o russo Pavlovich e mira o tri.",
-            "No giro de manchetes: o Brasil vai enfrentar Nova Zelândia, Coreia do Norte e Áustria ou El Salvador na Copa do Mundo Feminina de 2027, com estreia em 24 de junho no Maracanã; o Celtics venceu o Spurs por 94 a 84 e levou a NBA Cup, com Tatum MVP; o VakifBank foi pentacampeão mundial de vôlei em São Paulo sem perder sets; o Flamengo anunciou Joaquín Papa como técnico e Eduardo Barroca como coordenador; o Santos aguarda Cuca e monitora Renato Gaúcho, Diniz e Dorival; e Rafael Câmara ganhou a ultrapassagem do mês na F1. A abertura comenta a semifinal do Paulistão Feminino em que o Palmeiras eliminou o São Paulo nos pênaltis."
-          ]
-        },
-        {
-          "newsletter": "The Athletic FC",
-          "titulo": "Pochettino afunda com o Manchester United",
-          "paragrafos": [
-            "A newsletter de futebol do The Athletic foca na crise do Manchester United de Mauricio Pochettino, que perdeu por 2 a 1 para o Crystal Palace, até então o pior time da Premier League, com dois gols de Mateta. O United só não é lanterna pelo saldo e tem o pior início desde 1930; dos seis colunistas consultados, cinco acham que o time não cai. O próximo jogo é contra o Arsenal, fora. Enquanto isso, a seleção americana, ex-time de Pochettino, goleou a Jamaica por 4 a 0 em amistoso sob o interino Steve Cherundolo.",
-            "O Manchester City começa hoje a apelação contra as punições por violar regras financeiras da liga, em meio a investigação de reguladores britânicos sobre sua auditoria. Em campo, empatou com o Chelsea num jogo em que, segundo a BBC, a bola rolou só 49 segundos em mais de dez minutos tomados pelo VAR. Outras notas: golaço de Vinicius Junior na goleada de 5 a 0 do Real Madrid sobre o Osasuna; Barcelona 6 a 0 no Málaga com gol de Raphinha; vitória da Lazio no clássico de Roma; aposentadoria de Hugo Lloris; e situação considerada insustentável de Alexander-Arnold no Real.",
-            "A edição questiona se a FIFA seguiu as próprias regras no sorteio da Copa Feminina, que colocou os Estados Unidos num grupo da morte com Suécia, Irlanda e Filipinas, e mostra a final da MLS entre Vancouver Whitecaps e New England Revolution."
-          ]
-        },
-        {
-          "newsletter": "The Athletic Pulse",
-          "titulo": "49ers e Bills disparam numa rodada maluca da NFL",
-          "paragrafos": [
-            "A edição geral do The Athletic resume a 14ª semana da NFL: os 49ers, com 12 vitórias e uma derrota, garantiram o título da NFC Oeste ao bater os Rams por 27 a 12, e os Bills venceram os Packers por 40 a 37, elevando a 61% a chance de terminar como primeiro da AFC. Bengals, Seahawks e Broncos também venceram, e os Dolphins, com uma vitória em 13 jogos, lideram a corrida pela primeira escolha do draft. O texto se diverte com um touchdown atrapalhado dos Bears e com o pior onside kick da história, dos Raiders.",
-            "No universitário, Penn State eliminou a invicta Nebraska no vôlei feminino pelo segundo ano seguido, e LSU venceu o Houston, número 1 do país, fora de casa. Notas: hole-in-one de LeBron James no golfe, Maryland fez 57 a 0 no primeiro tempo do basquete feminino, aposentadoria de Tim Ream e retirada de células cancerígenas da pálpebra de Lindsey Vonn, que diz estar bem. Na agenda, Hull City e Tottenham pela Premier League e Steelers e Jaguars na NFL."
+            "A notícia mais forte é a saída de Frédéric Vasseur do comando da Ferrari na F1, após quatro anos e dois vice-campeonatos de construtores, alegando motivos pessoais. A edição abre com bom humor sobre a pelada da própria equipe, em Belo Horizonte.",
+            "No Brasil: o Conselho do Corinthians rejeitou o orçamento de 2027, que previa R$ 325 milhões em vendas de jogadores, considerado irrealista; Jorginho, do Flamengo, depôs à Conmebol no caso de doping e pode pegar de dois a quatro anos de suspensão, com decisão até o fim do ano; o Santos renovou com Cuca até o fim de 2027; o Vasco avança para comprar Cuiabano do Nottingham Forest por 7 milhões de euros; o Palmeiras arrecadou mais de R$ 300 milhões em premiações, muito acima dos R$ 62 milhões previstos; e a artilheira e a goleira do Inter faltaram à final do Gaúchão feminino para se casar. No surfe, o Pipe Masters teve o quinto dia seguido suspenso.",
+            "A enquete do dia anterior culpou os jogadores (60%) pela queda do Palmeiras no Mundial. A agenda de hoje tem Mundial de Clubes de vôlei, Zaragoza x Barcelona pela Copa do Rei, Manchester City x Bradford pela Copa da Liga e Spurs x Cavaliers na NBA."
           ]
         },
         {
           "newsletter": "The Athletic Daily",
-          "titulo": "Apelação do City começa e Vasseur deixa a Ferrari",
+          "titulo": "NHL leva jogos à tarde para conquistar o horário nobre europeu",
           "paragrafos": [
-            "O resumo diário do The Athletic traz como novidades a renúncia imediata de Fred Vasseur ao comando da equipe Ferrari na Fórmula 1 e a contratação do neozelandês Beauden Barrett pelo Bristol Bears, possivelmente a maior transferência da história do rúgbi inglês. Repete o início da apelação do Manchester City e cita a suspensão de um ex-finalista do Mundial de Dardos e de um agente por irregularidades.",
-            "Destaca ainda a vitória do Arsenal por 4 a 1 sobre o Bournemouth, com dois gols de Odegaard, que deixou os Gunners seis pontos à frente na liderança; a coluna sobre o VAR em City e Chelsea; a derrota do United para o Palace; e uma análise das finanças dos grandes clubes europeus com a ideia de teto salarial na Premier League."
+            "O destaque explica por que a NHL passou a marcar jogos na tarde de segunda: a liga quer atingir o horário nobre da TV europeia, e os jogadores comentam a mudança.",
+            "Outras chamadas: David Warner admite que o escândalo da lixa no críquete pesou, mas segue amigo de Pat Cummins; Spoelstra elogiou o triplo-duplo de Giannis; Wayne Rooney cobrou a diretoria do Manchester United e chamou os jogadores de \"bebês\"; tenistas russos seguem competindo sem bandeira após novas sanções da UE; o técnico do Hull admitiu que Crooks teve sorte de não levar cartão pela comemoração com máscara; a análise sobre o fim do efeito técnico novo; três detalhes ignorados no julgamento do Manchester City; a temporada de bowls do futebol americano universitário; e o comissário da MLS, Don Garber, pouco otimista sobre o futuro do Vancouver Whitecaps."
+          ]
+        },
+        {
+          "newsletter": "Opta Analyst",
+          "titulo": "Supercomputador: Arsenal, PSG e Barça favoritos; Itália e Alemanha abertas",
+          "paragrafos": [
+            "A Opta atualizou as simulações das cinco grandes ligas. Na Premier League, o Arsenal, seis pontos à frente, é campeão em 78% dos cenários, contra 10,7% do City. Na França, o PSG, com 11 vitórias seguidas, chega a 99,4%. Na Espanha, o Barcelona, oito pontos à frente, vence em 86,1%, e o Real Madrid em 13,8%. A Serie A é a mais aberta: a Lazio lidera por cinco pontos após vencer o dérbi, mas a Inter segue favorita com 39%, contra 22,1% da Lazio. Na Alemanha, o Bayern, quarto colocado, com Kane machucado e derrotas para Slavia Praga (5 a 3) e Hoffenheim, ainda é favorito com só 47,8%; o Dortmund lidera e tem 26,8%.",
+            "O Barcelona tem 68 gols em 17 jogos de La Liga (88 em 23 na temporada), ritmo de 152 gols que pulverizaria o recorde de 121 do Real Madrid em 2012-13; Raphinha tem 22. O Ask Opta lembra que o PSG marcou com seis finalizações seguidas contra o Chelsea na Champions passada, sequência maior que os cinco chutes e cinco gols do Slavia sobre o Bayern."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Pulse",
+          "titulo": "Jaguars atropelam Steelers e viram candidatos ao título",
+          "paragrafos": [
+            "O Jacksonville venceu o Pittsburgh por 27 a 9 no Monday Night Football, com defesa reforçada por contratações no meio da temporada, e praticamente garantiu a AFC South; a preocupação é Trevor Lawrence, que entrou no protocolo de concussão. Começou também a temporada de trocas da NBA, com Anthony Davis e Kyrie Irving no topo da lista de possíveis negociados.",
+            "Em notas: Stephanie White deixa o Indiana Fever; os quarterbacks LaNorris Sellers e Dante Moore ficam no futebol universitário em 2027; Oregon State foi campeão universitário de futebol com golaço no fim; os Lakers podem perder o contrato de TV local; Tucker Kraft, Sauce Gardner e Devin Bush estão fora da temporada; e a UE ampliou sanções a equipes russas. A newsletter destaca ainda o desgaste mental de jovens promessas do hóquei e que Christian Horner é cotado para a Ferrari."
+          ]
+        },
+        {
+          "newsletter": "The Athletic FC",
+          "titulo": "Máscaras do Hull viralizam e esbarram na regra do cartão",
+          "paragrafos": [
+            "O Hull City, promovido e sexto colocado, venceu o Tottenham por 2 a 0 e comemorou os dois gols com máscaras do ex-jogador e radialista Jamie O'Hara, uma provocação combinada com o colega de rádio dele. McBurnie levou amarelo, como manda a regra; Crooks escapou, e teria sido expulso minutos depois.",
+            "A newsletter mostra que o chamado efeito técnico novo está perdendo força: só Manchester United (Pochettino) e Crystal Palace (Thomas Frank) trocaram de treinador, e os dois são os lanternas. Em notas: 53% dos torcedores do United rejeitam o novo estádio; Brian Priske vai treinar o Toronto FC; Nick Cushing é o preferido do Arsenal feminino; um especialista em finanças defende teto salarial rígido na Premier League; o Barcelona revela o meia Ebrima Tunkara, de 16 anos; e a Itália venceu o Mundial sub-17."
           ]
         }
       ],
-      "por_que_importa": "Hugo Calderano assina um feito inédito para o esporte sul-americano e se firma como um dos grandes atletas brasileiros da temporada, num fim de semana em que o Palmeiras saiu cedo do Mundial e reacendeu o debate sobre a Copa Rio. No exterior, a apelação do Manchester City pode redefinir a Premier League e a crise do United ganha contornos históricos. Para o calendário de 2027, o sorteio define o caminho da seleção feminina na Copa em casa."
+      "por_que_importa": "A saída de Vasseur abre a vaga mais cobiçada da F1 antes de 2027, e o caso Jorginho pode tirar um titular do Flamengo por anos. No futebol europeu, os números da Opta indicam campeonatos já encaminhados na Inglaterra, França e Espanha, enquanto Itália e Alemanha seguem abertas; a crise do Manchester United, lanterna, segue rendendo."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "The Update by HSM Management",
-          "titulo": "A dívida cultural que as empresas carregam para 2027",
+          "newsletter": "tns business",
+          "titulo": "Costco prova que pagar bem pode ser estratégia",
           "paragrafos": [
-            "Edição recebida na noite de domingo, 13 de dezembro. A HSM parte de uma tradição natalina ucraniana para discutir cultura organizacional e apresenta o conceito de dívida cultural, explorado no relatório Global Human Capital Trends 2026 da Deloitte: o passivo acumulado quando a empresa privilegia resultados imediatos, seja contratando só gente parecida com o chefe, seja com demissões mal feitas, sobrecarga e promessas descumpridas. Boeing, Wells Fargo, Uber, Volkswagen e WeWork aparecem como exemplos de dívidas que estouraram.",
-            "Com base em artigo da Harvard Business Review assinado por consultores da Korn Ferry, o texto defende uma ambidestria cultural, que garante operação confiável hoje e capacidade de mudar amanhã, com cinco caminhos: medir impacto e não atividade, tornar a experimentação norma, distribuir a autoridade, integrar a organização e valorizar a velocidade de aprendizagem. Propõe trocar o culture fit pelo culture add e cita a pesquisa da SHRM com 27 mil trabalhadores que identificou oito tipos de cultura.",
-            "Como casos de referência, analisa Nubank e Anthropic, cujos líderes, Cristina Junqueira e Dario Amodei, foram destacados pela Forbes e pela Time. Ambas nasceram contestando seus setores e combinam coesão com diversidade de ideias; o Nubank reduziu o turnover de 20% para 12% no Brasil enquanto acelerava contratações. A edição fecha com o caso Theranos como exemplo de cultura do medo."
+            "O case do dia mostra como o Costco virou a terceira maior varejista do mundo, com US$ 303 bilhões de receita e 355 mil funcionários, sem apostar em salários baixos: paga em média cerca de US$ 33 por hora nos EUA, contra US$ 26,55 do varejo, tem rotatividade em torno de 7% após um ano, limita margens a 14% em produtos de marca e 15% na marca própria, mantém só cerca de 3.800 itens e promove líderes de dentro. A lição atribuída ao fundador Jim Sinegal é que lucro para o acionista vem depois de cuidar de clientes e funcionários.",
+            "Nas manchetes: a OpenAI lançou o Skydive, que permite controlar o computador por voz; a Rappi, com 7% do delivery no Brasil, contratou o Morgan Stanley para vender a operação, com DiDi, Meituan e DoorDash interessadas (versão que contrasta com o desmentido do CEO publicado pela Forbes); e a AstraZeneca pagará até US$ 11,2 bilhões pela Rhythm Pharmaceuticals, focada em obesidade rara. Também: Oracle com rombo recorde de caixa por data centers, Perplexity avaliada em US$ 35 bilhões, Santander preparando oferta pela operação brasileira, safra recorde de 355,9 milhões de toneladas e queda de preço dos usados com a chegada dos carros chineses."
           ]
         },
         {
-          "newsletter": "the conquer times",
-          "titulo": "Última edição do ano propõe descanso longe das telas",
+          "newsletter": "The Output (DataCamp)",
+          "titulo": "IA passa Python como habilidade mais estudada",
           "paragrafos": [
-            "A newsletter da Conquer se despede até janeiro com uma edição sobre desacelerar. A partir do filme Ponte para Terabítia, convida o leitor a identificar seu próprio refúgio, longe do celular, e lembra que o brasileiro passa em média nove horas e treze minutos por dia online.",
-            "Sugere três práticas para as festas: uma refeição por dia sem celular, uma noite por semana sem redes e um dia inteiro sem internet, além de uma lista pessoal de atividades offline. Comenta o medo de ficar por fora e oferece um guia gratuito sobre vida com mais calma e intenção."
+            "O relatório anual da plataforma, com 21 milhões de alunos, mostra que IA virou o tema mais estudado em 2026 (25% dos cursos iniciados, contra 1% em 2022), à frente de Python. Nas empresas, o treinamento foca em usar assistentes, majoritariamente sem código, e a fatia da OpenAI caiu de 88% para 25%, com Microsoft Copilot na liderança e Claude subindo de menos de 1% para 24%. Já os alunos individuais preferem cursos de Claude aos de ChatGPT na proporção de 4,3 para 1 e estudam APIs e programação.",
+            "A newsletter diz que a trilha de engenharia de IA quase alcançou a de ciência de dados e que vagas para engenheiros de IA subiram 376% em dois anos. Traz ainda estudo do MIT segundo o qual candidatos indicados conseguem entrevista em 40% dos casos, contra 3% dos que se candidatam a frio, um roteiro de aprendizado de machine learning para 2027 e promoções de fim de ano."
+          ]
+        },
+        {
+          "newsletter": "New York Magazine",
+          "titulo": "Boas-vindas com sete reportagens liberadas",
+          "paragrafos": [
+            "E-mail promocional de boas-vindas que libera algumas das reportagens mais lidas da revista: o mistério de um vizinho que infernizou um casal em Williamsburg (Curbed); a mãe de subúrbio que virou foragida ligada a cartel (The Cut); o fim do relacionamento de Beck e a Cientologia, por trás do álbum Sea Change (Vulture); dois falsos herdeiros que transformaram a penetra em festas dos Hamptons em negócio; o drinque de morango e açaí que virou símbolo de status entre adolescentes de Nova York (Grub Street); o caso de cyberbullying em que a culpada era a própria mãe; e críticas à terapia IFS. Não há notícias do dia."
           ]
         }
       ],
-      "por_que_importa": "As duas edições tratam de como trabalhamos e vivemos: a HSM alerta que culturas homogêneas ou baseadas em pressão acumulam um passivo que cobra caro na hora de se transformar, tema central com a chegada da IA; a Conquer lembra, no fim do ano, que descanso e tempo offline também são parte da produtividade."
+      "por_que_importa": "O fio comum é trabalho e tecnologia: o Costco reforça que valorizar funcionários pode ser vantagem competitiva, e o relatório da DataCamp mostra que saber construir com IA, e não só usá-la, é o que tende a diferenciar profissionais em 2027."
     }
   ],
   "radar": [
     {
-      "assunto": "Escala 5x2: STF julga até terça e jornada de 42 horas começa na quarta",
+      "assunto": "Morre o cacique Raoni, aos 94 anos",
       "secao": "Notícias",
-      "nota": "Afeta diretamente milhões de contratos de trabalho a dois dias da estreia."
+      "nota": "Perda de uma das maiores lideranças indígenas do mundo, com luto oficial de três dias."
     },
     {
-      "assunto": "Lula no G20 de Miami e montagem do ministério do quarto mandato",
+      "assunto": "Ata do Copom e Focus: juros altos por mais tempo",
       "secao": "Notícias",
-      "nota": "Define a relação com os Estados Unidos e o peso do centrão no novo governo."
+      "nota": "Inflação esperada sobe pela quarta semana e afasta cortes da Selic, encarecendo o crédito em 2027."
     },
     {
-      "assunto": "Congresso vota LDO, Orçamento de 2027 e 34 vetos nesta semana",
+      "assunto": "G20 em Miami: Lula critica unilateralismo e bolha da IA",
       "secao": "Notícias",
-      "nota": "Fecha a moldura fiscal do próximo ano antes do recesso."
+      "nota": "Cúpula termina hoje sem consenso à vista e com jantar Trump e Xi antes do fim da trégua comercial."
     },
     {
-      "assunto": "Pacote fiscal na prática: Cide-Digital, LCI tributada e importados mais caros",
+      "assunto": "Escala 5x2 começa nesta quarta",
       "secao": "Notícias",
-      "nota": "Mexe em preços de delivery, investimentos e carros a partir de 2027."
+      "nota": "STF tem 3 a 0 para manter a data, e empresas como a Havan já reorganizam turnos."
     },
     {
-      "assunto": "Ata do Copom e Relatório de Política Monetária com IPCA acima do teto",
+      "assunto": "STF dividido: policiais em gabinetes e caso Master",
       "secao": "Notícias",
-      "nota": "Sinaliza o rumo da Selic, hoje em 13,75%."
+      "nota": "Maioria de 6 a 1 suspensa por vista e denúncia contra Vorcaro adiada para 2027."
     },
     {
-      "assunto": "Emenda 143 muda as regras das ações contra o INSS",
-      "secao": "Notícias",
-      "nota": "Altera o marco de pagamento de benefícios e o rito judicial previdenciário."
-    },
-    {
-      "assunto": "Hugo Calderano conquista o WTT Finals",
+      "assunto": "Vasseur deixa o comando da Ferrari",
       "secao": "Esportes",
-      "nota": "Primeiro título sul-americano no torneio que fecha a temporada do tênis de mesa."
+      "nota": "Abre a principal vaga da F1, com Christian Horner entre os cotados."
     },
     {
-      "assunto": "Palmeiras eliminado pelo Mamelodi Sundowns no Mundial",
-      "secao": "Esportes",
-      "nota": "Queda precoce do representante brasileiro reabre o debate sobre a Copa Rio."
+      "assunto": "Ajuste fiscal rende menos e big techs esperam sanção",
+      "secao": "Notícias",
+      "nota": "Receita estimada cai para R$ 15,1 bilhões e Lula decide a taxação até 4 de janeiro."
     },
     {
-      "assunto": "Apelação do Manchester City e crise histórica do United de Pochettino",
+      "assunto": "Jorginho depõe à Conmebol em caso de doping",
       "secao": "Esportes",
-      "nota": "Os dois clubes de Manchester vivem a pior fase em décadas."
+      "nota": "Suspensão de dois a quatro anos pode sair até o fim do ano."
     },
     {
-      "assunto": "Diego Lopes nocauteia Charles do Bronx e Poatan vence no UFC 335",
-      "secao": "Esportes",
-      "nota": "Muda a hierarquia brasileira no UFC e acende polêmica sobre identidade."
+      "assunto": "Apagão de WhatsApp, Instagram e Facebook",
+      "secao": "Notícias",
+      "nota": "Terceira grande queda do ano atingiu também ferramentas de anúncio e o WhatsApp Business."
     },
     {
-      "assunto": "Sorteio da Copa Feminina de 2027 define rivais do Brasil",
+      "assunto": "Supercomputador da Opta e ritmo recorde do Barcelona",
       "secao": "Esportes",
-      "nota": "Seleção estreia em 24 de junho contra a Nova Zelândia no Maracanã."
+      "nota": "Arsenal, PSG e Barça favoritos; Bayern segue favorito, mas com menos de 50% de chance."
+    },
+    {
+      "assunto": "Rappi pode deixar o Brasil",
+      "secao": "Notícias",
+      "nota": "Versões conflitantes: banco contratado para venda, segundo a imprensa, e desmentido do CEO."
+    },
+    {
+      "assunto": "Jaguars 27 a 9 nos Steelers e início das trocas na NBA",
+      "secao": "Esportes",
+      "nota": "Jacksonville se firma como candidato, mas Lawrence entra no protocolo de concussão."
     }
   ],
   "fontes": [
     "JOTA Principal",
     "Brasis (Ajor)",
+    "Forbes Money (tarde de terça)",
+    "Forbes Daily",
     "Update Diário",
     "Lawletter",
-    "Forbes Money",
-    "Forbes Daily",
+    "Forbes Money (noite de segunda)",
     "the news sports",
-    "The Athletic FC",
-    "The Athletic Pulse",
     "The Athletic Daily",
-    "The Update by HSM Management",
-    "the conquer times"
+    "Opta Analyst",
+    "The Athletic Pulse",
+    "The Athletic FC",
+    "tns business",
+    "The Output (DataCamp)",
+    "New York Magazine"
   ],
-  "aviso": "",
-  "audio": "audio/2026-12-14.mp3",
-  "audio_duracao": "4:10"
+  "aviso": "Áudio não gerado hoje: a API de voz do Gemini retornou erro 429 (cota diária de requisições esgotada)."
 }
