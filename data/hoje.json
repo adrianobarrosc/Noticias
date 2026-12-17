@@ -1,256 +1,287 @@
 {
-  "data": "2026-12-16",
-  "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
-  "total_emails": 18,
-  "gerado_em": "2026-12-16T15:04:54-03:00",
+  "data": "2026-12-17",
+  "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
+  "total_emails": 20,
+  "gerado_em": "2026-12-17T15:07:16-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Escala 5x2 começa hoje, e STF barra adiamento",
-    "linha_fina": "A jornada máxima cai de 44 para 42 horas sem corte de salário, com dias de até 8h24 permitidos sem hora extra até dezembro de 2027."
+    "titulo": "Lei taxa big techs e bancos e cobra IR sobre LCI e LCA",
+    "linha_fina": "A Lei 15.588 foi sancionada sem vetos e deve render 22 bilhões de reais em 2027; títulos emitidos até 31 de dezembro seguem isentos."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "Lawletter",
-          "titulo": "Jornada de 42 horas começa com aval do STF",
+          "newsletter": "Forbes Money (noite de quarta)",
+          "titulo": "Villar paga no limite e livra Vista Land de calote",
           "paragrafos": [
-            "A Lawletter abre a quarta com a estreia da primeira etapa da escala 5x2: o teto semanal cai de 44 para 42 horas, sem redução de salário e com dois descansos por semana. O plenário virtual do STF julgou até a meia-noite de terça quatro ações (ADIs 8041, 8042, 8051 e 8052) e formou maioria para manter o calendário da Emenda 141/2026. Luiz Fux votou para adiar a mudança a 13 de fevereiro. Pelo voto do relator Flávio Dino, sem acordo coletivo a empresa pode distribuir as 42 horas em cinco dias de até 8h24 sem pagar extra, até 15 de dezembro de 2027. Edson Fachin acompanhou a maioria, mas queria pagar como extra o que passar de oito horas diárias. O teto de 40 horas só chega em dezembro de 2027.",
-            "Na área penal, a Comissão de Segurança Pública do Senado aprovou o PL 4.475/2021, de Flávio Bolsonaro, que endurece o crime de resistência: reclusão de um a três anos se o autor fugir, usar veículo contra o agente ou estiver sob efeito de substância; 4 a 12 anos com lesão grave, 8 a 16 com lesão gravíssima e 20 a 30 com morte, os dois últimos como crimes hediondos. O texto segue à CCJ em caráter terminativo.",
-            "No caso Master, Fachin autorizou, a pedido da PGR, o bloqueio de mais de R$ 15 bilhões em fundos ligados a investigados, com base na delação de João Carlos Mansur, da Reag. A 12ª fase da Operação Compliance Zero fez buscas em endereços do ex-governador do DF Ibaneis Rocha, que diz nunca ter sido intimado. Fux pediu vista no mandado de segurança que tenta obrigar Davi Alcolumbre a instalar a CPI do Master, já com quatro votos contra. Fachin abriu duas petições sobre o Instituto Iter, ligado a André Mendonça, que fala em tentativa de intimidação. E Fux tirou da pauta da Segunda Turma o afastamento da cúpula da PF.",
-            "Em tributos, a Receita regulamentou o Pedido de Utilização de Créditos, que permite usar saldos de PIS e Cofins de 31 de dezembro para abater a CBS, que começa em 16 dias; o prazo é de cinco anos e vale um pedido por trimestre. Pernambuco passa a cobrar IPVA de elétricos acima de R$ 150 mil, e a CNI quer o veto do trecho do ajuste fiscal que dobra, de 3,5% para 7%, a fatia do Sistema S retida pela Receita.",
-            "A edição destaca ainda que a Corte Especial do STJ pode decidir hoje, no Tema 1.396, se o consumidor precisa tentar uma solução extrajudicial (SAC, Procon, consumidor.gov.br) antes de processar uma empresa, tese que veio do TJMG. E registra a Lei 15.582/2026, que inclui acesso e capacitação digital no cuidado com a saúde mental de pessoas idosas, em vigor em junho de 2027."
+            "Edição recebida na noite de quarta, 16 de dezembro. A Forbes Money abre com o bilionário filipino Manuel Villar, que pagou cerca de 285 milhões de reais no fim do prazo e evitou o calote da incorporadora Vista Land. Os investidores seguem desconfiados: a PhilRatings rebaixou a nota de crédito do grupo e há denúncias contra ele.",
+            "No ranking de fortunas, Elon Musk ganhou 64,5 bilhões de dólares em um dia (+7,45%) e chegou a 929,5 bilhões, enquanto Larry Page perdeu 15,5 bilhões. No comércio exterior, Claudia Sheinbaum descartou um acordo de livre comércio do México com o Brasil e disse que a aproximação com Brasil e Canadá não substitui a relação com os EUA.",
+            "No fiscal, o Planalto informou a sanção da lei que aumenta impostos sobre bancos e taxa big techs, com arrecadação extra estimada em 22 bilhões de reais em 2027. Lula criticou Trump na cúpula do G20 em Miami por abrigar membros da família Bolsonaro e não reconhecer o resultado da eleição. Notas: estoques recordes de arroz e trigo na Índia, menores emissões globais de incêndios em 24 anos e planos da Suzano de crescer na Índia com novos panda bonds."
           ]
         },
         {
-          "newsletter": "Forbes Money (noite de terça)",
-          "titulo": "Aluguel deve subir em 2027",
+          "newsletter": "Lawletter",
+          "titulo": "Dino barra e Fux libera diplomação de Dallagnol no mesmo dia",
           "paragrafos": [
-            "Edição recebida na noite de terça, 15 de dezembro. A Forbes Money destaca que os aluguéis devem subir no ano que vem: o IGP-10 fecha 2026 com alta de 6,27% em 12 meses e o IGP-M acumula 6,26%, e o reajuste de cada contrato dependerá do índice escolhido e da data de aniversário.",
-            "A edição informa que Brasil e Canadá iniciaram negociações para um acordo comercial bilateral, após discurso duro de Lula na cúpula do Mercosul, e que Lula citou cooperação com México e Canadá em minerais críticos. Traz ainda o movimento dos bilionários, com Elon Musk ganhando 64,5 bilhões de dólares em um dia e chegando a 929,5 bilhões, e Larry Page perdendo 15,5 bilhões; bilionários asiáticos despejando o equivalente a R$ 245 bilhões em imóveis de Singapura; a projeção do Itaú BBA para o boi gordo em 2027; o STF formando maioria pela 5x2; e uma nova ação contra Taylor Swift movida por uma artista de Las Vegas na disputa pela marca Showgirl. Intelbras e Marko Roll-on aparecem em conteúdos patrocinados."
+            "A Lawletter destaca a disputa no STF sobre a diplomação de Deltan Dallagnol (Novo), eleito senador pelo Paraná com cerca de 2,9 milhões de votos. Na manhã de quarta, Flávio Dino suspendeu a diplomação até o TSE decidir sobre a elegibilidade; horas depois, Luiz Fux derrubou a liminar e mandou o TRE-PR diplomá-lo às 15h desta quinta. Cada decisão está em referendo numa Turma diferente: na Primeira, Dino e Moraes mantêm a suspensão; na Segunda, André Mendonça pediu vista. Se houver divergência, o caso pode ir ao Plenário. O TSE julga o recurso contra o registro hoje às 10h.",
+            "O STF manteve por 8 a 2 o calendário da jornada de 42 horas (EC 141/2026) e deu 90 dias para renegociar acordos coletivos; o ministro Luiz Marinho avisou que o excedente deve ser pago como hora extra desde já. A Anvisa suspendeu por 270 dias a importação de insumos como semaglutida e tirzepatida para canetas manipuladas, após a PF achar 8 de 59 produtos com composição diferente da declarada.",
+            "Outros pontos: o Senado aprovou o novo marco legal do Sistema de Pagamentos Brasileiro, que vai à sanção; Toffoli negou liminares para adiar a CBS, com alíquota de 10,5% em 2027; a Lei 15.588 cria a Cide-Digital de 5%, eleva a CSLL dos bancos para 25% e cobra 5% de IR sobre LCI e LCA emitidas a partir de 2027; o prazo para sair do Simples termina no domingo, 20; nova lei tipifica o tráfico de fauna silvestre; e o Cade abriu processo contra a Meta por favorecer o Meta AI no WhatsApp."
           ]
         },
         {
           "newsletter": "Update Diário",
-          "titulo": "Gol alerta clientes sobre vazamento de dados",
+          "titulo": "Taxa das big techs e IR em LCI viram lei",
           "paragrafos": [
-            "O Update Diário também abre com a escala 5x2, mas com foco prático: fala em placar de 6 a 0 no STF quando ainda faltavam quatro votos, lembra que CNC, CNI e CACB e a PGR queriam adiar, e cita dado da Firjan de que só 1% das 2,1 milhões de contratações de outubro já foram feitas em 42 horas. Quase oito em cada dez contratados ainda estão em 44 horas, e cláusulas coletivas contrárias à emenda perdem efeito hoje, com 90 dias para renegociar.",
-            "O destaque próprio da edição é o vazamento na Gol: um acesso indevido detectado em 10 de dezembro expôs nome, CPF, passaporte, data de nascimento, contatos e código da reserva. A empresa diz que senhas e cartões não foram afetados, não informa quantos clientes foram atingidos e avisou a ANPD. Golpistas já usam os dados reais para cobrar falsa taxa de embarque de R$ 80 a R$ 320 por Pix.",
-            "O Banco Safra projeta reajuste de até 5,75% nos remédios em 2027, o maior desde 2022; a CMED define o índice até o fim de março. A abertura traz um número: cada brasileiro vítima de golpe perdeu em média R$ 1.287 no último ano, sete vezes menos que a média global, mas com 202 tentativas por pessoa.",
-            "Nas notas: o incêndio na 25 de Março atingiu quatro imóveis e sete lojas; o Itaú quer dobrar a base de 2 milhões de pequenas e médias empresas; o HBO Max Básico sobe de R$ 29,90 para R$ 36,90; agentes de IA da Nuvemshop já geraram R$ 50 milhões em vendas; e processos nos EUA indicam que a Meta planejou comprar e destruir até 20 milhões de livros para treinar IA. O Brasil foi o único dos 37 participantes a não assinar a Declaração de Doral do G20, e a comissão mista aprovou o Desenrola 3.0, de R$ 15 bilhões. Para acompanhar: o Senado pode votar o fim da reeleição com mandato de cinco anos, e o BC divulga o Relatório de Política Monetária na quinta. A edição fecha com o Skydive, modo do ChatGPT para Mac que vê a tela e opera o computador, liberado para assinantes Pro, inclusive no Brasil."
-          ]
-        },
-        {
-          "newsletter": "Brasis",
-          "titulo": "Escala 5x2 e uma conquista esquecida do futebol feminino",
-          "paragrafos": [
-            "A Brasis, curadoria de veículos da Ajor, resume a escala 5x2 a partir do Jota e lembra que acordo coletivo pode trocar as duas folgas semanais por oito folgas no mês. Pela Emerge Mag, mostra entregadores de aplicativo que rodam sob temporais e calor extremo em troca de corridas mais bem pagas; segundo o IBGE, são cerca de 376 mil entregadores, 72,1% na informalidade e só 34% com cobertura previdenciária.",
-            "Pela Alma Preta, traz o Ranking da Igualdade Racial 2026, que avaliou 691 parlamentares: lideram a deputada Daiana Santos e a senadora Teresa Leitão, e a média vai de 4,54 na esquerda a menos 0,46 na direita. Pelo Intercept, conta o caso da vice-cacica Uruba Pataxó, presa por seis dias com base numa única testemunha anônima, depois de nove denúncias sobre o avanço do tráfico na terra indígena. Pela piauí, perfila Francy Baniwa, quarta mulher indígena professora da USP.",
-            "A Agência Pública apurou que a Secretaria de Cultura de São Paulo pagou ao menos R$ 34,2 milhões, em 307 contratos, a empresas ligadas a dois produtores investigados pelo MP-SP num suposto esquema de desvio de emendas com cachês inflados. Há ainda a Acadêmicos da Rocinha recriando para 2027 uma fantasia censurada pela ditadura, o nascimento de Hope, primeira ararinha-azul nascida em zoológico brasileiro, e o fotógrafo alagoano César Pereira.",
-            "No esporte, o Plural resgata a conquista do primeiro Sul-Americano feminino em 1991, em Maringá, com mais de 20 mil pessoas e goleadas sobre Chile e Venezuela, vaga para a primeira Copa. A goleira Meg critica a falta de registros na CBF, e a placa comemorativa do estádio está degradada."
+            "O Update Diário confirma a publicação da Lei 15.588, sancionada sem vetos pelo presidente em exercício Geraldo Alckmin, com arrecadação extra prevista de 22 bilhões de reais em 2027. LCI, LCA, CRI, CRA e LIG emitidos a partir de 1º de janeiro pagarão 5% de IR na fonte, e os emitidos até 31 de dezembro seguem isentos. A CSLL dos bancos sobe de 20% para 25% em abril, e a Cide-Digital de 5% atinge plataformas com faturamento global acima de 750 milhões de euros. Ainda não está claro se a renovação automática de LCI e LCA conta como título novo; iFood e Uber falam em alta de preços e a Febraban em crédito mais restrito.",
+            "O número do dia: 60% dos gestores latino-americanos ouvidos pelo BofA já esperam queda do PIB brasileiro em 2027, ante um terço em novembro. O Mercado Livre reajusta o Meli+ em até 40% a partir de 9 de janeiro; a Americanas fechou acordo com a Receita para pagar cerca de 1,2 bilhão de reais de uma dívida de 7,5 bilhões; e o iFood Pago faturou 1,6 bilhão em seis meses, alta de 52%.",
+            "Notas rápidas: só nota fiscal com CNPJ gera crédito de CBS a partir de janeiro; o Itaú BBA rebaixou Natura para venda; São Paulo decretou intervenção de até 180 dias na ViaMobilidade, linhas 8 e 9; o Senado aprovou, por 42 a 30, projeto que proíbe bancos de recusar conta a políticos; e a sueca SKF comprou a catarinense Dynamox por 110 milhões de dólares. Na agenda, o Relatório de Política Monetária do BC sai hoje e a segunda parcela do 13º vence na sexta."
           ]
         },
         {
           "newsletter": "Forbes Daily",
-          "titulo": "Fim da 6x1: o que muda para empresas e trabalhadores",
+          "titulo": "Peso colombiano sobe 7% em 2026 enquanto real cai 5%",
           "paragrafos": [
-            "A Forbes Daily traz como destaque um guia sobre o fim da escala 6x1, com dois dias de descanso e transição de 14 meses; a edição fala em queda de 44 para 40 horas, sem mencionar a etapa intermediária de 42 horas detalhada pelas outras newsletters. No mercado imobiliário, Aracaju, a menor capital do país, teve a maior valorização do metro quadrado em 2026, com prédios de luxo na Orla de Atalaia perto de R$ 20 mil por metro quadrado.",
-            "Completam a edição a startup criada por quatro amigos argentinos com US$ 85 mil que fabrica as barras proteicas do River Plate, a aposta da Ortobom no mercado de bem-estar, a tese de que a governança de agentes de IA vai pautar 2027 e um guia do que ver antes de Vingadores: Doomsday. Há dois conteúdos patrocinados, da Socian e do Movimento Repara, da L'Oréal."
+            "A Forbes Daily compara as moedas da América Latina: o peso colombiano acumula alta de 7,36% no ano e o sol peruano também supera o real, que cai 5,31%. A diferença é atribuída às eleições, à percepção de risco fiscal no Brasil e às políticas monetárias de cada país.",
+            "O restante da edição é mais leve: dicas contra a dezembrite, o estresse de fim de ano; os donos do doce de leite argentino; o ranking dos times femininos mais valiosos do mundo, que juntos valem 8,3 bilhões de dólares; a exposição Miragem, sobre o Nordeste no imaginário brasileiro; e a doação recorde de mais de 1 bilhão de dólares de Mackenzie Scott à Feeding America."
           ]
         },
         {
-          "newsletter": "Forbes Money (12h)",
-          "titulo": "Sancionada lei que taxa bancos e big techs",
+          "newsletter": "Brasis",
+          "titulo": "Temporal em SP enquanto Amazônia ainda sofre com seca e fumaça",
           "paragrafos": [
-            "A edição do meio-dia da Forbes Money informa que o Planalto sancionou a lei que eleva a tributação sobre bancos e cria uma taxa para as big techs, parte do pacote fiscal do governo, com estimativa de R$ 22 bilhões a mais em receita em 2027. O resto da edição repete pautas da Forbes do dia: a Ortobom, agora com a CEO Carolina Pires, ex-Hering e Walmart, tentando transformar o sono em objeto de desejo; os 40 anos da Água de Coco; o guia de Vingadores; e as barras do River Plate. Os itens da Socian e da L'Oréal são patrocinados."
+            "A Brasis, curadoria da Ajor, abre com o temporal em São Paulo: 123 milímetros em 72 horas, o equivalente a 20 dias de dezembro. O Tietê transbordou, houve 21 pontos de alagamento, mais de mil quilômetros de congestionamento, interrupção parcial da Linha 7-Rubi e 33 voos cancelados em Congonhas. A Defesa Civil emitiu o primeiro alerta extremo e há previsão de chuva até sexta; desde outubro, 22 pessoas morreram pelas chuvas no estado. No Rio, setembro a novembro foram os meses mais chuvosos em quase 30 anos.",
+            "Na Amazônia, o cenário é oposto: no Acre, cerca de 600 famílias dependem de caminhão-pipa; em Santarém, três mulheres morreram após exposição à fumaça de incêndios e houve 860 atendimentos por intoxicação; e um quilombo em Colares enfrentou 47 dias de fogo. Estudo da Fiocruz e da UFBA estima cerca de 120 mil mortes por ondas de calor no Brasil entre 2000 e 2019, quase nenhuma registrada como tal.",
+            "A edição traz ainda metais pesados acima do limite na água subterrânea do antigo Comperj, uma ecobarreira abandonada em Curitiba, lançamentos literários de 2027 com novo romance de Itamar Vieira Junior e o avanço na Câmara de uma política nacional para a endometriose no SUS."
           ]
         },
         {
           "newsletter": "JOTA Principal",
-          "titulo": "Brasil, Canadá e México se aproximam enquanto Trump pressiona",
+          "titulo": "Lula adia para 2027 a indicação da vaga de Barroso no STF",
           "paragrafos": [
-            "O JOTA dá a análise política mais densa do dia. O Brasil foi o único país a não assinar a declaração final do G20 em Miami: Lula já havia decidido não endossar um texto que recuasse em relação a edições anteriores, e o governo acusou a presidência americana de tirar temas da pauta. Na véspera, a primeira cúpula trilateral entre Lula, Claudia Sheinbaum e Mark Carney tratou de comércio, multilateralismo, segurança e minerais críticos, com defesa de cadeias com valor agregado local e soberania sobre as reservas. Brasil e Canadá abriram negociação de acordo bilateral que pode sair no primeiro trimestre de 2027, o que incomoda Trump e os sócios do Mercosul.",
-            "Sobre a 5x2, o JOTA dá um placar diferente dos outros: Dino teria sido acompanhado por Moraes, Cármen Lúcia, Gilmar, Zanin, Toffoli e Nunes Marques, com divergência de Fachin, Fux e Mendonça. Toffoli negou a liminar que adiaria a cobrança integral da CBS em 1º de janeiro e também não prorrogou o IBS; o caso vai a plenário em data a definir.",
-            "Para a Fazenda de 2027, sob Luiz Carlos Trabuco, ficam Robinson Barreirinhas na Receita e Anelize Almeida na PGFN; Felipe Salto entra e Rogério Ceron é cotado para número 2, o que o JOTA lê como continuidade. Na Segunda Turma, Fux suspendeu o julgamento do afastamento da cúpula da PF e trocou recados com Toffoli sobre a credibilidade da Corte. Sobre Ibaneis, a PF suspeita de influência nas negociações do Master e na tentativa de compra pelo BRB, com reunião em Zurique em janeiro de 2025.",
-            "No Congresso, a Câmara aprovou a MP do Desenrola 3.0, o Senado aprovou o marco legal das infraestruturas do mercado financeiro, que vai à sanção, e o chamado PL Luciano Hang, que altera a LGPD para permitir divulgar imagens de crimes em lojas. O PL das Baterias está travado por Eduardo Braga."
+            "O JOTA explica por que Lula deixou para 2027 a escolha do sucessor de Barroso: qualquer nome agora desagradaria alguém. Depois da rejeição de Jorge Messias pelo Senado em abril e diante de um Congresso mais hostil a partir de fevereiro, o presidente busca um nome de consenso e quer antes garantir a reeleição de Alcolumbre. Circulam Luis Felipe Salomão, apoiado por Moraes, Zanin e Camilo Santana, e Ney Bello, preferido por Gilmar e Dino; há também pressão por uma mulher e torcida por Rodrigo Pacheco.",
+            "O Código de Ética do STF, bandeira de Fachin, deve ficar para 2027, e o efeito Banco Master tanto pressiona quanto esvazia a proposta. Sobre a jornada, o MTE diz que 53,6% dos acordos e convenções já estão adequados às 42 horas.",
+            "Na última semana do Congresso: o projeto que proíbe bancos de discriminar pessoas politicamente expostas foi à sanção; o Senado aprovou a manutenção de créditos de CBS e IBS para filantrópicas; o PL das Baterias passou na Câmara por 245 a 206; e o PL da Inteligência Artificial, relatado por Aguinaldo Ribeiro, pode ser votado hoje à tarde. O JOTA comenta ainda o secretariado de baixo perfil do segundo mandato de Tarcísio."
+          ]
+        },
+        {
+          "newsletter": "Forbes Money (12h)",
+          "titulo": "BC corta pela metade a previsão do PIB de 2027",
+          "paragrafos": [
+            "A Forbes Money do meio-dia traz o Relatório de Política Monetária: o Banco Central reduziu pela metade a projeção de crescimento do PIB para 2027, prevê desaceleração e vê a inflação acima da meta de 3% até 2029. É a confirmação oficial do pessimismo que já aparecia na pesquisa do BofA.",
+            "O outro destaque é o World Trade Center de São Paulo: o BTG vai investir 100 milhões de reais em reformas, com rooftop, o dobro da área de restaurantes e um bar de jazz no lugar da suíte presidencial do hotel. A edição repete conteúdos da Forbes Daily e acrescenta o perfil de um jovem neozelandês da lista Under 30 cujo unicórnio de pecuária, avaliado em 5,3 bilhões de dólares, quer entrar no Brasil."
           ]
         }
       ],
-      "por_que_importa": "A estreia da jornada de 42 horas muda hoje a rotina de milhões de trabalhadores e a conta de turnos do varejo e das pequenas empresas, e a maioria formada no STF encerra a incerteza sobre o calendário, embora as newsletters divirjam sobre o placar. Ao mesmo tempo, a sanção da lei que taxa bancos e big techs e a chegada da CBS em 1º de janeiro, sem adiamento, redesenham o ambiente tributário de 2027. Na política externa, a recusa em assinar a declaração do G20 e a aproximação com México e Canadá marcam um Brasil disposto a se distanciar de Washington, enquanto o caso Master segue avançando sobre políticos e o próprio Supremo."
+      "por_que_importa": "O ano fecha com mudanças que valem já em janeiro: IR sobre LCI e LCA, CSLL maior para bancos, Cide-Digital, jornada de 42 horas e início da CBS, com pouco tempo para pessoas e empresas se ajustarem. Ao mesmo tempo, o próprio Banco Central corta pela metade a previsão de crescimento para 2027 e vê inflação persistente, enquanto o real perde para os vizinhos. Em Brasília, decisões contraditórias no STF sobre Dallagnol e o adiamento da vaga no Supremo elevam a incerteza, e as chuvas em São Paulo e a seca na Amazônia mostram o custo crescente do clima extremo."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "Sport Insider",
-          "titulo": "Conselho do Corinthians reprova orçamento de 2027",
+          "newsletter": "Leonardo Bertozzi",
+          "titulo": "Conmebol comemora vaga extra, mas oito seleções em 2030 são improváveis",
           "paragrafos": [
-            "Edição recebida na noite de terça, 15 de dezembro. O Conselho Deliberativo do Corinthians reprovou o orçamento de 2027 por 94 votos a 6, com 4 abstenções, na véspera do prazo de entrega à Anresf, a agência de fair play financeiro. A agência diz que não há perda automática de pontos, mas pode haver punição além de advertência. A peça previa superávit de R$ 2 milhões depois de um déficit de quase R$ 390 milhões neste ano, apoiado em R$ 325 milhões em vendas de jogadores, cerca de 20 vezes o realizado em 2026. Romeu Tuma Júnior chamou o documento de ficção. As vendas estão em xeque: André pede rescisão na Justiça e Yuri Alberto tem liminar a seu favor.",
-            "Com dois meses de proibição das bets, o IBGE atribui ao fim das apostas parte da queda de 0,3% nos serviços em outubro; as casas investiram R$ 2,12 bilhões em TV de janeiro de 2025 a junho de 2026. A CBF cortou 25% dos árbitros da Série A para 2027 e suspendeu a câmera corporal.",
-            "Nas eleições, Marcelo Teixeira foi reeleito no Santos com 60,2% e recorde de 10.190 votantes, com apoio de Neymar pai, num clube com dívida acima de R$ 1 bilhão. No Internacional, rebaixado à Série B, o auditor da Receita Roberto Melo venceu com cerca de 78% no segundo turno. Lá fora, o órgão regulador britânico investiga a BDO pelas auditorias do Manchester City de 2010 a 2018, e Adriano Galliani, de 82 anos, foi eleito presidente da federação italiana."
+            "Edição recebida na noite de quarta, 16 de dezembro. Bertozzi analisa o anúncio da Conmebol de que até oito das dez seleções sul-americanas poderão ir à Copa de 2030. Argentina, Paraguai e Uruguai já estão garantidos por sediarem jogos de abertura, e a novidade é que a América do Sul passa a mandar duas seleções à repescagem intercontinental. CAF e Uefa ganham o mesmo benefício, e a Europa volta à repescagem pela primeira vez desde 2002.",
+            "A repescagem de março de 2030 terá oito seleções em duas chaves, com jogos únicos em sede neutra, cada uma com um time da Conmebol e um da CAF. Para chegar a oito, as duas sul-americanas teriam de passar, algo inédito desde a mudança para campo neutro. O colunista lembra os tropeços de Peru em 2022 e Bolívia em 2026 e conclui que, sem altitude, clima e torcida, a festa da Conmebol é mais esperança que certeza."
           ]
         },
         {
           "newsletter": "The Athletic FC",
-          "titulo": "Apelação do Manchester City e as punições possíveis",
+          "titulo": "Newcastle planeja trocar o St James' Park por estádio de 66 mil lugares",
           "paragrafos": [
-            "A apelação do Manchester City começou na segunda em Londres, contra a decisão de 958 páginas que concluiu que o clube inflou receitas em mais de 900 milhões de libras ao longo de nove anos. O resultado é esperado até meados de janeiro; se o City perder, a punição volta para o painel original, e Phil Hay defende perda de pontos em várias temporadas, não rebaixamento automático. O gancho da edição é o Príncipe William, torcedor do Aston Villa, dizendo que as regras de gastos não servem ao propósito.",
-            "Nas notícias: o Bayern observa Kai Havertz; a FIFA adiou a decisão sobre a premiação da Copa Feminina de 2027; Messi virou o único tricampeão seguido do prêmio de MVP da MLS; David Sullivan, do West Ham, enfrenta acusações de 12 mulheres e nega. Na seleção americana, a federação sonha com Guardiola e é ligada a Roberto Martínez, com Cherundolo interino. João Cancelo deu três assistências e foi expulso por um gesto de óculos ao árbitro na Copa do Rei, e Cherki deu três passes na goleada do City sobre o Bradford."
+            "O destaque é o plano do Newcastle de deixar o St James' Park e construir um estádio vizinho de 1,3 bilhão de libras e 66 mil lugares, o segundo maior da Premier League atrás de Old Trafford. Ainda não é decisão final, e a obra só ficaria pronta no início da década de 2030; o motivo é aumentar receita diante dos limites de gastos com elenco.",
+            "Outras notícias: a Fiorentina eliminou o Napoli nos pênaltis pela Coppa Italia, com expulsão de McTominay; a Fifa adiou a revisão da regra que livrou Folarin Balogun de suspensão, e a federação belga ameaça ir à Justiça; o Liverpool será o clube da Premier League que mais recebe do fundo de solidariedade do Mundial de Clubes; e Nick Cushing será o novo técnico do Arsenal feminino.",
+            "A edição trata ainda do jejum do Everton, sem títulos desde 1995, que enfrenta hoje o Fleetwood Town, da quarta divisão, nas quartas da Copa da Liga, depois de o Fleetwood eliminar o Arsenal. Há um ranking dos 50 melhores jogadores da Premier League e o dado de que o Arsenal foi campeão com 102 lesões na temporada passada."
           ]
         },
         {
-          "newsletter": "The Athletic Daily",
-          "titulo": "Como funciona a apelação do Manchester City",
+          "newsletter": "The Athletic Pulse",
+          "titulo": "NBA vota expansão para Las Vegas e encaminha a volta de Seattle",
           "paragrafos": [
-            "Edição só de manchetes, com destaque para o explicativo jurídico sobre a apelação do City. Também: o Newcastle quer deixar o St James' Park por um estádio novo de 1,3 bilhão de libras; o Arsenal renovou com Jurrien Timber até 2031; o ex-chefe do tênis croata foi banido por 18 anos por manipulação; Jokić e Ja Morant foram expulsos após briga; o padel busca vaga olímpica; a NHL investe na Alemanha; e 18 modalidades disputam espaço nos Jogos de Brisbane 2032."
+            "A NBA vota na próxima semana uma franquia em Las Vegas, com oferta de 10,5 bilhões de dólares dos Laurie, e está perto de trazer os Sonics de volta a Seattle, por 8 bilhões, com Samantha Holloway como dona. Seria a primeira expansão desde 2004, com estreia prevista para a temporada 2029-30.",
+            "No futebol americano universitário, o College Football Playoff avisou que o Texas Tech perde por W.O. se escalar o quarterback Thomas Castellanos, declarado inelegível pela Justiça. Outras notas: Bucky Irving, dos Buccaneers, parece ter se aposentado aos 24 anos; troca entre Nuggets e Clippers envolvendo Aaron Gordon e Rui Hachimura; Don Garber deixa o comando da MLS; e a final da MLS Cup é amanhã, em Vancouver.",
+            "A edição lembra que os Cowboys, com 5 vitórias e 8 derrotas, ainda têm chance matemática de playoff pela fraca NFC East, e lista a agenda do dia, incluindo 49ers contra Chargers na NFL e as semifinais do vôlei universitário."
           ]
         },
         {
           "newsletter": "tns sports",
-          "titulo": "CBF muda regras do Brasileirão 2027",
+          "titulo": "Jorginho, do Flamengo, pega quatro meses de suspensão por doping",
           "paragrafos": [
-            "A tns sports destaca o regulamento do Brasileirão 2027: acaba o limite de jogos para transferências entre clubes da Série A, as inscrições passam a ter duas listas (30 atletas acima de 23 anos e 20 abaixo), o confronto direto vira o último critério de desempate e cartões só contam para quem estiver na súmula. Na enquete do dia anterior, 87% apontaram o 7 a 1 como o maior fracasso da Seleção.",
-            "O Spectrum avisou que deixará de pagar os direitos locais dos Lakers em 31 de dezembro, rompendo o maior contrato de TV local da NBA, de 200 milhões de dólares por ano. Luana Silva caiu na semifinal do Pipe Masters para Carissa Moore e fechou o ano em quarto, sua melhor temporada; Diego Lopes lidera os leves do UFC após nocautear Charles do Bronx; Messi, aos 39 anos, ganhou o terceiro MVP seguido com 30 gols e 16 assistências.",
-            "No mercado nacional, o Grêmio renovou com Renato Gaúcho até o fim de 2027, São Paulo e Arboleda discutem rescisão, o Corinthians obteve liminar que suspende a saída unilateral de Yuri Alberto, e o Santos negocia amistosos com Manchester City e Tottenham em Orlando. A agenda de hoje tem a final do Intercontinental, PSG contra Mamelodi Sundowns às 13h, além de Liverpool e Bournemouth pela Copa da Liga."
+            "O tribunal da Conmebol suspendeu por quatro meses o volante Jorginho, do Flamengo, flagrado com diurético antes da semifinal da Libertadores. O clube alega contaminação cruzada; a pena foi bem menor que os dois a quatro anos comuns em casos assim, mas o jogador não poderá treinar no CT até o último mês. Ainda cabe recurso.",
+            "A edição abre com as zebras da Copa do Rei, onde dez times da La Liga já caíram para equipes de divisões inferiores, e traz Mourinho defendendo Endrick. Também: o Corinthians quitou seis transfer bans, mas ainda tem duas pendências; o PSG venceu o Mamelodi Sundowns por 2 a 0; Luka Doncic fez 31 pontos no primeiro quarto e bateu recorde dos Lakers; e a WSL terá etapa em Maresias a partir de 2027, além de Saquarema.",
+            "Mais notas: Rafael Guanaes, que levou o Mirassol à Libertadores, é o novo técnico do São Paulo; Palmeiras e Ferroviária empataram em 1 a 1 na ida da final do Paulistão Feminino; e morreu aos 28 anos o fisiculturista Josué Fabiano. A tns cita expansão da NBA para Los Angeles e Seattle, mas o The Athletic fala em Las Vegas."
           ]
         },
         {
-          "newsletter": "The Athletic, The Pulse",
-          "titulo": "A última temporada de bowls como a conhecemos",
+          "newsletter": "The Athletic (top stories da semana)",
+          "titulo": "Punição ao City, saída de Vasseur e Joshua vence Fury",
           "paragrafos": [
-            "Alex Kirshner argumenta que esta é a última temporada de bowls no formato atual: com o playoff de 24 times a partir do ano que vem, 16 bons times passarão a jogar no campus, e os bowls menos lucrativos ficam ameaçados, ainda mais com programas como Notre Dame, Ohio State e Alabama recusando convites. Texas Tech pode perder o quarterback Thomas Castellanos para o jogo contra Miami depois que um tribunal do Kentucky reverteu a elegibilidade dele.",
-            "Também: o COI pode cortar nove modalidades em Brisbane 2032, entre elas hipismo, hóquei na grama, polo aquático e golfe; os Lakers chamaram de roubo a saída do Spectrum; jogadores cobram mais de 200 milhões de dólares da LIV Golf, falida; a NWSL divulgou o calendário de 2027; e morreu, aos 96 anos, o locutor Monte Moore. Uma reportagem mostra o xadrez virando febre nos vestiários da NHL."
+            "A seleção semanal do The Athletic traz apenas manchetes. O destaque é um debate entre oito jornalistas sobre qual deveria ser a punição do Manchester City se o recurso do clube for rejeitado. Na Fórmula 1, a análise da saída inesperada de Fred Vasseur da Ferrari; no boxe, Anthony Joshua venceu Tyson Fury por decisão majoritária, sob vaias pela postura defensiva.",
+            "Outros títulos: o prodígio dos dardos Luke Littler, o paratleta Ezra Frech campeão do Dancing with the Stars, nove modalidades sob risco de sair da Olimpíada de 2032, a situação difícil de Trent Alexander-Arnold no Real Madrid e o banimento de 18 anos do ex-chefe do tênis croata por manipulação."
           ]
         },
         {
-          "newsletter": "The Athletic, MoneyCall",
-          "titulo": "Briga Aikman-Buck é a história do ano na mídia esportiva",
+          "newsletter": "The Athletic Daily",
+          "titulo": "Caso City pode abalar a confiança dos bancos no futebol inglês",
           "paragrafos": [
-            "Dan Shanoff comenta o prêmio anual de mídia esportiva de Andrew Marchand, que escolheu o rompimento entre Troy Aikman e Joe Buck como história do ano, com a vaga de analista do Monday Night Football em aberto. Outro tema forte foi a Netflix comprar os direitos das Copas de 2030 e 2034 nos EUA, criticada por pôr jogos atrás de paywall.",
-            "A edição registra ainda a saída de Fred Vasseur da Ferrari, com Christian Horner cotado; o locaute da MLB; a transição na MLS; o contrato de TV dos Lakers em risco; e audiências de 8,49 milhões para Army-Navy e 3,55 milhões para a final da NBA Cup, alta de 16%."
+            "A manchete discute como a decisão sobre as acusações contra o Manchester City pode afetar dívidas de transferências e a disposição dos bancos em emprestar ao futebol, com efeito sobre todos os clubes, não só o City. O e-mail traz apenas títulos.",
+            "Notas: Markéta Vondroušová criticou a regra antidoping do tênis; foi rejeitado o recurso do Marrocos contra o título da Copa Africana devolvido ao Senegal; torcedores criticam o calendário de fim de ano da Premier League; e o Liverpool espera o goleiro Jaros de volta em janeiro."
+          ]
+        },
+        {
+          "newsletter": "Opta Analyst",
+          "titulo": "Hull City, recém-promovido, desafia as estatísticas e é sexto",
+          "paragrafos": [
+            "A Opta destaca o Hull City, de volta à Premier League e em sexto lugar com 24 pontos em 15 jogos, embora os números de chances indiquem um time de parte de baixo da tabela; o texto o compara aos melhores promovidos da história.",
+            "Outros textos: Johan Manzambi, com 10 participações em gols pelo Aston Villa; o Manchester United em 19º mesmo sendo o time que mais finaliza; as primeiras previsões do supercomputador para a Copa do Mundo feminina de 2027, no Brasil, com a Espanha favorita; o norueguês Marcus Reed, de 18 anos, comparado a Haaland; e a primeira vitória de Thomas Frank no Crystal Palace, ainda lanterna."
           ]
         }
       ],
-      "por_que_importa": "O dia combina gestão e campo: a reprovação do orçamento do Corinthians é o primeiro grande teste da nova agência de fair play financeiro, e Santos e Inter iniciam mandatos com dívidas acima de R$ 1 bilhão. O fim das bets já aparece nos números do IBGE e no mercado publicitário do esporte. Lá fora, a apelação do Manchester City pode definir o maior caso disciplinar da história da Premier League, e a final do Intercontinental entre PSG e Mamelodi Sundowns é o jogo do dia."
+      "por_que_importa": "Dinheiro e tribunais estão decidindo cada vez mais o esporte: bilhões em expansão da NBA e em estádios, o caso City ameaçando o crédito do futebol inglês, e comitês definindo a suspensão de Jorginho, a elegibilidade de Castellanos e a regra Balogun. Para o torcedor brasileiro, o recado imediato é o desfalque do Flamengo para o início de 2027 e o fato de as novas regras de 2030 favorecerem menos a América do Sul do que a Conmebol anuncia."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "revista piauí",
-          "titulo": "Catorze nomes escolhem o melhor do jornalismo em 2026",
-          "paragrafos": [
-            "No Caderno do Repórter, João Batista Jr. pediu a 14 personalidades que indicassem o que mais gostaram de ler, ver e ouvir em 2026. Aparecem com frequência a série Revelando, citada por Erika Hilton, Fábio Porchat e Luísa Matsushita; o podcast O berro do boi, de Consuelo Dieguez, sobre os irmãos Batista, lembrado por Flávia Oliveira e Isabel Teixeira; e as reportagens sobre o Banco Master e Daniel Vorcaro.",
-            "Entre as escolhas: Caco Barcellos indica O testamento, sobre Anita Harley, e o documentário Inside Gaza; Alice Maciel recomenda O tesoureiro, de Xico Sá, sobre PC Farias; Gloria Kalil chama o Foro de Teresina de melhor podcast do ano; Rubel cita o canal Estranha História; Ana Clara Costa indica o documentário Avedon; e Alessandra Orofino aponta Fascismo do fim dos tempos, de Naomi Klein e Astra Taylor, e o filme de Jafar Panahi. Déia Freitas critica o documentário K2 por apagar os escaladores sherpas."
-          ]
-        },
-        {
-          "newsletter": "Judão (Thiago Borbolla)",
-          "titulo": "O que a Marvel está fazendo?",
-          "paragrafos": [
-            "Thiago Borbolla escreve um texto ácido sobre o novo Vingadores: com o filme em 48% no Rotten Tomatoes e vídeos piratas circulando em volume inédito, ele vê um público que vai ao cinema só para descobrir as surpresas e participações. Compara a franquia a uma IA generativa que recombina o que já existe, critica a cena exclusiva para salas com tecnologia própria da Disney e conclui que o fan service levou o MCU ao fim da linha; ele próprio talvez só veja o filme em casa."
-          ]
-        },
-        {
-          "newsletter": "HERÓI Clube",
-          "titulo": "Últimas horas da campanha do livro Zelda 40 Anos",
-          "paragrafos": [
-            "Edição recebida na noite de terça, 15 de dezembro. É uma edição promocional: a campanha de financiamento do livro Zelda 40 Anos, feito por ex-editores da Nintendo World, termina às 23h58 desta quarta. São 100 páginas com conteúdo das edições especiais de 2011 e 2014, oito análises inéditas de Pablo Miyazawa, bastidores com Shigeru Miyamoto e Eiji Aonuma, o remake de Ocarina of Time e uma prévia do filme de 2027."
-          ]
-        },
-        {
           "newsletter": "Vulture",
-          "titulo": "Hailey Glassman, a novidade de RHONY",
+          "titulo": "Para a Vulture, Vingadores: Doutor Destino mostra uma Marvel sem fôlego",
           "paragrafos": [
-            "Edição recebida na noite de terça, 15 de dezembro. O perfil principal, de Kathryn VanArendonk, acompanha Hailey Glassman, estreante de The Real Housewives of New York, numa loja de cannabis em Manhattan. Aos 39 anos, ela se define como um desastre bem-arrumado, virou alvo de tabloides ao namorar Jon Gosselin e, segundo a autora, devolveu ao programa a capacidade de render boa televisão.",
-            "A newsletter traz ainda crítica morna de Clarissa, adaptação de Mrs Dalloway; a mostra Hard Art, sobre abstração negra, no MoMA PS1; a versão teatral de Wild Rose; o novo elenco infantil de Harry Potter; um guia para quem parou na Marvel em Ultimato; e recaps de Only Murders in the Building e The Gilded Age."
+            "Edição recebida na noite de quarta, 16 de dezembro. A crítica de Alison Willmore trata Vingadores: Doutor Destino como uma confissão de fracasso: a Marvel tenta reunir a banda, mas esqueceu como tocar os sucessos. A volta de Robert Downey Jr., agora vencedor do Oscar, diria mais sobre o encolhimento do domínio cultural e do controle de qualidade do estúdio do que sobre o ator.",
+            "A edição traz guias para o filme, novidades no jogo Castmaster, entrevista com Tony Kanal, do No Doubt, análise das pré-listas do Oscar, com o documentário You Can See Everything, Taylor Swift e Charli XCX bem posicionados, críticas italianas aos jogos de MrBeast no Coliseu e episódios natalinos da Netflix."
           ]
         },
         {
-          "newsletter": "GQ Brasil",
-          "titulo": "Doze ideias de presente para o Natal",
+          "newsletter": "Judão",
+          "titulo": "Duna: Parte Três é impecável na técnica, mas foge do peso do livro",
           "paragrafos": [
-            "Edição recebida na noite de terça, 15 de dezembro. A GQ lista 12 sugestões de presente masculino, de chinelo Havaianas a R$ 64,99 e gin Roku a R$ 171,60 até óculos Montblanc a R$ 2.600 e cinto Gucci a R$ 7.858, passando por perfumes de Armani e Boss e tênis Adidas SL 72. A revista avisa que pode receber comissão pelos links. Nas chamadas, matérias sobre harmonização glútea, camisetas com aspecto de usadas e blefaroplastia."
+            "A crítica do Judão sobre o filme de Denis Villeneuve, que estreia hoje no Brasil e adapta O Messias de Duna, diz que ele beira a covardia: o genocídio da guerra santa de Paul nunca aparece em escala, apenas é contado por personagens. Alia, de Anya Taylor-Joy, sai rasa, e Hayt, o ghola de Duncan Idaho, fica sem explicação.",
+            "O autor conclui que todos os ingredientes estão lá, mas o prato saiu às pressas, e que pode ser só a entrada de uma sequência que talvez nem aconteça."
+          ]
+        },
+        {
+          "newsletter": "YOUPIX (YPX News 86)",
+          "titulo": "Creators já são até 30% das fontes que as IAs citam sobre marcas",
+          "paragrafos": [
+            "A edição defende que marcas incluam o GEO, otimização para respostas de IA, no plano de 2027. Pesquisa YOUPIX e Nielsen indica que o uso de IA para pesquisar produtos quase quadruplicou em um ano, e a Human Data mede que de 10% a 30% das fontes citadas pelas IAs sobre marcas vêm de creators. A mesma pergunta feita ao ChatGPT e ao Perplexity teve só 11% de fontes em comum.",
+            "Segundo a Ahrefs, as citações nas respostas de IA do Google vindas do top 10 orgânico caíram de 76% para 38% em oito meses. A recomendação é citar marca e produto na fala e na legenda; stories efêmeros ficam invisíveis para as IAs. Notas curtas tratam de Nando Reis e o celular, das críticas de Daron Acemoglu à concentração de poder da IA e da capa do ano da New Yorker."
+          ]
+        },
+        {
+          "newsletter": "Tech Radar (LBCA)",
+          "titulo": "Cide-Digital de 5% sobre big techs chega ao fim da tramitação",
+          "paragrafos": [
+            "O boletim do escritório LBCA destaca a conclusão da votação da Cide-Digital, de 5% sobre a receita bruta de big techs com publicidade digital, intermediação e exploração de dados no Brasil, e prevê contestações na Justiça. Tributaristas criticam critérios vagos e a cobrança sobre receita, não lucro. O texto fala em envio à sanção, mas a lei já foi publicada, segundo outras newsletters do dia.",
+            "Em 30 segundos: a Comissão Europeia classificou AWS e Azure como gatekeepers de nuvem; a Coreia do Sul lança IA nacional gratuita; e a Austrália fez o balanço de um ano da restrição de redes para menores de 16. Nas tendências, Nvidia, Microsoft, OpenAI e Notion lançaram uma iniciativa para que agentes de IA compartilhem contexto, a criptografia pós-quântica ganha força e o Bitcoin caiu abaixo de 50 mil dólares no início do mês."
+          ]
+        },
+        {
+          "newsletter": "tns business",
+          "titulo": "Dunesday pode render mais de 1 bilhão de dólares na estreia global",
+          "paragrafos": [
+            "O case do dia é o Dunesday, a estreia simultânea de Vingadores: Doutor Destino e Duna: Parte Três, comparada ao Barbenheimer. A pré-venda global passa de 100 milhões de dólares, quase 250 mil clientes da AMC compraram ingresso para os dois filmes, e as projeções otimistas falam em 500 milhões na América do Norte e 1,07 bilhão no mundo no fim de semana, o que seria recorde.",
+            "A bilheteria americana de 2026 já soma 9,4 bilhões de dólares, a melhor desde a pandemia. No Brasil, os dois filmes estreiam hoje, depois de um fim de semana fraco nos cinemas. Manchetes: a Inditex superou a LVMH como empresa de moda mais valiosa da Europa; BTG, J&F, Glencore, Votorantim e Couche-Tard disputam os postos Shell da Raízen, negócio de até 50 bilhões de reais; e a Databricks captou 4 bilhões de dólares.",
+            "Notas: a Apple fechou acordo de 8,5 bilhões de dólares com a Micron para chips nos EUA; a Shopee avança no crédito; a L'Oréal entra no capital da Armani; o Cade aprovou a compra da Medley pela EMS; e novembro teve o menor número de novos unicórnios do ano."
+          ]
+        },
+        {
+          "newsletter": "Radar InfoMoney",
+          "titulo": "Ferrari de 65 milhões no RS lidera as mais lidas do InfoMoney",
+          "paragrafos": [
+            "A seleção das mais lidas da semana é liderada por uma Ferrari F80 de 65 milhões de reais que circula no Rio Grande do Sul, com IPVA de cerca de 1,3 milhão. Em finanças pessoais, cinco formas de reduzir o IR de 2027 ainda em 2026, se vale correr para LCI e LCA antes da cobrança de 5% de IR e ações pagadoras de dividendos para 2027.",
+            "Outros destaques: a Anvisa suspendeu a importação de insumos para canetas emagrecedoras manipuladas; a Coreia do Sul oferecerá agentes de IA gratuitos a 52 milhões de pessoas; a França revistou os 268 passageiros de um voo vindo do Brasil; o formulário de passaporte passou ao Gov.br; e redes de fast-food apostam em brindes nostálgicos para adultos."
           ]
         }
       ],
-      "por_que_importa": "A estreia do novo Vingadores divide o noticiário cultural e expõe o cansaço com a fórmula da Marvel, enquanto a lista da piauí mostra que podcasts e reportagens investigativas, sobretudo sobre o caso Master, marcaram o consumo cultural de 2026."
+      "por_que_importa": "O Dunesday domina o dia: a crítica é morna ou negativa com Vingadores e Duna, mas a pré-venda aponta para um possível recorde de bilheteria, e os dois filmes estreiam hoje no Brasil. Em segundo plano, a inteligência artificial redesenha a economia de creators e mídia, e a regulação das big techs avança, com a Cide-Digital no centro."
     }
   ],
   "radar": [
     {
-      "assunto": "Escala 5x2 entra em vigor com jornada de 42 horas",
+      "assunto": "Lei 15.588: Cide-Digital, CSLL maior para bancos e IR de 5% em LCI e LCA",
       "secao": "Notícias",
-      "nota": "Afeta diretamente quase todos os trabalhadores formais e as escalas de empresas a partir de hoje."
+      "nota": "Mexe com investidores, bancos e consumidores de apps, e quem quer a isenção precisa aplicar até 31 de dezembro."
     },
     {
-      "assunto": "Sanção da lei que taxa bancos e big techs e CBS mantida para janeiro",
+      "assunto": "BC corta pela metade a previsão do PIB de 2027",
       "secao": "Notícias",
-      "nota": "Define a arrecadação extra de 2027 e obriga empresas a se adaptarem à reforma tributária em 16 dias."
+      "nota": "Confirma oficialmente o pessimismo do mercado, com inflação acima da meta até 2029."
     },
     {
-      "assunto": "Brasil fica fora da declaração do G20 e negocia acordo com o Canadá",
+      "assunto": "Dino e Fux divergem sobre a diplomação de Dallagnol; TSE julga hoje",
       "secao": "Notícias",
-      "nota": "Sinaliza reposicionamento diplomático diante da pressão de Trump nas Américas."
+      "nota": "Expõe o STF dividido e define quem assume uma cadeira no Senado."
     },
     {
-      "assunto": "Caso Master: bloqueio de R$ 15 bilhões e buscas contra Ibaneis",
+      "assunto": "Jornada de 42 horas mantida pelo STF, com hora extra sobre o excedente",
       "secao": "Notícias",
-      "nota": "A investigação se amplia sobre políticos e provoca tensão dentro do STF."
+      "nota": "Obrigação imediata para empresas, com boa parte dos acordos coletivos ainda por adaptar."
     },
     {
-      "assunto": "Vazamento de dados da Gol e golpes por Pix",
-      "secao": "Notícias",
-      "nota": "Risco imediato para quem vai viajar nas festas."
-    },
-    {
-      "assunto": "Corinthians tem orçamento de 2027 reprovado",
+      "assunto": "Jorginho, do Flamengo, suspenso por quatro meses por doping",
       "secao": "Esportes",
-      "nota": "Primeiro grande teste da agência de fair play financeiro do futebol brasileiro."
+      "nota": "Principal notícia do futebol brasileiro: tira um titular do início de 2027 e ainda cabe recurso."
     },
     {
-      "assunto": "Final do Intercontinental: PSG x Mamelodi Sundowns",
-      "secao": "Esportes",
-      "nota": "Decisão às 13h com transmissão em TV aberta e streaming."
-    },
-    {
-      "assunto": "Apelação do Manchester City",
-      "secao": "Esportes",
-      "nota": "Resultado até janeiro pode significar perda de pontos em várias temporadas."
-    },
-    {
-      "assunto": "Novo regulamento do Brasileirão 2027",
-      "secao": "Esportes",
-      "nota": "Fim do limite de transferências entre clubes da Série A muda o mercado."
-    },
-    {
-      "assunto": "STJ julga se consumidor precisa reclamar antes de processar",
+      "assunto": "Temporal em São Paulo e seca com fumaça na Amazônia",
       "secao": "Notícias",
-      "nota": "A tese valerá para todas as ações de consumo no país."
+      "nota": "Clima extremo já causa mortes, caos urbano e emergências de saúde."
+    },
+    {
+      "assunto": "Lula adia para 2027 a indicação ao STF",
+      "secao": "Notícias",
+      "nota": "A escolha depende da reeleição de Alcolumbre e testa a relação entre os Poderes."
+    },
+    {
+      "assunto": "Anvisa suspende insumos de canetas emagrecedoras manipuladas",
+      "secao": "Notícias",
+      "nota": "Afeta farmácias e pacientes após a PF achar fraude na composição."
+    },
+    {
+      "assunto": "NBA encaminha expansão para Las Vegas e Seattle",
+      "secao": "Esportes",
+      "nota": "Primeira expansão desde 2004, com ofertas de até 10,5 bilhões de dólares."
+    },
+    {
+      "assunto": "Repescagem dupla da Conmebol para a Copa de 2030",
+      "secao": "Esportes",
+      "nota": "Muda o caminho das seleções sul-americanas, mas oito classificadas seguem improváveis."
+    },
+    {
+      "assunto": "Caso Manchester City e o crédito dos bancos ao futebol",
+      "secao": "Esportes",
+      "nota": "Uma punição pesada pode encarecer o financiamento de toda a Premier League."
+    },
+    {
+      "assunto": "Newcastle planeja estádio de 1,3 bilhão de libras",
+      "secao": "Esportes",
+      "nota": "Mostra a corrida dos clubes ingleses por receita sob limites de gastos."
     }
   ],
   "fontes": [
+    "Forbes Money (noite de quarta)",
     "Lawletter",
-    "Forbes Money (noite de terça)",
     "Update Diário",
-    "Brasis",
     "Forbes Daily",
-    "Forbes Money (12h)",
+    "Brasis",
     "JOTA Principal",
-    "Sport Insider",
+    "Forbes Money (12h)",
+    "Leonardo Bertozzi",
     "The Athletic FC",
-    "The Athletic Daily",
+    "The Athletic Pulse",
     "tns sports",
-    "The Athletic, The Pulse",
-    "The Athletic, MoneyCall",
-    "revista piauí",
-    "Judão (Thiago Borbolla)",
-    "HERÓI Clube",
+    "The Athletic (top stories da semana)",
+    "The Athletic Daily",
+    "Opta Analyst",
     "Vulture",
-    "GQ Brasil"
+    "Judão",
+    "YOUPIX (YPX News 86)",
+    "Tech Radar (LBCA)",
+    "tns business",
+    "Radar InfoMoney"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-16.mp3",
-  "audio_duracao": "4:00"
+  "audio": "audio/2026-12-17.mp3",
+  "audio_duracao": "4:18"
 }
