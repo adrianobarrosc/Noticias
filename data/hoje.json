@@ -1,228 +1,190 @@
 {
-  "data": "2026-12-18",
-  "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
-  "total_emails": 14,
-  "gerado_em": "2026-12-18T15:05:49-03:00",
+  "data": "2026-12-19",
+  "data_extenso": "Sábado, 19 de dezembro de 2026",
+  "total_emails": 11,
+  "gerado_em": "2026-12-19T15:05:49-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Congresso aprova Orçamento de 2027 com superávit efetivo de 43,8 bilhões",
-    "linha_fina": "A peça vai à sanção de Lula com emendas recordes de 68,7 bilhões de reais, enquanto o presidente divide a Esplanada com o centrão para garantir apoio."
+    "titulo": "Bancos centrais divergem: Fed e Japão sobem juros, Europa freia",
+    "linha_fina": "Enquanto Estados Unidos e Japão sinalizam novas altas para 2027, o Tesouro brasileiro projeta dívida pública de até 11,5 trilhões de reais."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "JOTA Principal",
-          "titulo": "Orçamento aprovado e um ministério desenhado para o centrão",
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Bancos centrais entram em 2027 em ritmos diferentes",
           "paragrafos": [
-            "Última edição do ano da newsletter do JOTA. O Congresso aprovou na quinta (17) o Orçamento de 2027, relatado pelo senador Eduardo Braga, que segue para sanção. Receitas e despesas somam 7,5 trilhões de reais, dos quais 2,185 trilhões vão para rolar a dívida. O investimento da União (84,8 bilhões) fica abaixo do piso do arcabouço (88,7 bilhões) e só cumpre a regra porque a lei permite somar 51,2 bilhões em financiamentos habitacionais. O superávit oficial para checar a meta é de 108,5 bilhões, mas, descontados 64,7 bilhões em despesas fora da conta (sobretudo precatórios), o saldo efetivo cai para 43,8 bilhões. O teto de gastos ficou em 2,566 trilhões (alta nominal de 7,26%), e as emendas parlamentares somam 68,7 bilhões, com 44,9 bilhões impositivos: 43,1 milhões por deputado e 79 milhões por senador.",
-            "Na segunda nota, Fabio Murakawa analisa a montagem do governo Lula 4: Isnaldo Bulhões (MDB), ligado a Hugo Motta, vai para as Relações Institucionais, o que na prática entrega ao grupo do presidente da Câmara o controle do fluxo de emendas; Camilo Santana assume a Casa Civil, sinal de quem Lula vê à frente para 2030. Kassab (PSD) vai para Cidades, Jader Filho para Comunicações, Renan Filho para Transportes, Aguinaldo Ribeiro (PP) para o MDIC e o União Brasil fica com Integração e Turismo. O impasse é com o Republicanos, cujo presidente, Marcos Pereira, recusou Portos e Aeroportos. A lógica, segundo o texto, é dividir poder diante de um PL com 121 deputados e 29 senadores, apoiar a reeleição de Alcolumbre para barrar Rogério Marinho no Senado e blindar o governo num 2027 de risco de recessão técnica.",
-            "A terceira nota descreve uma oposição apática e dividida: bolsonaristas admitem desgaste após a derrota e a fuga de Flávio Bolsonaro, brigas na família e no PL, e o partido pode perder cerca de cem cargos ao ficar fora da Mesa da Câmara. Há ainda o adiamento da votação do PL da inteligência artificial (PL 2.338/23) para segunda (21), com sessão do Senado no mesmo dia, e a escalada entre Gilmar Mendes e Luiz Fux no STF: o decano propôs uma questão de ordem contra liminares que derrubam decisões de colegas e escreveu que \"ilhas, ao menos, não suspendem as decisões umas das outras\". Na opinião, textos sobre IA na advocacia (caso OAB-SP x Enter), a tributação de SAFs após a reforma e o acesso de criadores do YouTube à nova Condecine."
+            "Edição recebida na noite de sexta, 18 de dezembro. O destaque da newsletter diária de economia da Forbes é a divergência entre os grandes bancos centrais para 2027: o Fed americano e o Banco do Japão sinalizam novas altas de juros, enquanto o Banco Central Europeu e o Banco da Inglaterra preferem uma postura mais cautelosa diante da inflação.",
+            "No Brasil, o Tesouro divulgou o Plano Anual de Financiamento e projeta que a dívida pública federal termine 2027 entre 10,9 e 11,5 trilhões de reais, com redução da fatia de títulos atrelados à Selic. No varejo, executivos de Renner, Riachuelo, Petz e Estrela cobram o governo sobre os efeitos da isenção da chamada taxa das blusinhas, depois de as remessas internacionais terem subido 75% em novembro.",
+            "Nos Estados Unidos, o índice de confiança do consumidor da Universidade de Michigan subiu para 56,4 pontos em dezembro (ante 51,5 em novembro), e a expectativa de inflação em 12 meses recuou para 3,5%. No sobe e desce dos bilionários, Jeff Bezos ganhou 6 bilhões de dólares na sexta e chegou a 383,9 bilhões, enquanto Elon Musk perdeu 1,1 bilhão e ficou com 948,5 bilhões. A edição traz ainda dois conteúdos patrocinados (os 25 anos do Grupo TODOS, do Cartão de Todos, e a expansão do Grupo 3RN no crédito consignado) e chamadas para as atletas mais bem pagas de 2026 e para marcas suíças de relógios que miram o luxo fora do eixo Rio-São Paulo."
           ]
         },
         {
-          "newsletter": "Brasis",
-          "titulo": "TSE suspende diploma de Dallagnol; metade dos acordos coletivos não cabe na escala 5x2",
+          "newsletter": "Forbes Brasil – As 7 melhores da semana",
+          "titulo": "LCI pode perder vantagem sobre CDB com novo pacote fiscal",
           "paragrafos": [
-            "Última edição de 2026 da curadoria da Ajor; a newsletter volta na semana de 4 de janeiro. A abertura trata da suspensão, pelo ministro Floriano de Azevedo Marques, dos efeitos da diplomação de Deltan Dallagnol (Novo-PR) e de seus suplentes, a pedido da coligação de PT, PCdoB e PV, depois que André Mendonça pediu vista com placar de quatro a zero contra o registro. O argumento: com o recesso, o julgamento poderia não terminar antes da posse. O Nexo recupera por que o caso existe: em 2023 o TSE cassou o mandato de deputado de Dallagnol por entender que ele deixou o Ministério Público para escapar de 15 procedimentos disciplinares, o que gera oito anos de inelegibilidade pela Ficha Limpa.",
-            "A Brasis também registra a ofensiva de Gilmar Mendes contra Fux, citando o JOTA, e traz um dado da Alma Preta: dos 37.405 acordos e convenções coletivas analisados pelo Ministério do Trabalho, 17.365 (46,4%) têm cláusulas incompatíveis com a nova jornada de 42 horas, como escalas 6x1 e pisos calculados sobre 44 horas. Indústria, transporte e logística e hotelaria lideram os ajustes.",
-            "Nas outras histórias: mulheres quilombolas que lideram a defesa do Pampa, o bioma menos protegido do país (Revista Afirmativa); outorgas de água concedidas a empresas em Sergipe mesmo com a barragem do Poxim em alerta e racionamento em Aracaju (Mangue); geraizeiros do oeste baiano cercados por fazendas de soja que registraram 315 reservas legais sobrepostas aos seus territórios (Ambiental Media); o jornalista Thallys Braga falando de seu livro de estreia, Filho; a biografia do arranjador Waltel Branco e o mistério da Pantera Cor-de-Rosa (Rádio Novelo); e a rua da zona leste de São Paulo com 29 casas decoradas para o Natal (Agência Mural)."
-          ]
-        },
-        {
-          "newsletter": "Update Diário",
-          "titulo": "BC corta PIB de 2027 pela metade e vê inflação acima do teto o ano todo",
-          "paragrafos": [
-            "O Relatório de Política Monetária de quinta (17) reduziu a previsão de crescimento de 2027 de 1,4% para 0,7% e elevou a de inflação de 3,9% para 5,1%, acima do teto de 4,5% durante todo o ano, com 67% de chance de estourar a meta. O cenário usa Selic de 13,75% até agosto e de 13% no fim de 2027; em setembro o BC previa cortes já em janeiro. Os motivos citados: PIB que caiu 0,4% no terceiro trimestre, alimentos pressionados pelo El Niño, real mais fraco e o custo do fim da escala 6x1. Agropecuária deve ficar estagnada e serviços crescem só 0,8%.",
-            "A Câmara discute elevar o teto do Simples Nacional de 4,8 para 7 milhões de reais em três etapas até 2029. O relator Jorge Goetten estima custo de pouco mais de 20 bilhões ao ano; o ministro Dario Durigan fala em até 100 bilhões somando União, estados e municípios e diz que, sem compensação, o texto é inconstitucional. Na Pernambucanas, o CEO Marcelo Pimentel saiu após cinco meses (é o quarto em cerca de três anos); a rede, que perdeu 465 milhões em 2025, prepara renegociação com fornecedores e donos de imóveis no primeiro trimestre de 2027.",
-            "A Kinea, do Itaú, e a Brookfield juntaram 1,64 bilhão de reais para comprar 13 prédios com 3.171 apartamentos de aluguel em sete cidades. Em notas: novo cadastro biométrico do INSS, Bolsa Família e BPC exige a Carteira de Identidade Nacional a partir de 1º de janeiro; a Raízen troca o comando e se divide em duas; ChatGPT, Grok e Claude já simulam empréstimo com garantia de carro na Creditas; o Orçamento usa salário mínimo de 1.741 reais; os contornos da Tamoios foram entregues; hoje é o último dia para pagar a segunda parcela do 13º; e o Senado pode votar a PEC do fim da reeleição antes do recesso."
-          ]
-        },
-        {
-          "newsletter": "Lawletter",
-          "titulo": "Dallagnol diplomado, mas com efeitos suspensos",
-          "paragrafos": [
-            "A Lawletter explica a sequência do caso Dallagnol: na quinta, quatro dos sete ministros do TSE votaram para negar o registro, Mendonça pediu vista, uma liminar de Fux permitiu a diplomação no TRE-PR à tarde e, ainda no mesmo dia, o relator Floriano suspendeu os efeitos do diploma até o fim do julgamento. Mendonça tem até 30 dias para devolver o processo. A edição traz um perfil de Floriano, professor da USP e coautor do anteprojeto da Lei 13.655/2018, que levou à LINDB regras de segurança jurídica, e um verbete lembrando que a diplomação abre prazo de 15 dias para ação de impugnação de mandato.",
-            "No STF, está cinco a quatro o julgamento que libera laqueadura e vasectomia aos 18 anos, sem exigência de filhos; falta o voto de Cármen Lúcia. Os nove ministros concordaram em retirar da lei a orientação de desencorajar a esterilização precoce. Hoje a regra exige 21 anos ou dois filhos vivos.",
-            "Outros temas: a Resolução 705/2026 do CNJ, em vigor desde quinta, passa a exigir escritura em cartório, registro numa central nacional e homologação judicial para a venda de precatórios, e proíbe a cessão ao advogado do próprio credor; contratos particulares têm dez dias para ser apresentados, prazo que coincide com o recesso. No Simples, o relatório do PLP 108/2021 quer cobrar contribuição previdenciária (talvez de 10%) de empresas que contratam MEIs para qualquer serviço, com trava de 18 meses contra a pejotização. Há ainda um levantamento sobre os programas das OABs para a jovem advocacia (falta de clientes é a principal queixa de 36%) e a decisão do STF na ADI 5.161 sobre multa por distribuição de lucros com dívida com a União."
-          ]
-        },
-        {
-          "newsletter": "Forbes Daily",
-          "titulo": "Serena Williams lidera ranking das atletas mais bem pagas de 2026",
-          "paragrafos": [
-            "A Forbes Daily destaca a lista das atletas mais bem pagas do mundo: Serena Williams, em seu retorno ao tênis, lidera um grupo de 25 mulheres que somaram 391 milhões de dólares, num momento de forte investimento no esporte feminino.",
-            "A edição traz ainda entrevista com Edgard Corona sobre a aposta da Smart Fit em dados, IA, testes de metabolismo e pulseiras (com críticas a modismos como a banheira de gelo); o novo plano da Maserati, com motor V8, foco na China e menos elétricos; a CEO da Amor aos Pedaços falando sobre decisões inéditas no cargo; o Forbes Book Club com Jade Picon; e um roteiro pelo norte da Turquia, em Trabzon e Rize. Há dois conteúdos patrocinados, sobre os 25 anos do Grupo TODOS e o Grupo 3RN no crédito consignado."
-          ]
-        },
-        {
-          "newsletter": "Forbes Money",
-          "titulo": "BCE volta a subir juros com inflação persistente",
-          "paragrafos": [
-            "Edição recebida na noite de quinta, 17 de dezembro. O destaque é o filipino Manny Villar, que saiu da venda de peixes para uma fortuna de 2,2 bilhões de dólares com a Vista Land e projeta uma cidade de 3.500 hectares, mas enfrenta dificuldades financeiras e questionamentos regulatórios. No ranking diário, Elon Musk ganhou 24,5 bilhões de dólares e chegou a 942,5 bilhões; Françoise Bettencourt Meyers perdeu 1,4 bilhão.",
-            "O Banco Central Europeu elevou a taxa de depósito em 0,25 ponto, para 2,75%, e revisou a inflação esperada para 2027 de 2,5% para 3,1%. Outra matéria calcula que o fim da escala 6x1 deixa a hora trabalhada 4,8% mais cara e discute onde isso vira inflação e o efeito na Selic. O primeiro-ministro britânico Andy Burnham apresentou um plano de dez anos com mais 20 bilhões de libras e maior presença do Estado na economia. Em notas: o primeiro hotel Aman em Roma, previsto para 2028, e o que se sabe sobre roubos de cargas de chips da Nvidia nos EUA."
+            "Seleção semanal das matérias mais lidas da Forbes Brasil, recebida na manhã deste sábado. O tema de maior impacto para o bolso é a análise de que a LCI pode perder sua vantagem sobre o CDB com o novo pacote fiscal, o que muda a conta de quem investe em renda fixa isenta.",
+            "As demais escolhas misturam negócios e patrimônio: a compra da dona de Pringles, Cheez-It e Pop-Tarts pela família Mars por 36 bilhões de dólares; a trajetória de Justin Mateen, cofundador do Tinder, até o grupo de bilionários mais influentes do Vale do Silício; a bilionária da bet365 apontada como compradora de um imóvel de 1,7 bilhão de reais na Flórida; uma empreendedora de 27 anos que criou uma startup de 500 milhões de dólares apostando em menos inteligência artificial; o filipino Manuel Villar, que quitou uma dívida de 285 milhões de reais no limite do prazo; e Kanye West, que pôs à venda por 15,8 milhões de reais um apartamento que já foi de Kim Kardashian."
           ]
         }
       ],
-      "por_que_importa": "O dia fecha o ano legislativo com três sinais que se reforçam: o Orçamento de 2027 aprovado com superávit efetivo menor do que o número oficial e emendas recordes, um ministério montado para dar ao centrão o controle da articulação, e um Banco Central que prevê crescimento de 0,7% e juros de 13,75% até agosto. Para empresas e famílias, isso significa crédito caro por mais tempo, enquanto o Congresso ainda discute ampliar o Simples sem compensação definida. No Judiciário, o caso Dallagnol virou também uma disputa interna no STF sobre ministros que derrubam decisões de colegas, tema que pode redefinir o funcionamento da Corte em 2027."
+      "por_que_importa": "A divergência entre os bancos centrais define o tom de 2027: juros mais altos nos Estados Unidos e no Japão tendem a pressionar o dólar e os emergentes, com reflexo direto nos juros e no câmbio brasileiros. Somada à projeção de uma dívida pública de até 11,5 trilhões e às mudanças fiscais que podem tirar a vantagem da LCI, a semana deixa recados claros para quem investe e para o debate sobre as contas públicas. A pressão do varejo contra a isenção das compras internacionais mostra que a taxa das blusinhas segue viva na agenda."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "tns sports",
-          "titulo": "Cerveja perto de voltar aos estádios de São Paulo",
+          "newsletter": "Sport Insider #152",
+          "titulo": "OneFan resiste à saída do Corinthians e ameaça ir à Justiça",
           "paragrafos": [
-            "A Câmara Municipal de São Paulo aprovou em primeiro turno, por 32 a 12, o projeto da vereadora Amanda Vettorazzo (União) que libera a venda de bebidas alcoólicas nos estádios da capital; a segunda votação fica para 2027. A proibição vem de 1995, após a briga generalizada no Pacaembu na final da Supercopa de Juniores entre Palmeiras e São Paulo, que deixou um torcedor de 16 anos morto, e foi confirmada pelo STF em 2024. A edição abre com a virada do Getafe sobre o Ajax, na Holanda, que classificou os espanhóis aos playoffs da Conference League.",
-            "No surfe, Gabriel Medina assumiu a liderança do ranking após a lesão de Yago Dora e será tetracampeão mundial se vencer Ethan Ewing nas quartas em Pipeline, previstas para hoje a partir das 15h; Italo Ferreira e Griffin Colapinto ainda têm chance. Nas manchetes: Endrick diz que quer sair do Real Madrid para ter minutos; o Santos atrasou salário de novembro, 13º e férias; a FURIA Novorizontino integrou dois jogadores da Kings League; João Fonseca recebeu cerca de 750 mil reais em bônus da ATP; Renato Moicano fala em aposentadoria; começou o World Masters de judô com 21 brasileiros; a Ferrari confirmou a saída de Matteo Togninalli; Kawhi Leonard operou o joelho e fica fora por ao menos dois meses; e os 49ers venceram os Chargers por 31 a 21. A agenda do fim de semana inclui Arsenal x Manchester United no domingo e a final do Paulistão feminino entre Ferroviária e Palmeiras."
+            "Edição recebida na noite de sexta, 18 de dezembro. A entrevista da semana, conduzida por Rodrigo Capelo, ouve os sócios da Sportheca, dona da OneFan, que cuida da bilheteria e do sócio-torcedor do Corinthians. O presidente que sai, Osmar Stabile, aceitou proposta da Fever, que antecipa 50 milhões de reais e abre linha de crédito para assumir o ingresso da Neo Química Arena e o Fiel Torcedor. Para o COO Gustavo Verginelli, o clube está \"trocando um contrato por um cheque\". A OneFan diz ter pago 23 milhões em luvas por um contrato válido até 2032, relata um ultimato de Stabile (12 milhões em 24 horas) e espera a posse de Sérgio Janikian, em 4 de janeiro, para negociar antes de judicializar. Um complicador: 30% da OneFan pertencem ao grupo SBF, que também opera a Nike no Brasil, fornecedora do clube. São Paulo, Vasco e Grêmio também trocaram de empresa de ingressos em troca de antecipações.",
+            "Na seção de notícias, a Betano (Kaizen Gaming) fechou patrocínio de todas as competições de clubes da Conmebol de 2027 a 2030, mesmo com a Medida Provisória 1.394 proibindo, desde setembro, a publicidade de apostas no Brasil. A MP caduca em 4 de março de 2027 se não for votada; a Betano já suspendeu até março o patrocínio máster do Flamengo, de até 268,5 milhões por ano, e a Argentina também aprovou no Senado um veto amplo à propaganda de bets.",
+            "A Câmara Municipal de São Paulo aprovou em primeiro turno, por 32 a 12, a venda de bebidas com até 15% de teor alcoólico nos estádios, mas a lei estadual de 1996 continua proibindo e a votação final fica para 2027, com resistência da bancada conservadora. A Fifa aprovou a divisão de 250 milhões de dólares do fundo de solidariedade do Mundial de Clubes: metade para a Europa, 30 milhões para cada uma de Conmebol, Concacaf, AFC e CAF e 5 milhões para a Oceania, com pagamentos a mais de 650 clubes no início de 2027; a sede de 2029 segue aberta, com o Brasil entre os candidatos. Por fim, a Liga Nacional de Futsal contratou a Alvarez & Marsal para montar seu modelo de negócios e uma tese de investimento. No Contraponto, Capelo critica no Estadão o fim do Cartola pela Globo."
           ]
         },
         {
-          "newsletter": "The Athletic Pulse",
-          "titulo": "49ers, 13 a 1, vivem sua melhor chance de Super Bowl?",
+          "newsletter": "The Athletic – The Pulse",
+          "titulo": "Vôlei universitário vive seu grande momento; BYU elimina Indiana",
           "paragrafos": [
-            "A vitória de 31 a 21 sobre os Chargers deixou San Francisco com 13 vitórias e uma derrota, 95% de chance de ser o primeiro cabeça de chave da NFC e a dúvida se esta é a melhor oportunidade da era Kyle Shanahan de ganhar o Super Bowl. No college football, um juiz do Texas devolveu a elegibilidade ao quarterback Thomas Castellanos, do Texas Tech, horas antes do jogo de playoff contra Miami; no vôlei universitário feminino, Pitt e Louisville decidem o título no domingo.",
-            "Outras notas: relatório independente sobre o treino da Arizona State que deixou um jogador de hóquei em estado grave; Ovechkin abriu mão do All-Star da NHL; a Netflix terá exclusividade das Copas do Mundo masculinas de 2030 e 2034 nos EUA; Kawhi Leonard operou o joelho esquerdo. Na seção Monitoring, o atrito da NHL com a liga alemã por jogos em Düsseldorf sem coordenação de calendário, a rejeição de jogadores de hóquei às estatísticas avançadas, a inclusão de estatísticas femininas no Baseball Reference, o caso dos coágulos de Jalen Hurts nos Eagles e os possíveis técnicos no mercado da NFL. O guia de TV inclui a final da MLS entre Whitecaps e Revolution."
-          ]
-        },
-        {
-          "newsletter": "The Athletic FC",
-          "titulo": "Tenerife vence Andorra no reencontro após a morte de De Miguel",
-          "paragrafos": [
-            "O destaque é o duelo pela Copa do Rei entre Andorra e Tenerife, o primeiro desde a partida de 2 de novembro em que o atacante Jesús de Miguel morreu após choque com o goleiro Jesús Owono. Num jogo sombrio, o Andorra marcou justamente durante o aplauso no nono minuto, e o Tenerife venceu nos pênaltis. Owono, suspenso por 12 jogos, não foi ao estádio, voltou a treinar e quer falar com a família da vítima.",
-            "No Bayern, um homem mascarado escalou uma torre de iluminação do CT, ameaçou atear fogo ao próprio corpo e exigiu falar com Kimmich; Kimmich e Kompany tentaram conversar e a polícia montou uma rede de segurança. O time é só o quarto na Bundesliga. Também: a sequência inédita do Norwich (cinco derrotas, cinco vitórias e cinco empates), nunca vista em 138 anos de ligas europeias; Endrick insiste em ser emprestado; o Marrocos perdeu a última tentativa de reverter o título da Copa Africana de 2025 do Senegal; Paul Ince é acusado de agredir um policial; os sete anos de Arteta no Arsenal; a final da MLS; e um jogador sub-21 da Real Sociedad expulso por urinar ao lado do campo."
-          ]
-        },
-        {
-          "newsletter": "The Athletic Daily",
-          "titulo": "As finanças de um clube recém-promovido à Premier League",
-          "paragrafos": [
-            "A edição diária, mais curta, aponta como manchete uma análise das contas de um time recém-promovido: com custos cada vez mais altos, mesmo clubes da elite inglesa geram pouco dinheiro. Nas notas, deputados americanos questionam a Fifa pelo acordo com a Netflix para a Copa, a Ferrari perde o engenheiro Matteo Togninalli, a Premier League procurou a Puma após várias bolas murchando nesta temporada, Pochettino diz que o Manchester United segue atraente e Matthew Dellavedova ganhou convite para o Australian Open, sem Nick Kyrgios.",
-            "Leituras recomendadas: quanto vale ao BYU receber em casa o jogo de playoff contra Indiana, Nicolas Jackson no Aston Villa, palpites da 16ª rodada da Premier League (com Arsenal x Manchester United e Liverpool x Tottenham) e o dilema da torcida do Manchester City."
+            "Edição recebida na manhã deste sábado. O destaque é a final do vôlei feminino da NCAA, neste domingo no Alamodome, em San Antonio, entre Louisville e Pittsburgh, rivais que nunca venceram o título. A newsletter trata o esporte como o próximo grande fenômeno americano: audiência 18% maior na ESPN, muito dinheiro de NIL e uma estrela geracional, Olivia Babcock, de Pitt. A ausência notável é Nebraska, eliminada em casa pela Penn State e sem título desde 2017, comparada pelo especialista Mitch Sherman aos Dallas Cowboys.",
+            "No playoff do futebol americano universitário, BYU eliminou a campeã Indiana por 31 a 21, embalada por uma interceptação devolvida por 100 jardas logo na primeira campanha. Na MLS, o Vancouver Whitecaps conquistou sua primeira MLS Cup ao vencer o New England diante de 54.620 torcedores, com gol do reserva Mathías Laborda aos 63 minutos. E a federação americana finaliza a contratação de Roberto Martínez, ex-Portugal e Bélgica, como técnico da seleção dos Estados Unidos, com reações mornas dos analistas.",
+            "Nas notas: a Rowan University perdeu um título de atletismo por doping; quarterbacks entram no portal de transferências (CJ Bailey, de NC State, e Braden Atkinson, de Oregon State); Wake Forest está perto de contratar Matt Entz; um card de Michael Jordan tirado por um garoto em 1998 foi vendido por 5,55 milhões de dólares. A agenda do fim de semana inclui Bears x Bills, ambos com 11 vitórias e 2 derrotas na NFL, e Tottenham x Liverpool na Premier League."
           ]
         }
       ],
-      "por_que_importa": "Para o torcedor brasileiro, os dois assuntos do dia são Gabriel Medina, a uma bateria do tetracampeonato mundial em Pipeline, e a volta da cerveja aos estádios paulistas, que passou no primeiro turno e mexe com receita de clubes e com segurança. A crise de salários do Santos e a insistência de Endrick em sair do Real Madrid seguem no radar. Lá fora, os 49ers firmam favoritismo na NFL, e a exclusividade da Netflix nas Copas de 2030 e 2034 nos EUA já gera reação no Congresso americano."
+      "por_que_importa": "O caso Corinthians e OneFan expõe um padrão do futebol brasileiro: clubes endividados trocando contratos de longo prazo por dinheiro antecipado, com risco jurídico e efeito sobre parceiros como a Nike. A Betano apostando na Conmebol em plena proibição de bets no Brasil mostra que o setor conta com a queda da MP em março. Lá fora, a final do vôlei universitário e a primeira MLS Cup do Whitecaps marcam a força crescente de esportes e mercados fora do eixo tradicional."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "Vulture",
-          "titulo": "David Letterman troca a ironia pela sinceridade",
+          "newsletter": "Splash UOL – Dicas de Filmes e Séries",
+          "titulo": "Vingadores: Doutor Destino diverte, mas não é um novo Ultimato",
           "paragrafos": [
-            "Edição recebida na noite de quinta, 17 de dezembro. Jesse David Fox entrevista David Letterman, hoje com 79 anos. O texto lembra o episódio de 1986 em que Cher o xingou no ar e como seu estilo irônico e desconfortável influenciou entrevistas atuais na internet, de Hot Ones a apresentadoras como Amelia Dimoldenberg. Na sétima temporada de seu programa na Netflix, porém, Letterman aparece calmo e genuinamente interessado nos convidados. Há também um episódio do podcast Good One com ele.",
-            "Nas outras chamadas: Shiloh Jolie diz não querer ser figura pública, a quinta temporada de The Traitors, uma lista de atores em ascensão, uma resenha morna de um drama familiar ligado a Jhumpa Lahiri, a crítica a Ray Gunn como noir sem profundidade, recaps de Survivor e Only Murders in the Building e os jogos de cinema do site."
+            "Edição recebida na noite de sexta, 18 de dezembro. Fernanda Talarico avalia que Vingadores: Doutor Destino deixa claro que a Marvel faz o que quer, e que vale aceitar o caos: o filme funciona como espetáculo de tela grande, mas não tem o peso de Ultimato, e as mortes perdem impacto porque todos sabem que os personagens voltam.",
+            "Outras dicas: nos cinemas, Behemoth!, com Pedro Pascal como um violoncelista que volta a Los Angeles, e trilha assinada por nove compositores, entre eles Michael Giacchino, Alan Silvestri e James Newton Howard; na Netflix, a série brasileira Rauls, sobre golpes digitais na periferia de São Paulo, e o thriller espanhol Em Nome de Outro; e, como clássico cult, o Duna de David Lynch, de 1984, disponível no Looke, para ver junto com Duna: Parte 3."
+          ]
+        },
+        {
+          "newsletter": "Vulture (New York)",
+          "titulo": "Marine Atlan e La Gradiva, o novo clássico da geração Z",
+          "paragrafos": [
+            "Edição recebida na noite de sexta, 18 de dezembro. O perfil principal, de Alex Barasch, acompanha a diretora francesa Marine Atlan no Metropolitan Museum, em Nova York, para ver um busto de Antínoo, figura que a obceca. Seu filme La Gradiva, premiado em Cannes, segue adolescentes numa excursão escolar a Nápoles e Pompeia e fala de desejo juvenil e de reviravoltas na vida.",
+            "A edição também traz a crítica de Alison Willmore para Duna: Parte 3 e Vingadores: Doutor Destino, que estrearam juntos no chamado Dunesday, e um texto sobre a carreira de Robert Downey Jr. Entre os destaques: as 20 matérias mais lidas da Vulture em 2026, o livro de memórias de Justin Timberlake, no qual ele relata ter sofrido abuso na infância, Tracy Morgan como vencedor da semana nos talk shows e recaps de Yellowjackets, Dexter: Resurrection e da final de Survivor."
           ]
         },
         {
           "newsletter": "One Great Story (New York)",
-          "titulo": "Fãs de Harry Potter usam IA para viver em Hogwarts",
+          "titulo": "A armadilha da Madison Avenue contra mulheres idosas",
           "paragrafos": [
-            "Edição recebida na noite de quinta, 17 de dezembro. A reportagem escolhida é de Rebecca Jennings sobre jovens fãs, em geral mulheres entre o fim da adolescência e os 20 e poucos anos, que trocaram a prática de \"shifting\" (meditar para \"ir\" a Hogwarts) por role-play com IA: criam personagens que postam no TikTok e no Instagram vídeos do cotidiano na escola de magia, gastando até centenas de dólares por mês. A autora vê ali um problema de direitos autorais, mas também uma forma nova de fanfic.",
-            "Outras leituras da revista: o depoimento de Howard Lutnick ao Congresso culpando Joe Biden, o ensaio pessoal de uma autora que reescreve a própria história de violência sexual, o perfil de Letterman, a torre estreita de Manhattan que finalmente teve um comprador, um comparativo de cashmere barato e o novo chef do Café des Artistes."
+            "Edição recebida na noite de sexta, 18 de dezembro. A reportagem do dia, de Justine Harman, investiga vendedores jovens que abordam mulheres idosas na Madison Avenue, em Nova York, com amostras de um creme antienvelhecimento e acabam levando-as a gastar centenas de milhares de dólares em produtos e tratamentos, às vezes com cobranças que elas não sabem explicar. A apuração mostra que se trata de uma operação ampla, montada para extrair o máximo de cada cliente.",
+            "Outras leituras sugeridas pela revista: um ensaio sobre se Hollywood desperdiça Robert Downey Jr., um relato em primeira pessoa sobre um segredo guardado por 30 anos, uma reportagem sobre igrejas que pregam submissão feminina, 44 ideias de presentes de Amy Sedaris e o provável fim de uma mansão de 1891 construída para um herdeiro Vanderbilt na Billionaires' Row."
           ]
         },
         {
-          "newsletter": "Porto Digital",
-          "titulo": "Recife vai sediar o Instituto Nacional de Inteligência Artificial",
+          "newsletter": "New York Magazine – Free Read",
+          "titulo": "O sucesso de English Teacher e o amigo que ficou de fora",
           "paragrafos": [
-            "Edição recebida na tarde de quinta, 17 de dezembro, a última do ano. O Porto Digital e o Ministério da Ciência e Tecnologia lançaram o Instituto Nacional de Inteligência Artificial, que será sediado e gerido pelo parque tecnológico do Recife, com investimento de 120 milhões de reais e quatro eixos: pesquisa aplicada, negócios de alta complexidade, formação de talentos e infraestrutura de dados.",
-            "O parque também ganhou o Prêmio Recife de Inovação 2026 com o projeto R.E.D.E.S, que enterrou a fiação de telecomunicações em cerca de 8,4 hectares do Bairro do Recife, com acompanhamento arqueológico. Há ainda as últimas semanas de inscrição para a pré-incubação 2027.1, os demodays de estudantes da UFPE e o Coday 2026.2, que reuniu 2.153 estudantes em 129 equipes para resolver 75 desafios de 45 empresas."
+            "Edição recebida na noite de sexta, 18 de dezembro. A leitura gratuita é a reportagem de E. Alex Jung sobre Brian Jordan Alvarez, criador e protagonista da comédia English Teacher, do FX, que levou seus amigos de longa data para a série, com uma exceção: o ator Jon Ebeling, ex-integrante do grupo e do elenco da websérie The Gay and Wondrous Life of Caleb Gallo, de 2016. Ebeling acusa Alvarez de tê-lo agredido sexualmente durante a gravação de uma cena; registrou boletim de ocorrência na polícia de Los Angeles e denunciou o caso ao sindicato dos atores. Alvarez recusou entrevista e respondeu a algumas perguntas por meio de um representante, e seus aliados contestam a versão de Ebeling.",
+            "A edição indica ainda um perfil da influenciadora Ballerina Farm e outro de Connor Storrie, astro de Heated Rivalry, que viralizou de um dia para o outro e tenta reconstruir limites."
           ]
         },
         {
-          "newsletter": "YOUPIX",
-          "titulo": "Instagram lança Séries, Edits no desktop e afiliados no Brasil",
+          "newsletter": "Clube Boa Noite Internet (Cris Dias)",
+          "titulo": "Não é crime se for um app: Doctorow e a uberização do salário",
           "paragrafos": [
-            "Em parceria com a Meta, a YOUPIX apresenta as novidades do Instagram para criadores: Séries, que reúnem Reels em episódios com página própria e notificações; os filtros Saudade, Cafuné e Borogodó no Edits, criados com a influenciadora Vic Gaibar; e o Edits para computador, gratuito e por ora só no macOS, com linha do tempo em várias faixas, legendas automáticas e exportação em 4K.",
-            "A integração com os programas de afiliados de Amazon, Mercado Livre, Shopee e SHEIN já está disponível para criadores elegíveis no Brasil, inclusive em lives, que agora também podem aparecer na aba Reels para quem não segue a conta. E o Instagram para TV chegou ao país em aparelhos Samsung, Fire TV e Google TV."
+            "Edição recebida na noite de sexta, 18 de dezembro. O clube de leitura de Cris Dias resume, de uma vez, os capítulos 6, 7 e 8 de Enshittification, de Cory Doctorow. A linha de raciocínio vai do fim da concorrência, que também enfraquece a regulação porque são os concorrentes que vigiam e denunciam os erros uns dos outros, até a discriminação salarial algorítmica do Uber, em que o aplicativo decide quanto cada motorista ganha. O e-mail traz apenas o início do texto; a íntegra está no site da newsletter."
+          ]
+        },
+        {
+          "newsletter": "Bizi Today",
+          "titulo": "Último Bizi do ano: hambúrguer, ChatGPT e influência",
+          "paragrafos": [
+            "Edição recebida na noite de sexta, 18 de dezembro, a última de 2026. A retrospectiva do iFood mostra o hambúrguer liderando em todos os estados, com 217 milhões de pedidos, mais que o dobro da pizza, com o açaí em terceiro; mercados, farmácias, pet e outras categorias já representam 35% da receita da empresa, e a Lacta ganhou a primeira tela patrocinada da retrospectiva.",
+            "O Brand Tracker Z+Alpha 2026, com mais de 8 mil jovens de 13 a 20 anos, mostra o ChatGPT já ligeiramente à frente do Google como fonte de informação, a BYD liderando entre carros e Nubank e Inter empatados entre os bancos. A campanha americana Who's Parenting Your Kids? põe pais repetindo falas que chatbots teriam dito a crianças, para pedir regras como testes de segurança independentes e proibição de personagens românticos de IA para menores; segundo a Common Sense Media, 72% dos adolescentes dos EUA já usaram um companheiro de IA.",
+            "Uma pesquisa com 100 CMOs indica que 8 em cada 10 empresas já usam influenciadores, que a falta de verba virou a principal barreira, que 78% trabalham com microinfluenciadores e que 67% pretendem investir mais em 2027. Nas notas rápidas: a Netflix teria garantido os direitos das Copas do Mundo de 2030 e 2034 nos Estados Unidos por mais de 3,5 bilhões de dólares; a anuidade grátis (34%) supera o cashback como critério para trocar de cartão; a FreeCô ressuscitou a Loira do Banheiro em campanha; e a OpenAI lançou o GPT-6.3 Astra, que entende áudio e vídeo nativamente."
+          ]
+        },
+        {
+          "newsletter": "GQ Brasil",
+          "titulo": "Eduardo Sterblitch, Homem do Ano na TV, fala de saúde mental",
+          "paragrafos": [
+            "Edição recebida na noite de sexta, 18 de dezembro. A reportagem especial de Alessandra Medina retrata Eduardo Sterblitch, eleito Homem do Ano na Televisão pela GQ. A trajetória vai do Pânico na TV, a partir de 2008, ao sucesso de E.T. – Edu & Tatá, com Tatá Werneck no Multishow, que terá novos episódios em 2027. O ator fala com franqueza da terapia diária que faz há mais de dois anos e da depressão identificada recentemente, que ele descreve como fruto de uma fase de grande mudança pessoal, e não de tristeza.",
+            "No site, a revista destaca uma conversa com Carlos Alcaraz em São Paulo, na partida contra Guto Miguel, um balanço de Venus Williams sobre a nova geração do tênis e textos sobre o verão e as festas de fim de ano. A edição de dezembro e janeiro, já nas bancas, tem nas capas Jão, Xuxa, Paulo Vieira, Eduardo Sterblitch e Alison Piu."
           ]
         }
       ],
-      "por_que_importa": "A cultura do dia gira em torno de tecnologia e formatos: fãs que usam IA para habitar mundos de ficção, o Instagram empurrando criadores para séries, vendas por afiliados e a tela da TV, e o Recife recebendo um instituto nacional de IA de 120 milhões de reais. O perfil de Letterman é o contraponto: um ícone da ironia que agora aposta na escuta."
+      "por_que_importa": "Na cultura, o fim de semana é de blockbusters, com Duna: Parte 3 e Vingadores: Doutor Destino disputando as salas, e de crítica sobre o que a Marvel ainda entrega. As revistas americanas trazem reportagens de fôlego sobre golpes contra idosos e sobre uma acusação que ronda uma das comédias mais elogiadas do ano. E o Bizi e o clube de Cris Dias convergem num tema: a inteligência artificial e as plataformas mudando como jovens buscam informação, como marcas anunciam e como trabalhadores são pagos."
     }
   ],
   "radar": [
     {
-      "assunto": "Congresso aprova Orçamento de 2027 com emendas recordes",
+      "assunto": "Bancos centrais divergem: Fed e Japão sobem juros, Europa freia",
       "secao": "Notícias",
-      "nota": "Define o espaço fiscal do próximo ano, com superávit efetivo de 43,8 bilhões e 68,7 bilhões em emendas."
+      "nota": "Define o ambiente de juros e câmbio que o Brasil enfrentará em 2027."
     },
     {
-      "assunto": "TSE suspende diploma de Dallagnol e Gilmar reage a Fux no STF",
-      "secao": "Notícias",
-      "nota": "Decide quem ocupa uma cadeira no Senado e expõe uma disputa sobre o funcionamento do próprio Supremo."
-    },
-    {
-      "assunto": "Lula monta ministério com centrão no comando da articulação",
-      "secao": "Notícias",
-      "nota": "MDB, PSD, PP e União ganham pastas, e o grupo de Hugo Motta passa a controlar o fluxo de emendas."
-    },
-    {
-      "assunto": "BC prevê PIB de 0,7% e inflação acima do teto em 2027",
-      "secao": "Notícias",
-      "nota": "Sinaliza juros em 13,75% até agosto e crédito caro para empresas e famílias."
-    },
-    {
-      "assunto": "Teto do Simples e contribuição sobre contratação de MEI",
-      "secao": "Notícias",
-      "nota": "Mexe com milhões de pequenas empresas, e governo e relator divergem em até 80 bilhões sobre o custo."
-    },
-    {
-      "assunto": "Gabriel Medina a uma vitória do tetra mundial",
+      "assunto": "Corinthians troca OneFan pela Fever e caso pode ir à Justiça",
       "secao": "Esportes",
-      "nota": "Se vencer Ethan Ewing nas quartas em Pipeline, hoje, é campeão."
+      "nota": "Envolve 50 milhões antecipados, um contrato até 2032 e a nova gestão que assume em 4 de janeiro."
     },
     {
-      "assunto": "Venda de precatórios passa a exigir cartório e homologação",
-      "secao": "Notícias",
-      "nota": "Nova regra do CNJ já vale e afeta credores, compradores e advogados em pleno recesso."
-    },
-    {
-      "assunto": "STF a um voto de liberar laqueadura e vasectomia aos 18 anos",
-      "secao": "Notícias",
-      "nota": "Placar de cinco a quatro aguarda Cármen Lúcia."
-    },
-    {
-      "assunto": "Cerveja aprovada em primeiro turno nos estádios de São Paulo",
+      "assunto": "Betano patrocina competições da Conmebol até 2030 apesar da proibição de bets",
       "secao": "Esportes",
-      "nota": "Pode derrubar uma proibição de 30 anos; a segunda votação fica para 2027."
+      "nota": "Aposta na queda da MP 1.394 e redefine o mercado de patrocínios no futebol."
     },
     {
-      "assunto": "Quase metade dos acordos coletivos incompatível com a escala 5x2",
+      "assunto": "Tesouro projeta dívida pública de até 11,5 trilhões em 2027",
       "secao": "Notícias",
-      "nota": "46,4% dos documentos precisam de ajustes à nova jornada de 42 horas."
+      "nota": "Mostra o tamanho do desafio fiscal e a estratégia de reduzir títulos atrelados à Selic."
     },
     {
-      "assunto": "49ers chegam a 13 vitórias e uma derrota",
-      "secao": "Esportes",
-      "nota": "Time tem 95% de chance de ser o primeiro da NFC."
+      "assunto": "Varejo cobra governo sobre isenção da taxa das blusinhas",
+      "secao": "Notícias",
+      "nota": "Remessas internacionais subiram 75% em novembro, reacendendo a disputa com as plataformas estrangeiras."
     },
     {
-      "assunto": "Netflix terá exclusividade das Copas de 2030 e 2034 nos EUA",
+      "assunto": "Fifa divide 250 milhões de dólares entre clubes fora do Mundial",
       "secao": "Esportes",
-      "nota": "Acordo já é questionado por deputados americanos."
+      "nota": "Conmebol recebe 30 milhões e o Brasil disputa a sede da edição de 2029."
+    },
+    {
+      "assunto": "BYU elimina Indiana e Whitecaps conquistam a primeira MLS Cup",
+      "secao": "Esportes",
+      "nota": "Resultados que movimentam o playoff universitário e o futebol norte-americano."
+    },
+    {
+      "assunto": "LCI pode perder vantagem sobre CDB com novo pacote fiscal",
+      "secao": "Notícias",
+      "nota": "Afeta diretamente a escolha de quem investe em renda fixa."
+    },
+    {
+      "assunto": "Final do vôlei feminino da NCAA entre Louisville e Pitt",
+      "secao": "Esportes",
+      "nota": "Coroa um ano de recordes de audiência para o esporte nos Estados Unidos."
+    },
+    {
+      "assunto": "Câmara de SP aprova bebida nos estádios em primeiro turno",
+      "secao": "Esportes",
+      "nota": "Sem mudar a lei estadual de 1996, a medida não tem efeito prático."
     }
   ],
   "fontes": [
-    "JOTA Principal",
-    "Brasis",
-    "Update Diário",
-    "Lawletter",
-    "Forbes Daily",
-    "Forbes Money (noite de quinta)",
-    "tns sports",
-    "The Athletic Pulse",
-    "The Athletic FC",
-    "The Athletic Daily",
-    "Vulture",
+    "Forbes Money (Forbes Brasil)",
+    "Forbes Brasil – As 7 melhores da semana",
+    "Sport Insider #152",
+    "The Athletic – The Pulse",
+    "Splash UOL – Dicas de Filmes e Séries",
+    "Vulture (New York)",
     "One Great Story (New York)",
-    "Porto Digital",
-    "YOUPIX"
+    "New York Magazine – Free Read",
+    "Clube Boa Noite Internet (Cris Dias)",
+    "Bizi Today",
+    "GQ Brasil"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-18.mp3",
-  "audio_duracao": "3:52"
+  "audio": "audio/2026-12-19.mp3",
+  "audio_duracao": "3:42"
 }
