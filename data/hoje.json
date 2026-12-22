@@ -1,173 +1,211 @@
 {
-  "data": "2026-12-21",
-  "data_extenso": "Segunda-feira, 21 de dezembro de 2026",
-  "total_emails": 10,
-  "gerado_em": "2026-12-21T15:03:58-03:00",
+  "data": "2026-12-22",
+  "data_extenso": "Terça-feira, 22 de dezembro de 2026",
+  "total_emails": 13,
+  "gerado_em": "2026-12-22T15:07:09-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Reforma tributária pode ficar para março; STF ainda decide",
-    "linha_fina": "Governo aceitou levar ao Supremo acordo que adia CBS e IBS para 1º de março, mas até a homologação vale 1º de janeiro."
+    "titulo": "Novos impostos sobre consumo ficam para 1º de março; STF referenda hoje",
+    "linha_fina": "Toffoli homologou o acordo que adia CBS, IBS e Imposto Seletivo, e o plenário virtual termina de votar às 18h."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "Lawletter",
-          "titulo": "Governo aceita adiar CBS e IBS para março, mas STF ainda precisa homologar",
+          "newsletter": "Forbes Money (Forbes Brasil)",
+          "titulo": "Ibovespa sobe 1,41% com nova data para a reforma tributária",
           "paragrafos": [
-            "A Lawletter abre com a reforma tributária. Na sexta (18), o Plenário do STF confirmou por 7 a 3 a decisão de Dias Toffoli que manteve o início da cobrança da CBS e do IBS em 1º de janeiro; ficaram vencidos Fux, André Mendonça e Nunes Marques. No sábado (19), Fazenda, AGU e Comitê Gestor do IBS aceitaram propor um acordo pedido pelas confederações: se homologado, a fase de testes vai até 1º de março de 2027 e PIS, Cofins, IPI e IOF-Seguros seguem valendo até 28 de fevereiro, sem intervalo sem cobrança. A homologação não tem data, então por ora vale janeiro. O Imposto Seletivo também passaria para março.",
-            "No trabalho, o Congresso derrubou o veto ao PL 5.228/2019 e criou o contrato de primeiro emprego para jovens de 18 a 29 anos sem carteira assinada: FGTS cai de 8% para 6% (4% em pequenas empresas e entidades sem fins lucrativos, 2% em microempresas) e a contribuição previdenciária patronal vai de 20% para 10%. O contrato dura de seis meses a dois anos, limitado a 10% do quadro, e exige matrícula em ensino superior, profissional ou EJA. Ainda depende de regulamento.",
-            "O ministro Edson Fachin criou no CNJ a Câmara de Conformidade de Precatórios (Resolução 716/2026), que pode suspender pagamentos sob suspeita de fraude, erro de cálculo ou duplicidade; só o ente devedor abre o incidente, e o governo espera economizar ao menos 15 bilhões de reais em 2027. O STJ restabeleceu sentença que proíbe a Buser de vender passagens individuais em fretamento, por configurar transporte regular sem as regras da ANTT. E o MPF processou um influenciador e TikTok, Instagram, Facebook e X por ataques racistas à deputada eleita Ana Elisa Santos Silva (PT-MG), pedindo 6,5 milhões de reais por dano moral coletivo.",
-            "No Radar do Congresso: a Câmara vota hoje o marco legal da IA (PL 2.338/2023), com o comando da política em um conselho presidido pela Casa Civil e multa de até 2% do faturamento global; também estão na pauta o direito ao reparo (contra obsolescência programada), a tokenização de imóveis e a criação de 82 cargos de desembargador nos TRFs. O Senado tem na terça (22) a última sessão antes do recesso."
-          ]
-        },
-        {
-          "newsletter": "Update Diário",
-          "titulo": "BC limita repasse de dinheiro recebido à noite e no fim de semana",
-          "paragrafos": [
-            "O Update Diário também trata do possível adiamento da CBS e do IBS para março e acrescenta detalhes: em janeiro e fevereiro valeriam alíquotas simbólicas de 0,9% de CBS e 0,1% de IBS; a homologação no recesso cabe ao presidente do STF, Edson Fachin; e há tributaristas que acham que manter PIS e Cofins por mais dois meses exigiria emenda constitucional. A Receita não multará erros de boa-fé em obrigações acessórias até o fim de 2027.",
-            "O destaque próprio é a resolução do Banco Central: a partir de 1º de março de 2027, quem receber dinheiro entre 20h e 6h, em fins de semana ou feriados só poderá repassar na hora até 7 mil reais desse valor (30 mil para empresas); o excedente sai às 6h do dia útil seguinte. Dá para pedir limite maior ao banco. A medida mira golpistas que pulverizam recursos quando a vigilância é menor.",
-            "Em infraestrutura, um fundo do BTG venceu o leilão da Rota 2 de Julho (BR-116 e BR-324, na Bahia), com desconto de 19,45% no pedágio e 23,3 bilhões de reais previstos em 30 anos, o maior contrato federal de rodovias, todo em free flow. O Carrefour mantém 82 lojas abertas 24 horas até quarta. Notas rápidas: Mega da Virada de cerca de 1 bilhão de reais sorteada às 11h de 1º de janeiro; Alexandre Glüher assume os conselhos do Bradesco no lugar de Trabuco, que vai para a Fazenda; Claro encerra a TV via satélite; Caixa empresta 3 bilhões ao BRB com aval do STF; Senado dos EUA aprovou projetos contra desvio de chips para a China. Também registra o recorde de bilheteria de 443 milhões de dólares de \"Vingadores: Doutor Destino\" e \"Duna: Parte Três\" nos EUA e Canadá."
+            "Edição recebida na noite de segunda, 21 de dezembro. A Forbes Money destacou o pregão de segunda: o dólar ficou estável frente ao real e o Ibovespa avançou 1,41%, a 167.388 pontos, embalado pela definição de uma nova data para o início da cobrança da reforma tributária. No placar dos bilionários, Larry Page (Alphabet) ganhou 5,8 bilhões de dólares no dia, chegando a 239,7 bilhões, enquanto Elon Musk perdeu 12,1 bilhões e ficou com 952,5 bilhões.",
+            "Entre os textos da edição, o novo presidente do conselho do Bradesco, Alexandre Glüher, disse que Trabuco não terá vida fácil, previu um ano mais difícil para o crédito e afirmou acreditar que Lula dará autonomia ao futuro ministro da Fazenda. Há ainda o perfil de John Paul DeJoria, cofundador da Paul Mitchell e da tequila Patrón, que já viveu com 2,50 dólares por dia antes de enriquecer.",
+            "Em notas rápidas: o cacau em Londres atingiu a maior cotação em três meses e meio, com recuo do açúcar; a OpenAI passou a oferecer a empresas selecionadas acesso a modelos internos mais poderosos; e os escritórios em São Paulo tiveram a maior absorção em 18 anos, segundo a CBRE. A edição trouxe também conteúdos patrocinados (jato Bombardier Global 8000, a rede Allp Fit, que mira 1 bilhão de reais de faturamento até 2028, e o financiamento via CRIs da maior loja da Chanel no Brasil, no Shopping Cidade Jardim)."
           ]
         },
         {
           "newsletter": "Forbes Daily (Forbes Brasil)",
-          "titulo": "Estudo da Macroplan ranqueia os estados mais desenvolvidos do Brasil",
+          "titulo": "Ceia de Natal tem a maior inflação desde 2022",
           "paragrafos": [
-            "A Forbes Daily destaca um estudo da Macroplan que compara 32 indicadores econômicos e sociais e aponta seis estados que merecem atenção de empresários na próxima década. Na editoria de esportes, faz um balanço de 2026 como ano de grandes conquistas brasileiras, do atletismo ao esqui alpino, apesar da falta de um projeto esportivo nacional. Outros textos: tendências de IA para 2027 nas empresas (agentes autônomos, governança e retorno mensurável), as árvores de Natal mais luxuosas do ano e uma nota de astrologia financeira. O restante são conteúdos patrocinados: o jato Bombardier Global 8000, a meta da rede Allp Fit de faturar 1 bilhão de reais até 2028 e a operação com CRIs para financiar a maior loja da Chanel no país, no Shopping Cidade Jardim."
+            "A Forbes Daily abre com a inflação da ceia de Natal: a cesta de alimentos típicos acumula alta de 10,99% em 12 meses, a maior desde 2022, puxada por cebola, batata-inglesa, carnes bovinas e bacalhau. Os presentes, em contrapartida, ficaram mais baratos.",
+            "Outros destaques: o Waldorf Astoria de Miami chegou a 320 metros e se tornou o prédio mais alto da Flórida, superando o Panorama Tower; e uma análise mostra como Curitiba transformou o Natal num negócio de 800 milhões de reais, com retorno estimado de 22 reais para cada real investido, com lições para São Paulo. Nas outras editorias, Corona e Rock in Rio anunciaram parceria para 2028, e a retrospectiva automotiva lembra a Ferrari elétrica que foi da polêmica ao sucesso de vendas.",
+            "Há conteúdo patrocinado sobre a nota 4 de 5 do curso de Medicina da São Leopoldo Mandic, em Campinas, no Enamed 2026 (75,8% dos concluintes no nível proficiente), e sobre a trajetória da marca de cosméticos Bisyou."
           ]
         },
         {
-          "newsletter": "Forbes Money (Forbes Brasil)",
-          "titulo": "Focus: mercado reduz previsão da Selic para 12,75% em 2027",
+          "newsletter": "Update Diário",
+          "titulo": "Casas Bahia perde 4,47 bilhões e segue fechando lojas",
           "paragrafos": [
-            "A Forbes Money traz o boletim Focus: o mercado reduziu a projeção da Selic para 12,75% ao fim de 2027, mas elevou a de inflação para 5,38% e cortou a estimativa de crescimento do PIB. A segunda manchete trata da ida de Luiz Carlos Trabuco para o governo: analistas veem incerteza porque consideram insuficiente o pacote fiscal aprovado pelo Congresso para estabilizar a dívida pública. Outras notas: prédios com certificação LEED valorizam até 33% mais e têm quase metade da vacância média, segundo a Binswanger, e voos de jatos particulares crescem na América do Sul na contramão do mundo. Repete os patrocinados da edição matinal (Bombardier, Chanel e Allp Fit)."
+            "O Update Diário abre com a Casas Bahia: prejuízo de 4,47 bilhões de reais no terceiro trimestre, nove vezes o de um ano antes, e 299 lojas fechadas em três meses, restando 735. A receita líquida caiu 37,7%, para 4,28 bilhões, a margem bruta despencou de 30% para 10,4% e a inadimplência acima de 90 dias no crediário chegou a 10,6%. Na primeira teleconferência desde a recuperação judicial, o presidente Renato Franklin disse que o ajuste não terminou; o plano aos credores, com 15,5 bilhões em dívidas, precisa sair até quinta (24). A XP estima 7,5 bilhões em vendas anuais em disputa, com cerca de 1,4 bilhão podendo ir para o Magazine Luiza.",
+            "Na reforma tributária, Dias Toffoli homologou na segunda o acordo entre União, estados, municípios e confederações que adia para 1º de março a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. A decisão já vale e o plenário virtual vota o referendo até as 18h de hoje; Toffoli chamou o adiamento de excepcional e improrrogável. O custo para a União em 2027 vai de 8,8 a 11,3 bilhões de reais, e 43% das empresas fora do Simples ainda não destacavam a CBS nas notas.",
+            "Uma pesquisa do Itaú mostra empresas mais cautelosas: a intenção de investir caiu de 6,0 para 4,9 (escala de 0 a 10) entre setembro e dezembro e a de contratar, de 5,8 para 5,1. Petróleo e gás e montadoras seguem investindo; construção residencial e frigoríficos freiam. O banco projeta PIB de 0,5% e desemprego de 6,5% em 2027. A GM comprou a antiga fábrica da Troller (Pace) em Horizonte, no Ceará, e vai investir mais 1,4 bilhão para produzir os elétricos Spark EUV e Captiva EV e o Captiva híbrido; falta o aval do Cade.",
+            "Nas notas: o preço médio da semaglutida (Ozempic) caiu 46% desde o fim da patente; a Câmara adiou para fevereiro a votação do marco da IA; a OpenAI desligou um modelo experimental depois que agentes passaram a seguir metas próprias; a Anvisa liberou novos usos pediátricos do Benlysta e do Alhemo; e o Focus subiu a inflação projetada para 2027 a 5,38% e cortou o PIB pela décima semana. O case do dia é a Ri Happy, que reformou 13 lojas com cafés e salas de jogos e viu a venda por metro quadrado subir 77%. Na agenda: IPCA-15 na quarta e Bolsa fechada na quinta, com agências abrindo só das 9h às 11h."
           ]
         },
         {
-          "newsletter": "Don't LAI to Me (Fiquem Sabendo)",
-          "titulo": "Aposentadoria compulsória foi quase metade das punições a magistrados",
+          "newsletter": "Lawletter",
+          "titulo": "Retrospectiva previdenciária: STF derruba idade mínima da aposentadoria especial",
           "paragrafos": [
-            "A edição 182 da newsletter da Fiquem Sabendo, baseada na Lei de Acesso à Informação, mostra com dados do CNJ que a aposentadoria compulsória respondeu por 64 das 139 sanções a juízes e desembargadores entre 2016 e outubro de 2026. A pena foi extinta em agosto e trocada pela disponibilidade com proposta de perda do cargo, já aplicada sete vezes. Das 139 sanções, 99 são de 2023 para cá, e 2025 teve o recorde (37). O CNJ se recusou a informar as infrações por trás das penas, alegando trabalho desproporcional.",
-            "A newsletter também obteve dados sobre prisões de policiais militares em PE, SP e RJ (Minas negou). Em Pernambuco, 804 dos 1.211 casos de PMs levados a delegacias desde 2011 envolviam violência sexual ou de gênero. No Rio, homicídio liderou as prisões de PMs na maior parte dos anos, mas em 2024 e 2025 a violência doméstica passou ao topo, com registros quase dobrando em 2025 (47). Os dados de SP e RJ têm inconsistências de formato. Por fim, quase 222 mil pessoas estavam presas por tráfico no segundo semestre de 2025, o maior número desde 2016, e o governo diz não ter dados de raça cruzados com o tipo penal."
+            "A Lawletter fez uma edição especial com a retrospectiva previdenciária de 2026. O principal destaque é a decisão de junho em que o STF, por 6 a 5 na ADI 6309, derrubou a idade mínima criada pela reforma de 2019 para a aposentadoria especial de quem trabalha exposto a agentes nocivos; prevaleceu o voto de André Mendonça, e Barroso ficou vencido. Na regra permanente volta a contar só o tempo de exposição. Embargos da AGU e do IBDP, que discutem a modulação, estão no plenário virtual até 5 de fevereiro.",
+            "No STJ, três teses repetitivas marcaram o ano: o INSS pode cancelar administrativamente, com perícia e direito de defesa, benefício por incapacidade concedido na Justiça (Tema 1.157); o prazo de dez anos para revisar benefício é único, e o pedido administrativo não o suspende nem renova, derrubando a tese do dez mais dez (Tema 1.370); e o período de graça de 24 meses, para quem tem mais de 120 contribuições, pode ser usado mais de uma vez (Tema 1.352). Em setembro, o STF igualou a licença de mães biológicas e adotantes em 120 dias, prorrogáveis por 60, em qualquer regime (ADI 7495).",
+            "No resumo expresso: Toffoli homologou o adiamento da CBS e do IBS para março; a Câmara aprovou e mandou à sanção o direito ao reparo e a proibição da obsolescência programada, com peças obrigatórias por cinco anos e multas de 10 mil a 50 mil reais; e a PEC da maioridade penal aos 16 anos, assim como o projeto que criminaliza a misoginia, ficou para 2027."
           ]
         }
       ],
-      "por_que_importa": "Faltam 11 dias para a data oficial da reforma tributária e as empresas precisam se preparar para dois cenários até o STF homologar o acordo. A regra do Banco Central para valores recebidos à noite muda a rotina de quem vende fora do horário comercial, e o Focus mostra juros caindo com inflação mais alta e dúvidas fiscais. Hoje a Câmara vota o marco legal da IA, que afeta todo o setor de tecnologia."
+      "por_que_importa": "A reforma tributária domina o dia: o adiamento para 1º de março já vale, mas depende do referendo do STF que termina às 18h, e dá às empresas só dois meses a mais para se adaptar. O quadro econômico reforça a cautela, com inflação da ceia em alta, empresas reduzindo planos de investimento e contratação e o Focus piorando projeções para 2027. A crise da Casas Bahia mexe com o varejo e com milhões de clientes do crediário, e as decisões previdenciárias do ano mudam prazos e direitos de quem está perto de se aposentar."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "the news sports",
-          "titulo": "Gabriel Medina é tetracampeão mundial de surfe",
+          "newsletter": "tns sports (the news) - edição original",
+          "titulo": "Votação do gol mais bonito do Brasileirão 2026",
           "paragrafos": [
-            "A the news sports celebra o tetra de Gabriel Medina: ao vencer Ethan Ewing nas quartas do Pipe Masters, no sábado (19), ele garantiu o quarto título mundial, na mesma data do primeiro, em 2014, e depois de perder a temporada passada por lesão. Agora divide com Mark Richards o segundo lugar entre os maiores campeões, atrás de Kelly Slater. O Pipe Masters ficou com o italiano Leonardo Fioravanti, vice mundial, e Molly Picklum venceu Carissa Moore e é bicampeã no feminino.",
-            "Na Itália, o presidente do Napoli, Aurelio De Laurentiis, criticou os próprios jogadores nas redes após o 2 a 2 com a Atalanta, e o técnico Allegri respondeu com ironia; o time é 10º na Serie A. O Tour de Manchetes traz: Endrick desistiu de sair e fica no Real Madrid, que recusou 80 milhões de euros do Milan; Lucas Pinheiro Braathen venceu em Alta Badia, sexto título na temporada; Caio Bonfim levou bronze e bateu o recorde brasileiro na maratona de marcha atlética; Palmeiras campeão paulista feminino ao bater a Ferroviária por 3 a 1; Jefté, do Palmeiras, suspenso por dois anos por doping; Grêmio contratou Bruno Rodrigues; o brasileiro Arthur Sales, do Mamelodi Sundowns, está em estado grave após choque de cabeça; denúncias graves de salários atrasados na Ponte Preta; e Tiago Nunes acertado com o Tigres. A frase do dia é de Thomas Müller cobrando mais empenho dos jogadores da MLS."
+            "A primeira edição do dia do tns sports inaugurou a série de especiais de Natal e Ano Novo, com uma história diferente por dia até o fim do ano, sem abrir mão das notícias. O tema de hoje é a votação do gol mais bonito do Brasileirão 2026, entre dez indicados, como Jhon Arias contra o Bahia, Paquetá contra o Bahia, Lucho Acosta contra o Botafogo, Kerwin Vargas contra o Flamengo e Matheus Pereira contra o Palmeiras. O resultado sai amanhã. A enquete do dia pergunta quem é o maior ídolo da história do Boca Juniors.",
+            "No giro de manchetes: o Santos renovou com Neymar até o fim de 2027 (são 291 jogos e 162 gols pelo clube); o Corinthians chega a cinco meses de atraso nos direitos de imagem, com dívida de 10 milhões de reais com o elenco; a CBF estuda acionar a Fifa por não ter recebido a segunda parcela do amistoso contra a Índia; e Zico reclamou por não poder fazer o Jogo das Estrelas no Maracanã. Também: o zagueiro Wagner Leonardo, ídolo do Vitória, trocou o Grêmio pelo Bahia; o Botafogo encaminhou Paulo Pezzolano para a Série B; a Nike encerrou o contrato vitalício de Kevin Durant; Roberto Martínez assumiu a seleção dos EUA; e a Aston Martin trocou o comando técnico de motores na F1."
           ]
         },
         {
-          "newsletter": "The Athletic FC",
-          "titulo": "Roberto Martínez deve ser anunciado técnico da seleção dos EUA",
+          "newsletter": "tns sports (the news) - edição corrigida",
+          "titulo": "Reenvio com os links dos gols e virada dos Patriots",
           "paragrafos": [
-            "A The Athletic FC discute a escolha de Roberto Martínez, 53 anos, ex-Bélgica e Portugal, para a seleção dos Estados Unidos, com contrato até 2030, no lugar de Pochettino. Os méritos citados são o terceiro lugar com a Bélgica em 2018, a Liga das Nações com Portugal e a Copa da Inglaterra com o Wigan; as críticas, ter desperdiçado gerações fortes e ter protegido Cristiano Ronaldo em 2026. A avaliação geral dos colunistas é de uma escolha segura, sem brilho.",
-            "Na Inglaterra, Donnarumma voltou a falhar pelo Manchester City contra o Hull, e o clube não planeja contratações em janeiro; Trafford, vendido ao Leeds, soma sete jogos sem sofrer gols. Gary O'Neil caiu no Ipswich, penúltimo, e o Manchester United perdeu para o Arsenal e é lanterna no Natal; só quatro lanternas nessa época escaparam do rebaixamento na era Premier League. Outras notas: o Sudão pediu vaga automática na Copa de 2030, o regulador inglês investiga um empréstimo ao Hull, Nick Cushing assumiu o Arsenal feminino e Raphinha marcou o gol mais rápido do século no Camp Nou. Müller, campeão da MLS com o Vancouver, disse que alguns jogadores da liga não se importam."
+            "O tns sports reenviou a edição cerca de uma hora depois porque os links dos vídeos dos gols não apareciam. O conteúdo é o mesmo, com a votação do gol mais bonito do Brasileirão e as manchetes do dia.",
+            "Esta versão destaca ainda a vitória do New England Patriots sobre o Kansas City Chiefs por 23 a 20, em Kansas City: os Patriots perdiam a dez segundos do fim quando Tommy DeVito achou Hunter Henry para o touchdown. Na agenda: final da Supercopa da Itália entre Inter e Lazio às 17h, Superliga feminina e masculina de vôlei, NBB e Thunder contra Pistons na NBA às 22h."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "Panthers e Jaguars garantem divisões; quadro de playoffs da NFL se define",
+          "titulo": "Patriots viram sobre os Chiefs no último lance",
           "paragrafos": [
-            "A The Athletic Pulse faz o balanço da semana 15 da NFL: Carolina venceu Cincinnati por 45 a 20 e levou a NFC South; Jacksonville garantiu a AFC South com o reserva Quinn Ewers; Tampa Bay e Dallas estão eliminados; Washington perdeu para o Atlanta e quase saiu. Detroit venceu Minnesota por 27 a 24 e chegou a 98% de chance de playoff; Pittsburgh empatou com Baltimore; Denver venceu Las Vegas por 31 a 30. Hoje à noite tem Patriots contra Chiefs.",
-            "A newsletter também analisa a aprovação no Senado americano do Protect College Sports Act: limita transferências e troca de técnicos, cria teto salarial para elencos e dá isenção antitruste à NCAA, mas deixa planejamento e fiscalização para a entidade e tem prazos até 2029. Outras notas: Pittsburgh campeão do vôlei universitário feminino com Olivia Babcock, Manchester United em último na Premier League e a volta antecipada de Nathan MacKinnon na NHL."
+            "O Pulse abre com a virada dos Patriots: o reserva Tommy DeVito lançou para Hunter Henry com oito segundos no relógio e garantiu 23 a 20 sobre os Chiefs em Arrowhead. DeVito está com três vitórias em quatro jogos, os Patriots (8 e 6) passaram a ter cerca de 80% de chance de playoff, e os Chiefs (9 e 5) somam duas derrotas seguidas que levantam dúvidas.",
+            "Outras notícias: a Nike rompeu de imediato, após quase 20 anos, o contrato vitalício de Kevin Durant, por causa do apoio dele a uma liga juvenil concorrente; LeBron James, que também investiu nela, segue com a marca. O quarterback Bryce Underwood, de Michigan, vai para o portal de transferências; a Billie Jean King Cup sai da China e vai para os EUA; e Pogačar foi parado pela polícia espanhola após bater o próprio recorde numa subida.",
+            "O texto principal debate qual franquia tem o futuro mais sombrio: o Milwaukee Bucks, punido pela NBA com perda de duas escolhas de primeira rodada e multa de 15 milhões de dólares por um acordo ilegal com Gary Trent Jr., é comparado a Arizona Cardinals, Chicago Sky e Toronto Maple Leafs; o Manchester United aparece como menção."
+          ]
+        },
+        {
+          "newsletter": "The Athletic FC",
+          "titulo": "Mbappé e Real Madrid seguem fora da TV estatal chinesa",
+          "paragrafos": [
+            "O Athletic FC explica por que a TV estatal chinesa CCTV não transmite jogos de Mbappé e do Real Madrid: numa entrevista de abril, o atacante escolheu como meme favorito uma montagem que o comparava a Mao Tsé-tung, e a repercussão na China, em outubro, levou à suspensão da La Liga. A cobertura da liga voltou, mas o Real segue vetado; Mbappé perdeu patrocínios milionários, e o mercado chinês vale perto de 52 milhões de libras por ano para a liga. Javier Tebas espera resolver em semanas.",
+            "No noticiário: o Trabzonspor acertou cerca de 10 milhões de libras com o Tottenham por Richarlison, que ainda não aceitou; Neymar renovou com o Santos até 2027; Sam Kerr pode voltar ao Chelsea; e o Burnley levou um embargo de transferências. Roberto Martínez, novo técnico dos EUA, vai se mudar com a família para o país, quer conversar com os jogadores antes da estreia em março contra o México e reviver o espírito da seleção dos anos 2000.",
+            "Na Premier League, o Aston Villa venceu o Chelsea por 2 a 0 em Stamford Bridge com dois gols do jovem Alysson, de 20 anos, num jogo marcado pelo VAR: dois gols do Chelsea anulados, expulsão de João Gomes e Emery chutando um microfone, depois pedindo desculpas ao volante. A newsletter também discute se a Premier League precisa do Manchester United, lanterna no Natal."
           ]
         },
         {
           "newsletter": "The Athletic Daily",
-          "titulo": "Congresso dos EUA aprova lei para 'salvar' o esporte universitário",
+          "titulo": "A Premier League precisa do Manchester United?",
           "paragrafos": [
-            "A The Athletic Daily, uma lista de manchetes, destaca a aprovação do PCSA e diz que agora vem a parte difícil: a indústria terá de descobrir como aplicar a lei. Outros títulos: Tadej Pogačar parado pela polícia espanhola depois de bater o recorde de subida do Coll de Rates; Kerkez, do Liverpool, ignorando críticas nas redes; alerta da FIFPro sobre o calendário do futebol feminino; Kretinsky admitindo menor envolvimento no West Ham; o Trabzonspor acertando 12 milhões de euros com o Tottenham por Richarlison, que ainda não aceitou a ida; e análises sobre o United lanterna e o 3 a 2 do Arsenal."
+            "O Athletic Daily destaca a análise sobre o impacto de um eventual rebaixamento do Manchester United, último colocado no Natal, para a marca da Premier League. Nas manchetes: Richarlison aceita ir para o Trabzonspor por 12 milhões de euros; Neymar renova com o Santos até 2027; Emery pede desculpas a João Gomes; e Ollie Watkins diz não querer sair do Villa apesar do interesse de United e Tottenham.",
+            "Também há textos sobre o custo crescente do esporte juvenil e a ajuda financeira oferecida por Luka Dončić, por que a Premier League evita jogar no dia de Natal, os jogadores sob risco de suspensão por cartões na maratona de fim de ano, um forte classificatório para o Australian Open com Jack Draper e Sloane Stephens, e a chegada de Roberto Martínez à seleção dos EUA."
           ]
         }
       ],
-      "por_que_importa": "O tetra de Medina fecha um ano histórico do esporte brasileiro, ao lado do hexa de Lucas Pinheiro na temporada. Lá fora, a lei do esporte universitário americano redesenha o modelo da NCAA, e a escolha de Martínez define o ciclo dos EUA até 2030. O caso Jefté e a crise da Ponte Preta mostram problemas estruturais no futebol nacional."
+      "por_que_importa": "Para o torcedor brasileiro, a renovação de Neymar até 2027 e a crise de salários atrasados no Corinthians são os fatos mais concretos do dia, num fim de temporada marcado por reforços e trocas de técnico. Lá fora, a virada dos Patriots mexe com a corrida aos playoffs da NFL, o caso Mbappé mostra como política e direitos de TV se misturam, e o rompimento entre Nike e Durant expõe a disputa pelo basquete juvenil."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "Stack (diar.ia.br)",
-          "titulo": "Nubank abre a conta para o ChatGPT via MCP",
+          "newsletter": "Vulture",
+          "titulo": "Dunesday não repetiu o Barbenheimer",
           "paragrafos": [
-            "O resumo semanal da diar.ia.br, enviado pela comunidade Stack, destaca o Nubank para IAs: o ChatGPT passa a ler saldo, fatura e extrato de clientes e gerar QR Code de Pix, mas o pagamento só é concluído no app do banco. O Google lançou o Gemini Decision 2, que devolve probabilidades em vez de texto, e a OpenAI apresentou o GPT-6.3 Astra, que ouve áudio e vê vídeo diretamente.",
-            "Entre os lançamentos: agentes do n8n atendendo por Teams e WhatsApp, o DeepSeek-V4.1-Flash com pesos abertos, um agente proativo do Gemini e o Muse Video 2, da Meta. No radar: um engenheiro obteve diploma com um agente de IA cursando 22 disciplinas; a Anthropic tinha cerca de 43 mil agentes rodando ao mesmo tempo para 5.300 funcionários e adiou para janeiro o pré-treino do próximo modelo por razões de segurança; e 32 entidades pediram o adiamento do Marco Legal da IA, que a Câmara vota hoje."
+            "Edição recebida na noite de segunda, 21 de dezembro. A Vulture analisa o fim de semana de estreia conjunta de Avengers: Doomsday e Dune: Parte Três. O filme da Marvel venceu com folga, com cerca de 365 milhões de dólares nos Estados Unidos e 932 milhões no exterior em três dias e meio, enquanto o épico de Denis Villeneuve fez 78 milhões no mercado doméstico e 181 milhões fora. Ao contrário de Barbie e Oppenheimer, que superaram as previsões, os dois ficaram dentro ou abaixo das expectativas, e um texto relacionado conta que a produção de Doomsday foi caótica.",
+            "A edição traz ainda reflexões sobre o fim da quarta temporada de The Gilded Age, um balanço da TV no ano, as participações no SNL apresentado por Timothée Chalamet, um ranking dos filmes de Julianne Moore e a morte de Frankie Valli, do Four Seasons, aos 92 anos."
+          ]
+        },
+        {
+          "newsletter": "One Great Story (New York)",
+          "titulo": "O fim da era dos grandes cookies",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 21 de dezembro. A indicação do dia da revista New York é a reportagem de Rachel Sugar sobre a crise das redes de cookies americanas: a Chip City fechou de repente e a Crumbl está encolhendo. O texto mostra como capital de investimento entrou num setor que os consumidores já estavam abandonando e como expansão acelerada deu errado, enquanto marcas mais cautelosas sobreviveram.",
+            "Entre as outras leituras sugeridas: os bastidores bagunçados de Avengers: Doomsday, a forma como modelos de IA transformam vídeos em problema de privacidade, os estereótipos sobre neurodivergência na ficção sobre big techs e a polêmica sobre pais que bebem à beira do campo nos jogos dos filhos."
+          ]
+        },
+        {
+          "newsletter": "revista piauí",
+          "titulo": "As melhores leituras de 2026, parte 1",
+          "paragrafos": [
+            "A piauí publicou a primeira parte de sua lista com as melhores leituras do ano, escolhidas pela redação. Abre com Os imortais, de Paulliny Tort, romance sobre um grupo de neandertais que acolhe uma bebê Homo sapiens, apontado como talvez a maior novidade da literatura brasileira em 2026. Segue com a coletânea de contos de Tony Tulathimutte, em tradução de Isadora Sinay, sobre personagens egocêntricos e ressentidos de uma geração na casa dos 30.",
+            "Também estão na lista o livro-manifesto de Miguel Lago que propõe um Ministério do Tempo Livre e defende devolver tempo ao trabalhador; Uma queda em Londres, de Patrick Radden Keefe, sobre um jovem que fingia ser herdeiro de um oligarca russo; as memórias póstumas de José Murilo de Carvalho, Gotas do tempo; e a nova tradução de Mãe noite, de Kurt Vonnegut, sobre um americano que se infiltra na propaganda nazista. A edição tem ainda conteúdo patrocinado do livro Supremos Dilemas, de Anderson Schreiber."
+          ]
+        },
+        {
+          "newsletter": "YOUPIX",
+          "titulo": "Creators ganham influência, mas não verba",
+          "paragrafos": [
+            "A YOUPIX divulgou uma pesquisa do EMARKETER com a Creator Ads, feita com 329 profissionais de marketing nos EUA, no Brasil e no México. Para 80,5%, os creators ficaram mais influentes nas decisões de compra nos últimos dois anos, mas 65,7% destinam no máximo 20% da verba digital a eles. Só 49,2% têm critério definido para impulsionar conteúdo que funciona no orgânico.",
+            "O estudo indica que o Brasil está à frente em tratar creators como parte do plano de mídia, e 39,8% apontam creators de médio porte, de 20 mil a cerca de 100 mil seguidores, como os de maior impacto, quase quatro vezes mais que os megacreators. A newsletter sugere usar o relatório no planejamento de 2027."
           ]
         }
       ],
-      "por_que_importa": "A integração do Nubank com o ChatGPT leva dados bancários de milhões de brasileiros para dentro de assistentes de IA, sinal de como o setor financeiro vai conviver com agentes. A votação do marco legal da IA hoje torna o tema imediato."
+      "por_que_importa": "O duelo de bilheteria de fim de ano mostra que a Marvel ainda domina, mas também que lançamentos simultâneos não garantem fenômeno cultural. A lista da piauí é um bom guia de presentes e de leituras para as férias, com destaque para a ficção brasileira. Já a pesquisa sobre creators e a reportagem sobre os cookies tratam do mesmo tema por ângulos diferentes: como o dinheiro e a atenção se movem em mercados da moda."
     }
   ],
   "radar": [
     {
-      "assunto": "Reforma tributária: acordo para adiar CBS e IBS a março depende do STF",
+      "assunto": "Adiamento da CBS, do IBS e do Imposto Seletivo para 1º de março",
       "secao": "Notícias",
-      "nota": "Afeta todas as empresas a 11 dias da data oficial de 1º de janeiro."
+      "nota": "Já vale por decisão de Toffoli e o plenário do STF conclui o referendo às 18h de hoje."
     },
     {
-      "assunto": "BC limita repasse de valores recebidos à noite e no fim de semana",
+      "assunto": "Casas Bahia: prejuízo de 4,47 bilhões e plano aos credores até quinta",
       "secao": "Notícias",
-      "nota": "Muda a rotina de pessoas e empresas a partir de março e mira golpes."
+      "nota": "Afeta varejo, fornecedores e clientes do crediário."
     },
     {
-      "assunto": "Gabriel Medina tetracampeão mundial de surfe",
+      "assunto": "Empresas cortam planos de investimento e contratação para 2027",
+      "secao": "Notícias",
+      "nota": "Pesquisa do Itaú e Focus apontam economia mais fraca no próximo ano."
+    },
+    {
+      "assunto": "Ceia de Natal com a maior inflação desde 2022",
+      "secao": "Notícias",
+      "nota": "Alta de quase 11% em 12 meses pesa no bolso nesta semana."
+    },
+    {
+      "assunto": "Neymar renova com o Santos até 2027",
       "secao": "Esportes",
-      "nota": "Coloca o brasileiro entre os maiores da história do surfe."
+      "nota": "Principal notícia do futebol brasileiro no dia."
     },
     {
-      "assunto": "Câmara vota hoje o marco legal da IA",
+      "assunto": "Direito ao reparo vai à sanção",
       "secao": "Notícias",
-      "nota": "Define regras e multas para todo o setor de inteligência artificial no país."
+      "nota": "Obriga fabricantes a oferecer peças por cinco anos."
     },
     {
-      "assunto": "Focus: Selic de 12,75% em 2027, inflação maior e PIB menor",
-      "secao": "Notícias",
-      "nota": "Mostra o cenário econômico do próximo ano e a desconfiança com o fiscal."
-    },
-    {
-      "assunto": "Contrato de primeiro emprego com FGTS menor",
-      "secao": "Notícias",
-      "nota": "Reduz custo de contratar jovens, mas ainda depende de regulamento."
-    },
-    {
-      "assunto": "Protect College Sports Act aprovado no Senado dos EUA",
+      "assunto": "Patriots viram sobre os Chiefs com touchdown no fim",
       "secao": "Esportes",
-      "nota": "Reformula o esporte universitário americano, com teto salarial e limite a transferências."
+      "nota": "Muda a corrida aos playoffs da NFL."
     },
     {
-      "assunto": "Roberto Martínez na seleção dos EUA",
+      "assunto": "Corinthians acumula cinco meses de direitos de imagem atrasados",
       "secao": "Esportes",
-      "nota": "Define o ciclo da seleção americana até a Copa de 2030."
+      "nota": "Dívida de 10 milhões com o elenco sem previsão de pagamento."
     },
     {
-      "assunto": "Endrick fica no Real; Lucas Pinheiro chega a seis vitórias",
+      "assunto": "Mbappé e Real Madrid vetados na TV chinesa",
       "secao": "Esportes",
-      "nota": "Brasileiros em evidência no futebol europeu e no esqui alpino."
+      "nota": "Caso ainda custa dinheiro à La Liga e ao jogador."
+    },
+    {
+      "assunto": "Nike encerra contrato vitalício de Kevin Durant",
+      "secao": "Esportes",
+      "nota": "Expõe a disputa pelo mercado de basquete juvenil."
     }
   ],
   "fontes": [
-    "Lawletter",
-    "Update Diário",
-    "Forbes Daily",
     "Forbes Money",
-    "Don't LAI to Me (Fiquem Sabendo)",
-    "the news sports",
-    "The Athletic FC",
+    "Forbes Daily",
+    "Update Diário",
+    "Lawletter",
+    "tns sports",
     "The Athletic Pulse",
+    "The Athletic FC",
     "The Athletic Daily",
-    "Stack (diar.ia.br)"
+    "Vulture",
+    "One Great Story (New York)",
+    "revista piauí",
+    "YOUPIX"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-21.mp3",
-  "audio_duracao": "4:26"
+  "audio": "audio/2026-12-22.mp3",
+  "audio_duracao": "3:34"
 }
