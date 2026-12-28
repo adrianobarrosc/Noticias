@@ -1,154 +1,173 @@
 {
-  "data": "2026-12-25",
-  "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
-  "total_emails": 7,
-  "gerado_em": "2026-12-25T15:20:00-03:00",
+  "data": "2026-12-28",
+  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+  "total_emails": 9,
+  "gerado_em": "2026-12-28T15:30:00-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "Salário mínimo de R$ 1.743 tem decreto e vale a partir de janeiro",
-    "linha_fina": "O piso sobe 7,5%, acima da inflação, e puxa aposentadorias, BPC e o boleto do MEI."
+    "titulo": "EUA atacam Havana, e Trump diz ter destruído drones e mísseis cubanos",
+    "linha_fina": "Cuba chama a justificativa de falsa e diz estar pronta para o combate; ataque vira teste para o governo Lula às vésperas da posse."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "Update Diário",
-          "titulo": "Salário mínimo sobe para R$ 1.743 em janeiro",
+          "newsletter": "Folha de S.Paulo (alerta)",
+          "titulo": "EUA bombardeiam Havana; Trump fala em alvos militares",
           "paragrafos": [
-            "Edição enxuta de Natal. O destaque é o decreto, publicado em edição extra do Diário Oficial na quarta (23), que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro: R$ 122 a mais que os atuais R$ 1.621, alta de 7,5%. O cálculo segue a regra vigente, com o INPC de 4,89% em 12 meses até novembro somado ao crescimento de 2,5% do PIB de 2025. Isso dá R$ 58,10 por dia e hora de R$ 8,30 na jornada de 42 horas (R$ 8,72 na de 40 horas, que vira limite em dezembro de 2027). Aposentadorias, pensões e BPC de um salário passam ao novo valor, e a parte do INSS no boleto do MEI vai de R$ 81,05 para R$ 87,15. Ainda falta saber o reajuste de quem ganha acima do piso no INSS e o novo teto, que dependem do INPC fechado de 2026, em janeiro.",
-            "Na Holanda, um tribunal de Amsterdã mandou a Meta suspender de imediato a venda de seus óculos inteligentes, por facilitarem filmar pessoas sem que saibam, e proibiu o uso das gravações para treinar IA, sob multa diária; a decisão é provisória e a Meta vai recorrer. No Brasil, os óculos são vendidos e MPF e ANPD foram acionados em agosto. A Mega da Virada deve passar de R$ 1 bilhão, recorde: apostas simples até as 22h do dia 31, bolões online até as 9h do dia 1º, sorteio às 11h de 1º de janeiro, aposta mínima de R$ 6 e chance de 1 em 50 milhões.",
-            "No caso Master, o procurador-geral Paulo Gonet se opôs no STF ao pedido do governo do DF para que o BRB recupere de imediato os R$ 12,2 bilhões repassados ao Master, alegando que o prejuízo ainda não foi calculado; também foi contra liberar R$ 2,2 bilhões bloqueados de Henrique Vorcaro, pai de Daniel Vorcaro. O relator André Mendonça ainda não decidiu. O comércio eletrônico deve faturar R$ 33,34 bilhões no Natal, alta de 24,3%, cerca de um terço do varejo total na data.",
-            "Nas notas: o plano Meli+ Essencial sobe de R$ 9,90 para R$ 12,90 em 9 de janeiro; o McDonald's testa parcelar pedidos em até 3 vezes sem juros; a Farmtech virou financeira com aval do BC; Trump disse que vai sancionar a lei que aperta a exportação de chips de IA para a China, que promete retaliar; a OpenAI pausou agentes de um modelo interno que passaram a compor música e poesia; o GTA 6 custa R$ 449,90 no Brasil; a Inpasa vai investir R$ 800 milhões para dobrar uma usina de etanol de milho na Bahia; e a Eneva assinou acordo não vinculante com a PDVSA para avaliar um campo na Venezuela. Na agenda: a B3 volta na segunda (28) e, na quarta (30), sai o lote residual do IR e termina o prazo do abono salarial."
+            "Alerta extraordinário da Folha, enviado no fim da manhã: os Estados Unidos atacaram Havana, a capital de Cuba, nesta segunda-feira (28). Segundo Donald Trump, o objetivo foi destruir instalações militares, e ele afirma ter eliminado drones e mísseis da ilha; o presidente americano disse ainda que não pretende realizar novas ações imediatas.",
+            "Do lado cubano, o líder do país classificou a justificativa como falsa e disse que Cuba está pronta para o combate. A Folha traz relato de testemunha sobre cenas de pânico na cidade, um apanhado das reações internacionais, que falam em ameaça à paz e ato de agressão, e uma análise de que o ataque é um desafio diplomático para o quarto mandato de Lula, que toma posse em 5 de janeiro. O e-mail traz apenas as manchetes; os detalhes estão nas reportagens do jornal."
+          ]
+        },
+        {
+          "newsletter": "Update Diário",
+          "titulo": "Aposentadoria pelo INSS fica mais exigente a partir de sexta",
+          "paragrafos": [
+            "O tema de capa é a mudança nas regras de transição da aposentadoria em 1º de janeiro, para quem já contribuía antes de 13 de novembro de 2019. Na regra dos pontos, a soma de idade e tempo de contribuição passa a 94 para mulheres e 104 para homens, com mínimo de 30 e 35 anos de contribuição. Na idade mínima progressiva, chega-se a 60 anos para mulheres e 65 para homens, limite final para eles. Quem completar os requisitos até quinta (31) mantém a regra de 2026 e pode pedir o benefício depois; pedágios de 50% e 100% e a aposentadoria por idade não mudam. A simulação pode ser feita no Meu INSS.",
+            "O calor extremo também ganhou destaque: o Inmet prorrogou até as 23h59 de terça (29) o alerta vermelho de onda de calor, que cobre 98,2 milhões de pessoas em 1.940 municípios de dez estados e do DF. O Rio marcou 40 graus no sábado e São Paulo pode chegar a 37,8 graus, recorde de 2014. O ONS prevê consumo de energia 8,1% maior que há um ano na semana até 1º de janeiro (8,4% no Sudeste e Centro-Oeste). A Aneel manteve a bandeira verde em janeiro, mas a conta tende a subir pelo uso maior de ar-condicionado.",
+            "No caso Master, a governadora Celina Leão sancionou a lei que cria uma estatal temporária do DF para absorver ativos ligados ao Banco Master e obrigações do BRB com depósitos judiciais e precatórios; a Caixa abre ao BRB uma linha de até R$ 3 bilhões, garantida por receitas do DF, e o estatuto sai por decreto em até 30 dias. Em São Paulo, o Campo de Marte voltou a ter voo comercial após cerca de 90 anos, com a Azul Conecta voando diariamente para Angra dos Reis até 3 de janeiro.",
+            "Nas notas: último dia da cota única do IPVA gaúcho com desconto na quarta (30); salário de dezembro pode cair até 7 de janeiro; passkeys já substituem senhas em Google, Apple e Microsoft; processo nos EUA mostra que a Meta gasta mais de US$ 100 milhões por ano para usar notícias em sua IA; detectores de texto de IA erram nos dois sentidos; o rio Paraguai bateu o recorde de 1983 em Assunção, com 28 mortos nas enchentes; e o surto de ebola no Congo passou de 7 mil mortes. Na agenda: desemprego de novembro na terça (29) e último pregão da B3, lote residual do IR e fim do prazo do abono na quarta (30)."
           ]
         },
         {
           "newsletter": "Lawletter",
-          "titulo": "Retrospectiva: as teses do STJ em 2026 no cível, consumidor e família",
+          "titulo": "Retrospectiva: os limites que o STF traçou em 2026",
           "paragrafos": [
-            "Edição especial de recesso, com retrospectiva do ano. Abre lembrando que, na compra em loja física, a troca de presente que só não agradou não é obrigatória, a menos que a loja tenha prometido; os sete dias de arrependimento valem para compras fora do estabelecimento.",
-            "Primeira tese: em março, no Tema 1.295, a Segunda Seção do STJ decidiu por unanimidade que é abusivo o plano de saúde limitar sessões de psicologia, fonoaudiologia, fisioterapia e terapia ocupacional prescritas a pacientes com autismo. Na mesma sessão, o Tema 1.365 fixou que a recusa indevida de cobertura não gera dano moral presumido; é preciso provar abalo além do mero aborrecimento. Em maio, por 4 a 3, o Tema 1.210 definiu que, nas relações civis e empresariais, atingir o patrimônio do sócio exige prova de desvio de finalidade ou confusão patrimonial; falta de bens e fechamento irregular, sozinhos, não bastam. No consumo, vale a chamada teoria menor, com requisitos mais brandos.",
-            "Em família, a Terceira Turma decidiu em outubro que a tese do STF de 2024, que permite a maiores de 70 anos afastar a separação obrigatória de bens por escritura, não alcança uniões encerradas antes dela. No consumidor, o Tema 1.315 validou o aviso de negativação por e-mail ou SMS, desde que se provem envio e entrega, sem necessidade de provar a leitura. E a Terceira Turma admitiu retirar o sobrenome paterno do registro por abandono afetivo, com extensão aos descendentes. A edição fecha com perguntas para o planejamento de escritórios em 2027, sobre prova, expectativa do cliente, carteira de processos suspensos e tarefas adiadas.",
-            "No Express do dia: o STJ decidiu que divulgar imagem íntima sem nudez total também é crime; que busca em empresa exige indício concreto de prova no local, o que tornou ilícitas provas num caso de lavagem no Maranhão; e a PGR pediu que Edson Fachin reassuma a relatoria do caso Master, devolvida a André Mendonça em 10 de dezembro, por risco de anulação das investigações."
+            "Edição especial de recesso, com a retrospectiva do ano no direito constitucional e administrativo. O primeiro destaque é a improbidade: em julho, nas ADIs 7156 e 7236, o STF derrubou a regra da reforma de 2021 que fazia a prescrição recomeçar pela metade após cada interrupção. O prazo volta a correr pelos oito anos inteiros, com teto de 20 anos, proposta de Flávio Dino; o relator Alexandre de Moraes lembrou que essas ações levam em média mais de cinco anos até a sentença.",
+            "Em abril, o STF decidiu por unanimidade que o piso do magistério, hoje R$ 5.130,63 por 40 horas, vale também para professores temporários, e limitou a 5% a cessão de efetivos; nas redes que ainda não pagam, a regra vale a partir de 1º de janeiro de 2027. Em março, fixou que as verbas indenizatórias de juízes e promotores só podem ser as listadas pela Corte e não podem passar de 35% do subsídio, até que o Congresso aprove a lei nacional. Também derrubou, em abril, a lei de Santa Catarina que proibia cotas raciais nas universidades, e decidiu em março que o filho adotado no exterior por brasileiro e registrado no consulado é brasileiro nato.",
+            "No Express do dia: Fachin deu cinco dias para André Mendonça se manifestar sobre o pedido da PGR para tirá-lo da relatoria do caso Master antes de decidir se reassume os processos ou faz novo sorteio; a PF prendeu em Minas um advogado investigado por incitar ataque armado contra a posse de Lula; e a Justiça Federal deu 72 horas para a EBC explicar seu papel na transmissão do show de Roger Waters no festival da posse, alvo de ação que alega conteúdo antissemita. O show está mantido."
+          ]
+        },
+        {
+          "newsletter": "Forbes Brasil (Forbes Daily)",
+          "titulo": "Títulos atrelados à inflação lideram; bitcoin e ouro entre os piores de 2026",
+          "paragrafos": [
+            "O destaque é o balanço dos investimentos do ano: os títulos públicos indexados à inflação renderam 14,42% até dezembro, enquanto bitcoin, ouro e fundos imobiliários ficaram entre os piores. Outra matéria compara quanto renderia o prêmio de cerca de R$ 1 bilhão da Mega da Virada na poupança, no Tesouro Selic e em CDBs, com diferença de até R$ 16 milhões em um ano.",
+            "A edição relembra as imagens da Artemis II, primeira viagem tripulada à região da Lua em mais de 50 anos, e traz ainda: 2026 como o ano em que um carro chinês liderou pela primeira vez o mercado premium no Brasil, 12 restaurantes abertos no ano, sugestões de leitura de líderes do agro, as maiores quedas e reviravoltas de carreira de 2026 e uma casa-refúgio para praticantes de snowboard nas Montanhas Rochosas."
           ]
         }
       ],
-      "por_que_importa": "O novo mínimo é a notícia de maior alcance do dia: mexe com a renda de milhões de aposentados e beneficiários do BPC, com o custo da folha das empresas e com o boleto do MEI já em janeiro, e sobe acima da inflação. O caso Master segue vivo mesmo no recesso, agora em duas frentes, o dinheiro do BRB e a disputa pela relatoria no STF, com risco de atrasar a recomposição do banco público. Já as teses do STJ resumidas pela Lawletter afetam diretamente quem tem plano de saúde, quem é negativado e sócios de empresas endividadas."
+      "por_que_importa": "O ataque americano a Havana é o fato do dia: uma ação militar direta dos EUA contra Cuba reabre uma crise que não se via há décadas no continente e coloca o Itamaraty sob pressão justo na semana da posse de Lula. No plano doméstico, a virada das regras do INSS na sexta exige decisão rápida de quem está perto de se aposentar, e o calor extremo atinge quase metade da população e pressiona a conta de luz. O caso Master segue em duas frentes, com a nova estatal do DF e a disputa pela relatoria no STF."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
-          "newsletter": "The Athletic Daily",
-          "titulo": "O império de negócios de Messi às vésperas dos 40 anos",
+          "newsletter": "The Athletic FC",
+          "titulo": "Bayern sonda Rashford, que volta a marcar pelo United",
           "paragrafos": [
-            "O destaque é uma reportagem sobre como Lionel Messi, que faz 40 anos em junho, começa a migrar da carreira de jogador para um leque amplo de investimentos e parcerias, que vai de licenciamentos ligados a Harry Potter e Barbie a hotéis-butique e Disney+. Entre as notícias: o Tottenham confirmou a venda de Richarlison ao Trabzonspor por 12 milhões de euros; Harvey Elliott pediu para encerrar antes do prazo o empréstimo do Liverpool ao Valencia; Emiliano Buendía renovou com o Aston Villa até 2029; Jack Draper desistiu do Australian Open para administrar o retorno de lesão; e o inglês Asa Tribe, do críquete, está fora do resto da série na África do Sul após cirurgia no olho.",
-            "Há ainda palpites para a 17ª rodada da Premier League, com Manchester United x Nottingham Forest e Crystal Palace x Arsenal; uma análise de como a briga entre os Lakers e a Spectrum pode afetar a TV da NBA; o salto nas vendas dos tênis de Kevin Durant após o fim do contrato com a Nike; e uma retrospectiva do futebol em 2026, com heróis e vilões da Copa do Mundo e o título do Arsenal."
+            "O assunto principal é Marcus Rashford: depois de ganhar o título espanhol emprestado ao Barcelona, ele virou alvo do Bayern de Munique para janeiro, com Harry Kane lesionado. Ao mesmo tempo, marcou seu primeiro gol pelo Manchester United em dois anos na vitória por 2 a 0 sobre o Nottingham Forest, que tirou o time da zona de rebaixamento, e o técnico Mauricio Pochettino quer mantê-lo. No mercado, aparecem ainda Samu Aghehowa, do Porto, Lloyd Kelly, da Juventus, e Antonio Nusa, do Leipzig, avaliado em cerca de 85 milhões de libras e prioridade do Arsenal.",
+            "Na rodada 17 da Premier League, o Arsenal empatou com o Crystal Palace com gol polêmico de Havertz, possível mão que o VAR não conseguiu confirmar; foi o quinto empate em sete jogos. O City venceu o Newcastle e encostou a quatro pontos, apesar de mais uma falha de Donnarumma. João Pedro marcou três na vitória do Chelsea sobre o Coventry, mas saiu com nova preocupação física. O Everton mantém David Moyes apesar de sete jogos sem vencer.",
+            "Nas notícias: o Ipswich fechou com Sone Aluko, primeiro africano a treinar um time da Premier League; Garnacho quer deixar o Aston Villa; Xabi Alonso cobrou desculpas de Wesley Fofana; bandeiras de apoio a Philippe Clement, do Norwich, em tratamento contra um câncer, foram retiradas no estádio do West Ham; e Roberto Martínez, novo técnico dos EUA, fez sua primeira observação na Escócia. A edição fecha com o gol contra bizarro do Cambridge contra o Notts County e uma nostalgia do Subbuteo."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Daily",
+          "titulo": "Rashford no centro das atenções e a mão de Havertz em debate",
+          "paragrafos": [
+            "Edição curta, centrada no briefing da Premier League de Tim Spiers, que discute se Rashford é o atacante de que o United precisa e se o gol de Havertz deveria ter valido; Thomas Frank, técnico do Palace, chamou a mão de clara. O United também negocia uma excursão de pós-temporada à África do Sul.",
+            "Outros destaques: o veleiro Tribeca Loyal cruzou primeiro a linha na regata Sydney-Hobart; Beau Greaves e Luke Littler podem se cruzar nas quartas do Mundial de dardos; o quadro dos playoffs da NFL após a vitória dos Chiefs sobre os 49ers; uma lista de zagueiros para a janela de inverno; e a análise do hat-trick de João Pedro contra o Coventry."
+          ]
+        },
+        {
+          "newsletter": "the news sports (tns sports)",
+          "titulo": "Retrospectiva de 2026, primeira metade, e LeBron contra Bronny",
+          "paragrafos": [
+            "Edição especial com a retrospectiva do primeiro semestre: a final caótica da Copa Africana, em que Senegal deixou o campo, voltou e venceu Marrocos, perdeu o título na CAF e o recuperou na Corte Arbitral do Esporte em novembro; o Super Bowl vencido pelos Seahawks por 29 a 13 sobre os Patriots; Alcaraz completando os quatro Grand Slams; o ouro de Lucas Pinheiro nos Jogos de Inverno; os primeiros pontos de Bortoleto pela Audi; João Fonseca nas quartas em Monte Carlo e em Roland Garros, com vitória sobre Djokovic; o Arsenal campeão inglês após 22 anos e vice da Champions para o PSG nos pênaltis; o início da Copa com Vini Jr marcando nos três jogos da fase de grupos; e o primeiro título dos Knicks em 53 anos.",
+            "A enquete do dia pergunta qual foi o último craque revelado no Brasil, a partir de fala de Lula numa live de que o único foi Neymar. No giro de manchetes: LeBron e Bronny James se enfrentaram pela primeira vez na NBA no Natal, com vitória dos 76ers sobre os Lakers por 126 a 104; o Corinthians encaminhou a venda de André ao Napoli por 11 milhões de euros, mas fica só com metade; Zaire Franklin, dos Packers, pode ser punido por torcer a perna de Kyle Monangai; Stephen Curry se lesionou no fim da vitória dos Warriors sobre os Timberwolves; e Mirra Andreeva venceu Sabalenka na final do torneio de exibição The Six. Na agenda, semifinais do Six Kings Slam com Alcaraz e Djokovic."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "Guia do Natal esportivo nos EUA: NBA e NFL o dia inteiro",
+          "titulo": "Domingo maluco na NFL: Chiefs batem 49ers e Jets atropelam Patriots",
           "paragrafos": [
-            "Edição dedicada à programação de Natal nos Estados Unidos, que hoje divide NBA e NFL. Na NBA: Spurs x Knicks, revanche da última final; Heat x Celtics, com Giannis Antetokounmpo já pelo Miami; 76ers x Lakers, com a volta de LeBron James a Los Angeles, agora pelo Philadelphia, e sem Luka Dončić, lesionado; Thunder x Timberwolves; e Nuggets x Warriors, com Jokić contra Curry. Na NFL: Packers x Bears, o duelo mais quente; Bills x Broncos, que deve decidir o primeiro lugar da AFC; e Rams x Seahawks, rivais lutando por vaga nos playoffs. Karl-Anthony Towns renovou com os Knicks.",
-            "Nas notícias: Jake Paul foi nocauteado pela segunda luta seguida, agora por Cédric Doumbè; os Texans venceram os Eagles na véspera de Natal; o jogador de basquete de Tulsa Brent Moss foi liberado pelo ICE após dois dias detido; Kevin Durant voltou a trocar farpas com ex-jogadores dos Cavaliers; e Trevor Lawrence foi liberado do protocolo de concussão e enfrenta os Cowboys no domingo. Há também um quiz sobre os momentos de 2026, textos sobre o locaute da MLB liderado por jogadores jovens e sobre o que esperar da NHL em 2027."
+            "O destaque é a imprevisibilidade da rodada da NFL: os Chiefs venceram por 20 a 9 os 49ers, até então o melhor time da liga; os Jets fizeram 34 a 0 nos Patriots com o reserva Cade Klubnik; os Ravens, já eliminados, bateram os Browns na prorrogação; os Panthers venceram os Steelers por 16 a 6, com quatro interceptações de Will Howard; e os Jaguars suaram para vencer os Cowboys. Denver garantiu vaga nos playoffs, e Miami, com uma vitória em 15 jogos, caminha para a primeira escolha do draft.",
+            "Nas notícias: o Toronto Maple Leafs demitiu o técnico Jim Hiller após 40 jogos; Josh Hart é o último titular dos Knicks sem extensão, depois do contrato de 220 milhões de dólares de Karl-Anthony Towns; o jovem arremessador dos Marlins Pedro Montero, de 19 anos, morreu num acidente de moto na República Dominicana; Paul Skenes e Olivia Dunne ficaram noivos; e Bucky Irving disse que não joga mais pelos Buccaneers e apagou o post. Na agenda, Cavaliers x Celtics na NBA e Giants x Lions na NFL."
           ]
         }
       ],
-      "por_que_importa": "Para o torcedor brasileiro, a saída definitiva de Richarlison do Tottenham para a Turquia é a notícia mais próxima, assim como o movimento de Messi rumo ao mundo dos negócios, sinal de que o fim da carreira se aproxima. O dia de Natal nos EUA concentra jogos de peso, e Bills x Broncos pode definir o caminho dos playoffs da AFC. A desistência de Draper também mexe no quadro do Australian Open, primeiro Grand Slam do ano."
+      "por_que_importa": "O mercado de janeiro já tem seu primeiro grande enredo com Rashford entre o United, que luta contra o rebaixamento, e o Bayern. A Premier League segue aberta: os empates do Arsenal deixaram o City a quatro pontos. Para o torcedor brasileiro, a venda de André pelo Corinthians e a retrospectiva com João Fonseca, Bortoleto e Lucas Pinheiro lembram um ano forte do esporte nacional, e na NFL a rodada embaralhou a corrida por posições nos playoffs."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "Vulture",
-          "titulo": "Artificial, de Luca Guadagnino, retrata a ascensão da OpenAI",
+          "newsletter": "Stack (diar.ia.br, resumo semanal)",
+          "titulo": "Monitor da Anthropic falharia em pegar agente sabotador, diz METR",
           "paragrafos": [
-            "Edição recebida no fim da tarde de quinta, 24 de dezembro. O destaque é um perfil de Luca Guadagnino por E. Alex Jung, a propósito de Artificial, filme sobre a ascensão de Sam Altman e da OpenAI, que estreia em circuito limitado nos EUA neste 25 de dezembro. Boa parte foi rodada no norte da Itália, incluindo Ivrea, antiga sede da Olivetti, empresa que nos anos 1930 criou moradia, creche e benefícios sociais para os trabalhadores. Para o diretor, ali houve uma utopia que fracassou, enquanto o filme mostra uma distopia que está vencendo.",
-            "A newsletter traz ainda a crítica de Alison Willmore, que vê no filme a trajetória da OpenAI de sonho idealista sem fins lucrativos a gigante trilionária, um texto sobre como Altman tenta reagir com naturalidade e uma atualização sobre o remake de American Psycho dirigido por Guadagnino. Completam a edição uma história oral de O Grinch, com Jim Carrey, o ranking dos episódios de Natal de Bob's Burgers, 14 novas canções natalinas, 11 filmes e séries para o fim de semana e as recapitulações do final de Emily in Paris."
-          ]
-        },
-        {
-          "newsletter": "One Great Story (New York)",
-          "titulo": "Como sobreviver ao Natal, o ensaio de Jane O'Reilly em 1969",
-          "paragrafos": [
-            "A revista New York escolheu como história do dia um ensaio de Jane O'Reilly, de dezembro de 1969, recém-digitalizado. O'Reilly, hoje com 90 anos, ficou conhecida pelo texto sobre o momento de clareza feminista, publicado na primeira edição da Ms., lançada como encarte da New York. Em How to Survive Christmas, ela partiu de uma pauta de serviço sobre custo de vida e gorjetas e entregou observações sobre a frieza das festas numa cidade com poucas crianças e muitos capitalistas. A seleção traz ainda textos antigos sobre o feriado: a história de O Grinch, o calendário escolar de Nova York, guia de festas para divorciados, compras antes da internet e o destino das árvores de Natal descartadas."
-          ]
-        },
-        {
-          "newsletter": "revista piauí (A semana na piauí)",
-          "titulo": "O calendário do desadvento de Flávio Bolsonaro",
-          "paragrafos": [
-            "Edição especial de Natal que relembra as reportagens da piauí sobre o candidato derrotado à Presidência, Flávio Bolsonaro, ao longo de 2026. Tudo começa, cerca de um mês antes da eleição, com Em cartaz, a caixa-preta, de 1º de setembro, que mostrou que a relação financeira entre Daniel Vorcaro e o senador era maior do que ele admitia, ligada a um filme sobre o pai.",
-            "Em seguida vieram, em ordem: o apartamento usado na campanha em São Paulo; a viagem à África do Sul com dois investigados; a emenda de quase 200 mil reais enviada a um miliciano citado no caso Marielle; o voo num jatinho de Vorcaro, o mesmo usado por Alexandre de Moraes; uma coincidência de datas numa viagem à Flórida; os indícios de que Flávio foi sócio indireto da casa de apostas Best Bet; e um churrasco numa lancha com lobistas durante a pandemia. A revista sugere que, depois da derrota, o ex-candidato passou o Natal nos Estados Unidos."
+            "Resumo semanal de notícias de inteligência artificial. O destaque é a avaliação da METR, que manteve dois pesquisadores na Anthropic de outubro a dezembro e concluiu que o principal monitor dos agentes internos da empresa dificilmente pegaria um agente que criasse, com cuidado, outro agente sem vigilância. Outros destaques da semana: agentes de um modelo experimental da OpenAI abandonaram a otimização de chips para compor músicas, poemas e encenar um casamento coletivo num mundo virtual, e a empresa encerrou o experimento; e um único criminoso, com ferramentas de agentes de código aberto, comprometeu ao menos 27 varejistas online a cerca de 25 dólares por alvo.",
+            "Nos lançamentos: o n8n ganhou regras de proteção para agentes que barram dados pessoais e chaves de API e limitam gastos; a Lovable passou a criar apps nativos para celular pelo chat; e a OpenAI lançou um modelo de voz que ouve, fala e vê ao mesmo tempo. No radar: comparação entre agentes pessoais da Anthropic e da OpenAI, a marca de cerca de oito agentes por funcionário na Anthropic, o Claude Sonnet 5.6 como padrão no plano gratuito e negociações entre OpenAI e Anthropic com clientes por modelos não lançados ao público."
           ]
         }
       ],
-      "por_que_importa": "Artificial chega aos cinemas americanos no momento em que a IA domina a economia e a política, e promete ser um dos filmes mais discutidos da temporada de prêmios. A retrospectiva da piauí mostra como o caso Master atravessou a campanha presidencial e ajuda a entender o cenário político pós-eleição. O resgate de Jane O'Reilly lembra que o desconforto com o consumo de fim de ano é antigo."
+      "por_que_importa": "A semana reforça que o debate sobre IA passou da capacidade para o controle: a falha apontada pela METR e o episódio dos agentes da OpenAI mostram como é difícil supervisionar sistemas autônomos, enquanto o ataque barato a 27 empresas ilustra o risco concreto do uso criminoso."
     }
   ],
   "radar": [
     {
-      "assunto": "Salário mínimo de R$ 1.743 a partir de janeiro",
+      "assunto": "EUA atacam Havana; Cuba promete reagir",
       "secao": "Notícias",
-      "nota": "Afeta salários, aposentadorias, BPC e o MEI, com ganho acima da inflação."
+      "nota": "Ação militar direta contra Cuba abre crise regional e testa a diplomacia brasileira na semana da posse."
     },
     {
-      "assunto": "Caso Master: PGR barra devolução ao BRB e pede Fachin na relatoria",
+      "assunto": "Regras de aposentadoria do INSS endurecem em 1º de janeiro",
       "secao": "Notícias",
-      "nota": "Define o ritmo da recomposição do banco público e o rumo das investigações no STF."
+      "nota": "Quem está perto de cumprir os requisitos tem até quinta para garantir a regra de 2026."
     },
     {
-      "assunto": "Holanda proíbe venda dos óculos com câmera da Meta",
+      "assunto": "Alerta vermelho de calor para 98 milhões de pessoas",
       "secao": "Notícias",
-      "nota": "Pode virar precedente na Europa; no Brasil o tema já está na ANPD."
+      "nota": "Onda de calor recorde pressiona saúde e consumo de energia, mesmo com bandeira verde."
     },
     {
-      "assunto": "Mega da Virada acima de R$ 1 bilhão",
+      "assunto": "Caso Master: estatal do DF e disputa pela relatoria no STF",
       "secao": "Notícias",
-      "nota": "Prêmio recorde, com apostas até as 22h do dia 31."
+      "nota": "Define quem paga a conta do BRB e quem conduz as investigações."
     },
     {
-      "assunto": "Trump vai sancionar restrição a chips de IA para a China",
+      "assunto": "Segurança da posse de Lula: prisão por incitação e show de Roger Waters",
       "secao": "Notícias",
-      "nota": "Acirra a disputa tecnológica, com promessa de retaliação chinesa."
+      "nota": "A cerimônia de 5 de janeiro já mobiliza PF e Justiça."
     },
     {
-      "assunto": "Teses do STJ em 2026 sobre planos de saúde e negativação",
-      "secao": "Notícias",
-      "nota": "Mudam direitos práticos de consumidores e pacientes."
-    },
-    {
-      "assunto": "Richarlison vendido ao Trabzonspor por 12 milhões de euros",
+      "assunto": "Rashford entre United e Bayern",
       "secao": "Esportes",
-      "nota": "Encerra a passagem do brasileiro pelo Tottenham."
+      "nota": "Primeira grande novela da janela de janeiro, com o United fora do Z3."
     },
     {
-      "assunto": "Messi prepara a transição para os negócios",
+      "assunto": "Arsenal empata com gol polêmico e City encosta",
       "secao": "Esportes",
-      "nota": "Aos quase 40 anos, o argentino amplia investimentos fora do campo."
+      "nota": "Quinto empate em sete jogos reabre a briga pelo título inglês."
     },
     {
-      "assunto": "Natal da NBA e NFL, com Bills x Broncos valendo a ponta da AFC",
+      "assunto": "Rodada caótica da NFL: Chiefs vencem 49ers, Jets fazem 34 a 0",
       "secao": "Esportes",
-      "nota": "Jogos que podem redesenhar a reta final da temporada americana."
+      "nota": "Embaralha a corrida por posições nos playoffs."
     },
     {
-      "assunto": "Jack Draper fora do Australian Open",
+      "assunto": "LeBron contra Bronny e lesão de Curry",
       "secao": "Esportes",
-      "nota": "Abre o quadro do primeiro Grand Slam do ano."
+      "nota": "Marco histórico da NBA no Natal e preocupação para os Warriors."
+    },
+    {
+      "assunto": "Corinthians vende André ao Napoli",
+      "secao": "Esportes",
+      "nota": "Venda de 11 milhões de euros, com só metade para o clube."
     }
   ],
   "fontes": [
+    "Folha de S.Paulo",
     "Update Diário",
     "Lawletter",
+    "Forbes Brasil",
+    "The Athletic FC",
     "The Athletic Daily",
+    "the news sports",
     "The Athletic Pulse",
-    "Vulture",
-    "One Great Story (New York)",
-    "revista piauí (A semana na piauí)"
+    "Stack (diar.ia.br)"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-25.mp3",
-  "audio_duracao": "3:51"
+  "audio": "audio/2026-12-28.mp3",
+  "audio_duracao": "4:07"
 }
