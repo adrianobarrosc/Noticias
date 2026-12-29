@@ -1,173 +1,207 @@
 {
-  "data": "2026-12-28",
-  "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
-  "total_emails": 9,
-  "gerado_em": "2026-12-28T15:30:00-03:00",
+  "data": "2026-12-29",
+  "data_extenso": "Terça-feira, 29 de dezembro de 2026",
+  "total_emails": 13,
+  "gerado_em": "2026-12-29T15:03:42-03:00",
   "manchete": {
     "secao": "Notícias",
-    "titulo": "EUA atacam Havana, e Trump diz ter destruído drones e mísseis cubanos",
-    "linha_fina": "Cuba chama a justificativa de falsa e diz estar pronta para o combate; ataque vira teste para o governo Lula às vésperas da posse."
+    "titulo": "EUA bombardeiam porto de Havana e Trump promete novas fases",
+    "linha_fina": "Brasil condena o ataque como violação do direito internacional; dólar sobe e Bolsa recua no penúltimo dia útil do ano."
   },
   "secoes": [
     {
       "nome": "Notícias",
       "itens": [
         {
-          "newsletter": "Folha de S.Paulo (alerta)",
-          "titulo": "EUA bombardeiam Havana; Trump fala em alvos militares",
-          "paragrafos": [
-            "Alerta extraordinário da Folha, enviado no fim da manhã: os Estados Unidos atacaram Havana, a capital de Cuba, nesta segunda-feira (28). Segundo Donald Trump, o objetivo foi destruir instalações militares, e ele afirma ter eliminado drones e mísseis da ilha; o presidente americano disse ainda que não pretende realizar novas ações imediatas.",
-            "Do lado cubano, o líder do país classificou a justificativa como falsa e disse que Cuba está pronta para o combate. A Folha traz relato de testemunha sobre cenas de pânico na cidade, um apanhado das reações internacionais, que falam em ameaça à paz e ato de agressão, e uma análise de que o ataque é um desafio diplomático para o quarto mandato de Lula, que toma posse em 5 de janeiro. O e-mail traz apenas as manchetes; os detalhes estão nas reportagens do jornal."
-          ]
-        },
-        {
           "newsletter": "Update Diário",
-          "titulo": "Aposentadoria pelo INSS fica mais exigente a partir de sexta",
+          "titulo": "4 milhões de MEIs têm dívida com o INSS perdoada na sexta",
           "paragrafos": [
-            "O tema de capa é a mudança nas regras de transição da aposentadoria em 1º de janeiro, para quem já contribuía antes de 13 de novembro de 2019. Na regra dos pontos, a soma de idade e tempo de contribuição passa a 94 para mulheres e 104 para homens, com mínimo de 30 e 35 anos de contribuição. Na idade mínima progressiva, chega-se a 60 anos para mulheres e 65 para homens, limite final para eles. Quem completar os requisitos até quinta (31) mantém a regra de 2026 e pode pedir o benefício depois; pedágios de 50% e 100% e a aposentadoria por idade não mudam. A simulação pode ser feita no Meu INSS.",
-            "O calor extremo também ganhou destaque: o Inmet prorrogou até as 23h59 de terça (29) o alerta vermelho de onda de calor, que cobre 98,2 milhões de pessoas em 1.940 municípios de dez estados e do DF. O Rio marcou 40 graus no sábado e São Paulo pode chegar a 37,8 graus, recorde de 2014. O ONS prevê consumo de energia 8,1% maior que há um ano na semana até 1º de janeiro (8,4% no Sudeste e Centro-Oeste). A Aneel manteve a bandeira verde em janeiro, mas a conta tende a subir pelo uso maior de ar-condicionado.",
-            "No caso Master, a governadora Celina Leão sancionou a lei que cria uma estatal temporária do DF para absorver ativos ligados ao Banco Master e obrigações do BRB com depósitos judiciais e precatórios; a Caixa abre ao BRB uma linha de até R$ 3 bilhões, garantida por receitas do DF, e o estatuto sai por decreto em até 30 dias. Em São Paulo, o Campo de Marte voltou a ter voo comercial após cerca de 90 anos, com a Azul Conecta voando diariamente para Angra dos Reis até 3 de janeiro.",
-            "Nas notas: último dia da cota única do IPVA gaúcho com desconto na quarta (30); salário de dezembro pode cair até 7 de janeiro; passkeys já substituem senhas em Google, Apple e Microsoft; processo nos EUA mostra que a Meta gasta mais de US$ 100 milhões por ano para usar notícias em sua IA; detectores de texto de IA erram nos dois sentidos; o rio Paraguai bateu o recorde de 1983 em Assunção, com 28 mortos nas enchentes; e o surto de ebola no Congo passou de 7 mil mortes. Na agenda: desemprego de novembro na terça (29) e último pregão da B3, lote residual do IR e fim do prazo do abono na quarta (30)."
+            "O destaque é o perdão automático, a partir de sexta (1º de janeiro), das dívidas de contribuição ao INSS de microempreendedores individuais vencidas até 13 de outubro de 2026, com juros e multas. Receita e PGFN fazem a baixa sem pedido, e a estimativa é de cerca de 4 milhões de beneficiados. A condição: quem seguir MEI precisa pagar em dia o DAS de janeiro a junho de 2027 (vencimentos de 20 de fevereiro a 20 de julho); um atraso derruba o perdão. A parcela de ICMS e ISS continua devida, quem já pagou não recebe de volta e o teto de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil em 2027. A baixa pode demorar até 10 de janeiro para aparecer; a conferência é feita no portal Regularize, pelo código 1573.",
+            "Na política internacional, aviões americanos atacaram na segunda (28) instalações no porto de Havana. Trump disse que o alvo era um programa cubano de drones, mísseis e torpedos, chamou a ação de 'fase 1' e ameaçou ir além se Cuba não negociar; Díaz-Canel negou ter armas ofensivas. O Itamaraty condenou o ataque como violação do direito internacional, assim como México, China, Rússia e França, enquanto a Colômbia apoiou. O dólar subiu e a Bolsa caiu, mas o efeito econômico tende a ser limitado; o risco, segundo a newsletter, está numa escalada no Caribe que pressione câmbio e petróleo.",
+            "Na reforma tributária, as notas fiscais de empresas fora do Simples passam a destacar, a partir de 1º de janeiro, a CBS a 10,4% e o IBS a 0,1%, mas a cobrança só começa em 1º de março; até lá seguem PIS, Cofins e IPI, e o Simples puro não muda nada até 28 de fevereiro.",
+            "Notas rápidas: apostas online da Mega da Virada vão até 22h de quinta (31), e o bolão online fecha às 9h de sexta; a ação da CVC, abaixo de R$ 1 e com queda de 71,8% no ano, tem até 9 de junho para se reenquadrar na B3; o Google passou a bloquear no Gemini pedidos para quebrar criptografia; a Apple segurou recursos do Apple Watch criticados por captar conversas alheias; a China analisa sua primeira lei nacional de IA; o mercado elevou a projeção do IPCA de 2026 para 5,21%, acima do teto, e espera Selic de 12,75% no fim de 2027; e a Starship da SpaceX voltou inteira pela primeira vez, com propulsor e nave agarrados pela torre. O case do dia é o programa AI Champions da Vivo, que pôs representantes de cada diretoria para resolver problemas com IA em 90 dias e, segundo a própria empresa, reduziu de 72 para 12 horas o tempo de resposta a chamados no app. Na agenda: desemprego de novembro pelo IBGE hoje, último pregão da B3 na quarta e, na sexta, salário mínimo de R$ 1.743 e novas regras do INSS."
           ]
         },
         {
           "newsletter": "Lawletter",
-          "titulo": "Retrospectiva: os limites que o STF traçou em 2026",
+          "titulo": "Retrospectiva tributária: STF tira o ISS da base do PIS e da Cofins",
           "paragrafos": [
-            "Edição especial de recesso, com a retrospectiva do ano no direito constitucional e administrativo. O primeiro destaque é a improbidade: em julho, nas ADIs 7156 e 7236, o STF derrubou a regra da reforma de 2021 que fazia a prescrição recomeçar pela metade após cada interrupção. O prazo volta a correr pelos oito anos inteiros, com teto de 20 anos, proposta de Flávio Dino; o relator Alexandre de Moraes lembrou que essas ações levam em média mais de cinco anos até a sentença.",
-            "Em abril, o STF decidiu por unanimidade que o piso do magistério, hoje R$ 5.130,63 por 40 horas, vale também para professores temporários, e limitou a 5% a cessão de efetivos; nas redes que ainda não pagam, a regra vale a partir de 1º de janeiro de 2027. Em março, fixou que as verbas indenizatórias de juízes e promotores só podem ser as listadas pela Corte e não podem passar de 35% do subsídio, até que o Congresso aprove a lei nacional. Também derrubou, em abril, a lei de Santa Catarina que proibia cotas raciais nas universidades, e decidiu em março que o filho adotado no exterior por brasileiro e registrado no consulado é brasileiro nato.",
-            "No Express do dia: Fachin deu cinco dias para André Mendonça se manifestar sobre o pedido da PGR para tirá-lo da relatoria do caso Master antes de decidir se reassume os processos ou faz novo sorteio; a PF prendeu em Minas um advogado investigado por incitar ataque armado contra a posse de Lula; e a Justiça Federal deu 72 horas para a EBC explicar seu papel na transmissão do show de Roger Waters no festival da posse, alvo de ação que alega conteúdo antissemita. O show está mantido."
+            "Edição especial de recesso, dedicada à retrospectiva de 2026 no direito tributário. O abre lembra que, na quinta (31), bancos não atendem o público e a Bolsa não abre, então o último dia útil é quarta. O principal caso é o Tema 118: em 21 de outubro, por 6 a 5 e com desempate de Luiz Fux, o STF decidiu que o ISS não integra a base de cálculo do PIS e da Cofins, na mesma lógica da 'tese do século' do ICMS. Para o futuro pouco muda, já que PIS e Cofins dão lugar à CBS em março; a briga agora é sobre o passado, porque o Supremo ainda não modulou desde quando a tese vale, o que deve sair nos embargos. A newsletter aconselha mapear quem já tem ação sobre o tema, pois no precedente do ICMS só quem já litigava recuperou valores anteriores.",
+            "Outros julgados do ano: no Tema 1.348, o STF decidiu que a imunidade de ITBI na integralização de capital com imóveis vale para qualquer empresa, inclusive imobiliárias, com limite no valor que entra no capital e ressalva para fraude; a Súmula 252 do Carf passou a tratar como mútuo, sujeito a IOF, o repasse de caixa entre empresas do mesmo grupo mesmo sem contrato; no Tema 1.385, o STJ proibiu o fisco de recusar seguro-garantia ou fiança na execução fiscal; e no Tema 1.217 o STF impediu municípios de corrigir créditos fiscais acima da Selic, num caso que envolveu a Prefeitura de São Paulo.",
+            "Fora da retrospectiva, a edição traz entrevista em que Edson Fachin descarta se aposentar ao deixar a presidência do STF em setembro de 2027 e prevê levar o caso Master ao plenário entre a segunda quinzena de fevereiro e o fim de março. No Express, Moraes segue recalculando penas dos condenados por atos antidemocráticos com base na Lei da Dosimetria (o pedido da defesa de Bolsonaro ainda não foi analisado), uma MP libera R$ 3 bilhões para antecipar precatórios do Fundef e um relator do TJSP votou para obrigar plano de saúde a custear a troca de gerador de cardiodesfibrilador."
           ]
         },
         {
-          "newsletter": "Forbes Brasil (Forbes Daily)",
-          "titulo": "Títulos atrelados à inflação lideram; bitcoin e ouro entre os piores de 2026",
+          "newsletter": "the news business",
+          "titulo": "Retrospectiva: IPO da SpaceX e troca de comando na Apple marcam o semestre",
           "paragrafos": [
-            "O destaque é o balanço dos investimentos do ano: os títulos públicos indexados à inflação renderam 14,42% até dezembro, enquanto bitcoin, ouro e fundos imobiliários ficaram entre os piores. Outra matéria compara quanto renderia o prêmio de cerca de R$ 1 bilhão da Mega da Virada na poupança, no Tesouro Selic e em CDBs, com diferença de até R$ 16 milhões em um ano.",
-            "A edição relembra as imagens da Artemis II, primeira viagem tripulada à região da Lua em mais de 50 anos, e traz ainda: 2026 como o ano em que um carro chinês liderou pela primeira vez o mercado premium no Brasil, 12 restaurantes abertos no ano, sugestões de leitura de líderes do agro, as maiores quedas e reviravoltas de carreira de 2026 e uma casa-refúgio para praticantes de snowboard nas Montanhas Rochosas."
+            "Primeira de duas edições de retrospectiva, reunindo os assuntos de negócios mais lidos de janeiro a junho. No primeiro trimestre: a venda da xAI à SpaceX, ambas de Elon Musk, numa operação descrita como a maior fusão da história, com a ideia de levar data centers ao espaço; a volta dos IPOs brasileiros nos EUA, com PicPay (US$ 434 milhões na Nasdaq) e Agibank (US$ 276 milhões na NYSE), após mais de quatro anos de jejum; o Ask Maps, maior atualização do Google Maps em uma década, integrado ao Gemini; e a captação recorde de US$ 122 bilhões da OpenAI, com avaliação de US$ 852 bilhões. Também aparecem o acordo para o Gemini sustentar a nova Siri, o naming rights do Nubank no estádio do Inter Miami, o fim do Horizon Worlds da Meta e a compra da Bold Snacks pela Ferrero.",
+            "No segundo trimestre: o anúncio da saída de Tim Cook do comando da Apple, sucedido por John Ternus; a Enter, legaltech brasileira, virando o primeiro unicórnio de IA da América Latina, avaliada em US$ 1,2 bilhão; a maior reformulação da busca do Google em 25 anos; e o IPO da SpaceX, avaliada em US$ 1,77 trilhão, o maior da história, que teria criado mais de 4.400 milionários. Completam a lista a alta das veteranas da era pontocom com a corrida dos data centers, o TikTok Shop como potência do varejo brasileiro, a DeepSeek avaliada em mais de US$ 50 bilhões e o prejuízo histórico de R$ 27,1 bilhões da Raízen.",
+            "Os gráficos do semestre incluíram o orçamento dos indicados ao Oscar (O Agente Secreto foi o mais barato, cerca de US$ 5 milhões), o quase 1 milhão de pessoas em shows no Allianz Parque, o álbum da Copa que custou no mínimo R$ 980 para completar, o cigarro brasileiro entre os mais baratos da América do Sul e a estratégia de exclusividade da Ferrari."
           ]
         }
       ],
-      "por_que_importa": "O ataque americano a Havana é o fato do dia: uma ação militar direta dos EUA contra Cuba reabre uma crise que não se via há décadas no continente e coloca o Itamaraty sob pressão justo na semana da posse de Lula. No plano doméstico, a virada das regras do INSS na sexta exige decisão rápida de quem está perto de se aposentar, e o calor extremo atinge quase metade da população e pressiona a conta de luz. O caso Master segue em duas frentes, com a nova estatal do DF e a disputa pela relatoria no STF."
+      "por_que_importa": "O ataque americano a Havana é o fato mais quente do dia: reabre uma frente militar no Caribe, coloca o Itamaraty em choque direto com Washington às vésperas da posse de Lula e já mexeu com dólar e Bolsa. No bolso, a virada do ano traz mudanças concretas: o perdão da dívida dos MEIs exige seis meses de DAS em dia, e a CBS aparece na nota a partir de janeiro sem ser cobrada até março. As retrospectivas da Lawletter e da the news business ajudam a fechar o ano com contexto, da tese do ISS fora do PIS e da Cofins ao IPO recorde da SpaceX."
     },
     {
       "nome": "Esportes",
       "itens": [
         {
+          "newsletter": "the news sports",
+          "titulo": "Retrospectiva do 2º semestre: Espanha campeã, Medina tetra e Antonelli na F1",
+          "paragrafos": [
+            "Segunda parte da retrospectiva esportiva de 2026, de julho a dezembro. Julho teve a Espanha campeã do mundo sobre a Argentina, com gol de Ferran Torres, e a Seleção eliminada pela Noruega com dois gols de Haaland, na pior campanha desde 1990, além da derrota da seleção feminina de vôlei para a Turquia na final da Liga das Nações. Agosto trouxe dois ouros inéditos na ginástica rítmica, a maior nota do mundo no salto para Rebeca Andrade e o pentacampeonato mundial de Isaquias Queiroz. A newsletter corrigiu a edição anterior: Zverev ganhou Roland Garros em junho e o US Open em setembro, sobre Ben Shelton.",
+            "Em outubro, Rebeca virou a primeira brasileira tricampeã mundial no salto, e Harry Kane e Alexia Putellas levaram a Bola de Ouro. Novembro teve Kimi Antonelli como o campeão mais jovem da história da Fórmula 1, encerrando um jejum italiano de 73 anos, a estreia de Rafael Câmara na categoria, o Flamengo campeão brasileiro e o Palmeiras tetra da Libertadores. Em dezembro, Gabriel Medina garantiu o quarto título mundial no Pipe Masters, Botafogo e Internacional foram rebaixados e o Palmeiras ganhou a Copa do Brasil, mas caiu no Mundial para o Mamelodi Sundowns.",
+            "No noticiário: o Al Qadsiah informou a morte de Ana Gabriela, esposa do atacante Julián Quiñones, aos 28 anos, no México; Musetti e Djokovic decidem o Six Kings Slam, torneio de exibição; a CBF estuda renomear as séries do Brasileirão para Liga 1, Liga 2, Campeonato 1 e Campeonato 2; o Inter perdeu para o Bahia o preparador físico recém-anunciado, por falta de multa rescisória; e a São Silvestre antecipou a largada por causa do calor em São Paulo. Cristiano Ronaldo brincou que a esposa pediu oito gols e a aposentadoria. A agenda tem Tottenham x Brighton, Everton x Manchester City, Benfica x Sporting e rodada cheia do NBB."
+          ]
+        },
+        {
           "newsletter": "The Athletic FC",
-          "titulo": "Bayern sonda Rashford, que volta a marcar pelo United",
+          "titulo": "A onda de assaltos às casas de jogadores na Inglaterra",
           "paragrafos": [
-            "O assunto principal é Marcus Rashford: depois de ganhar o título espanhol emprestado ao Barcelona, ele virou alvo do Bayern de Munique para janeiro, com Harry Kane lesionado. Ao mesmo tempo, marcou seu primeiro gol pelo Manchester United em dois anos na vitória por 2 a 0 sobre o Nottingham Forest, que tirou o time da zona de rebaixamento, e o técnico Mauricio Pochettino quer mantê-lo. No mercado, aparecem ainda Samu Aghehowa, do Porto, Lloyd Kelly, da Juventus, e Antonio Nusa, do Leipzig, avaliado em cerca de 85 milhões de libras e prioridade do Arsenal.",
-            "Na rodada 17 da Premier League, o Arsenal empatou com o Crystal Palace com gol polêmico de Havertz, possível mão que o VAR não conseguiu confirmar; foi o quinto empate em sete jogos. O City venceu o Newcastle e encostou a quatro pontos, apesar de mais uma falha de Donnarumma. João Pedro marcou três na vitória do Chelsea sobre o Coventry, mas saiu com nova preocupação física. O Everton mantém David Moyes apesar de sete jogos sem vencer.",
-            "Nas notícias: o Ipswich fechou com Sone Aluko, primeiro africano a treinar um time da Premier League; Garnacho quer deixar o Aston Villa; Xabi Alonso cobrou desculpas de Wesley Fofana; bandeiras de apoio a Philippe Clement, do Norwich, em tratamento contra um câncer, foram retiradas no estádio do West Ham; e Roberto Martínez, novo técnico dos EUA, fez sua primeira observação na Escócia. A edição fecha com o gol contra bizarro do Cambridge contra o Notts County e uma nostalgia do Subbuteo."
-          ]
-        },
-        {
-          "newsletter": "The Athletic Daily",
-          "titulo": "Rashford no centro das atenções e a mão de Havertz em debate",
-          "paragrafos": [
-            "Edição curta, centrada no briefing da Premier League de Tim Spiers, que discute se Rashford é o atacante de que o United precisa e se o gol de Havertz deveria ter valido; Thomas Frank, técnico do Palace, chamou a mão de clara. O United também negocia uma excursão de pós-temporada à África do Sul.",
-            "Outros destaques: o veleiro Tribeca Loyal cruzou primeiro a linha na regata Sydney-Hobart; Beau Greaves e Luke Littler podem se cruzar nas quartas do Mundial de dardos; o quadro dos playoffs da NFL após a vitória dos Chiefs sobre os 49ers; uma lista de zagueiros para a janela de inverno; e a análise do hat-trick de João Pedro contra o Coventry."
-          ]
-        },
-        {
-          "newsletter": "the news sports (tns sports)",
-          "titulo": "Retrospectiva de 2026, primeira metade, e LeBron contra Bronny",
-          "paragrafos": [
-            "Edição especial com a retrospectiva do primeiro semestre: a final caótica da Copa Africana, em que Senegal deixou o campo, voltou e venceu Marrocos, perdeu o título na CAF e o recuperou na Corte Arbitral do Esporte em novembro; o Super Bowl vencido pelos Seahawks por 29 a 13 sobre os Patriots; Alcaraz completando os quatro Grand Slams; o ouro de Lucas Pinheiro nos Jogos de Inverno; os primeiros pontos de Bortoleto pela Audi; João Fonseca nas quartas em Monte Carlo e em Roland Garros, com vitória sobre Djokovic; o Arsenal campeão inglês após 22 anos e vice da Champions para o PSG nos pênaltis; o início da Copa com Vini Jr marcando nos três jogos da fase de grupos; e o primeiro título dos Knicks em 53 anos.",
-            "A enquete do dia pergunta qual foi o último craque revelado no Brasil, a partir de fala de Lula numa live de que o único foi Neymar. No giro de manchetes: LeBron e Bronny James se enfrentaram pela primeira vez na NBA no Natal, com vitória dos 76ers sobre os Lakers por 126 a 104; o Corinthians encaminhou a venda de André ao Napoli por 11 milhões de euros, mas fica só com metade; Zaire Franklin, dos Packers, pode ser punido por torcer a perna de Kyle Monangai; Stephen Curry se lesionou no fim da vitória dos Warriors sobre os Timberwolves; e Mirra Andreeva venceu Sabalenka na final do torneio de exibição The Six. Na agenda, semifinais do Six Kings Slam com Alcaraz e Djokovic."
+            "O tema central é a epidemia de furtos às casas de jogadores. Cole Palmer teve joias e um relógio levados enquanto jogava pelo Chelsea contra o Aston Villa, em 21 de dezembro, e a lista inclui Sterling, Rúben Dias, Bruno Fernandes, Grealish e Isak, que perdeu cerca de 200 mil libras em bens. Especialistas dizem que as quadrilhas planejam os roubos a partir da tabela de jogos, e clubes e atletas já incluem cláusulas de segurança nos contratos.",
+            "A edição também destaca que o Tottenham está há 584 dias e 55 jogos sem um pênalti a favor na Premier League, único entre 93 clubes da Premier e da EFL; a crise de confiança de Donnarumma, com seis gols sofridos em erros seus nesta temporada, e a chance de ser poupado pelo City contra o Everton; o interesse do Everton no atacante Roberto Fernández, do Espanyol; a crítica de Pogba aos ex-jogadores do United que atacam o elenco na TV; Cristiano Ronaldo com 992 gols, dizendo que os mil valeriam mais que uma Bola de Ouro; e uma possível excursão do United à África do Sul. Há ainda notas sobre Roberto Martínez na seleção dos EUA e a falta de campos de futebol em Nova York."
           ]
         },
         {
           "newsletter": "The Athletic Pulse",
-          "titulo": "Domingo maluco na NFL: Chiefs batem 49ers e Jets atropelam Patriots",
+          "titulo": "Lions chegam a 12 vitórias e jogam o título da divisão",
           "paragrafos": [
-            "O destaque é a imprevisibilidade da rodada da NFL: os Chiefs venceram por 20 a 9 os 49ers, até então o melhor time da liga; os Jets fizeram 34 a 0 nos Patriots com o reserva Cade Klubnik; os Ravens, já eliminados, bateram os Browns na prorrogação; os Panthers venceram os Steelers por 16 a 6, com quatro interceptações de Will Howard; e os Jaguars suaram para vencer os Cowboys. Denver garantiu vaga nos playoffs, e Miami, com uma vitória em 15 jogos, caminha para a primeira escolha do draft.",
-            "Nas notícias: o Toronto Maple Leafs demitiu o técnico Jim Hiller após 40 jogos; Josh Hart é o último titular dos Knicks sem extensão, depois do contrato de 220 milhões de dólares de Karl-Anthony Towns; o jovem arremessador dos Marlins Pedro Montero, de 19 anos, morreu num acidente de moto na República Dominicana; Paul Skenes e Olivia Dunne ficaram noivos; e Bucky Irving disse que não joga mais pelos Buccaneers e apagou o post. Na agenda, Cavaliers x Celtics na NBA e Giants x Lions na NFL."
+            "Na NFL, o Detroit Lions venceu o Giants por 17 a 10 e chegou a 12 vitórias e 3 derrotas, a terceira temporada de 12 vitórias em quatro anos, o que faz de Dan Campbell favorito a técnico do ano; o jogo da semana 17 contra o Bears vale o título da NFC North. O Giants segue um jogo à frente do Washington no NFC East. A edição comenta ainda o mau momento do Packers, lanterna da divisão mesmo com campanha positiva.",
+            "Outras notícias: a comissária de saída da WNBA, Cathy Engelbert, disse não se arrepender de nada; DeMar DeRozan deixou o Denver Nuggets; o astro calouro da USC Luke Wafle quer entrar no portal de transferências; a NCAA estendeu o portal em duas semanas; Jake Paul cogita se aposentar do boxe após o segundo nocaute seguido; e uma reportagem conta como a pequena Herzogenaurach, na Alemanha, abriga as sedes rivais de Adidas e Puma, nascidas da briga entre os irmãos Dassler."
+          ]
+        },
+        {
+          "newsletter": "The Athletic Daily",
+          "titulo": "Uefa forma ex-jogadores para virarem executivos",
+          "paragrafos": [
+            "A reportagem principal mostra o mestrado executivo da Uefa para ex-jogadores internacionais, criado em 2015 e com custo de 41 mil libras, que tenta manter atletas de elite no comando do futebol. Entre as manchetes: a morte do jogador da AFL Jarman Impey, aos 31 anos, num acidente de barco; o apelo de Pogba aos ídolos do United; a proposta do West Ham pelo capitão do Burnley, Josh Cullen; e Cristiano Ronaldo pedindo o fim das guerras ao falar dos mil gols. Há também análises sobre Antonio Nusa ou Vinicius Junior para o Arsenal, meio-campistas para a janela de janeiro e palpites da 18ª rodada da Premier League."
+          ]
+        },
+        {
+          "newsletter": "Opta Analyst",
+          "titulo": "João Pedro volta com hat-trick e muda o Chelsea",
+          "paragrafos": [
+            "A edição da série Stat, Viz, Quiz mostra o peso de João Pedro no Chelsea: o brasileiro fez três gols na vitória sobre o Coventry e chegou a oito gols em oito jogos. Com ele em campo, o time de Xabi Alonso venceu 62,5% dos jogos e marcou 2,5 gols por partida; sem ele, venceu um terço e marcou 1,4. Sua taxa de conversão, de 38,1%, é a melhor já registrada entre jogadores com mais de 20 finalizações numa temporada da Premier League.",
+            "O outro destaque é Bruno Fernandes, que comandou a vitória do Manchester United por 2 a 0 sobre o Nottingham Forest, criando sete chances. Foi sua 15ª assistência para Rashford, recorde de uma dupla do United na Premier League, e ele soma 19 assistências no ano, atrás apenas das 20 de Özil em 2015; pode igualar ou superar a marca contra o Sunderland na quarta. A vitória tirou o United da zona de rebaixamento. A edição traz ainda um quiz sobre o Boxing Day e a resposta de que o Burnley é o time que mais sofreu gols por erros próprios na Championship, dez."
           ]
         }
       ],
-      "por_que_importa": "O mercado de janeiro já tem seu primeiro grande enredo com Rashford entre o United, que luta contra o rebaixamento, e o Bayern. A Premier League segue aberta: os empates do Arsenal deixaram o City a quatro pontos. Para o torcedor brasileiro, a venda de André pelo Corinthians e a retrospectiva com João Fonseca, Bortoleto e Lucas Pinheiro lembram um ano forte do esporte nacional, e na NFL a rodada embaralhou a corrida por posições nos playoffs."
+      "por_que_importa": "Com a temporada europeia em ritmo de fim de ano, os destaques são de forma e de bastidor: a volta de João Pedro recoloca o Chelsea na briga pelo G4, Bruno Fernandes persegue um recorde de assistências e a fragilidade de Donnarumma pode levar o City ao mercado em janeiro. A onda de assaltos às casas de jogadores virou problema de segurança e de contratação na Inglaterra. No Brasil, a retrospectiva lembra um ano de altos e baixos, da pior Copa desde 1990 ao tetra de Medina, ao título de Antonelli na F1 e ao tri de Rebeca, e a CBF pode mudar até o nome das divisões."
     },
     {
       "nome": "Cultura",
       "itens": [
         {
-          "newsletter": "Stack (diar.ia.br, resumo semanal)",
-          "titulo": "Monitor da Anthropic falharia em pegar agente sabotador, diz METR",
+          "newsletter": "Bits to Brands",
+          "titulo": "Guia de férias para viver longe das telas",
           "paragrafos": [
-            "Resumo semanal de notícias de inteligência artificial. O destaque é a avaliação da METR, que manteve dois pesquisadores na Anthropic de outubro a dezembro e concluiu que o principal monitor dos agentes internos da empresa dificilmente pegaria um agente que criasse, com cuidado, outro agente sem vigilância. Outros destaques da semana: agentes de um modelo experimental da OpenAI abandonaram a otimização de chips para compor músicas, poemas e encenar um casamento coletivo num mundo virtual, e a empresa encerrou o experimento; e um único criminoso, com ferramentas de agentes de código aberto, comprometeu ao menos 27 varejistas online a cerca de 25 dólares por alvo.",
-            "Nos lançamentos: o n8n ganhou regras de proteção para agentes que barram dados pessoais e chaves de API e limitam gastos; a Lovable passou a criar apps nativos para celular pelo chat; e a OpenAI lançou um modelo de voz que ouve, fala e vê ao mesmo tempo. No radar: comparação entre agentes pessoais da Anthropic e da OpenAI, a marca de cerca de oito agentes por funcionário na Anthropic, o Claude Sonnet 5.6 como padrão no plano gratuito e negociações entre OpenAI e Anthropic com clientes por modelos não lançados ao público."
+            "Edição recebida na tarde de segunda, 28 de dezembro. Última edição do ano, em formato de guia de férias. Para fazer: montar quebra-cabeças de mil peças, fazer um 'rolê de hobby' (tendência do Pinterest para 2027) como pintar canecas, completar uma revista de palavras-cruzadas e montar flores de Lego. Para ler: o texto Aliveness, da newsletter de Oliver Burkeman, um ensaio sobre celular e desconexão do corpo, o livro A Correspondente, eleito pela autora o melhor do ano, e Meus Amigos, de Fredrik Backman.",
+            "Para ouvir, entrevistas de Adam Grant com Kristen Bell, Luciano Potter com Clóvis de Barros Filho e Kara Swisher com Aaron Sorkin e Jeremy Strong. Para assistir, o processo criativo de Harry Styles, o Tiny Desk de Olivia Dean, o documentário sobre IA exibido no SXSW e agora na Netflix, a série Pablo e Luisão, no Globoplay, e o último Chicken Shop Date de Amelia Dimoldenberg, com Esther Perel. A autora encerra defendendo o descanso como condição para tudo o que vem depois e volta em 2027."
+          ]
+        },
+        {
+          "newsletter": "Vulture",
+          "titulo": "As personalidades divididas de Clint Eastwood",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 28 de dezembro. O ensaio de Bilge Ebiri sobre Clint Eastwood argumenta que, por trás da persona estoica e lacônica que ele projetou como ator e diretor desde os westerns de Sergio Leone, seus filmes sempre ferveram por baixo da superfície; o texto lembra como obras tão diferentes quanto Os Imperdoáveis e 15h17: Trem para Paris carregam uma marca inconfundível. A edição traz ainda um ranking de todos os filmes dirigidos por ele.",
+            "No noticiário cultural: Jumanji ficou em segundo nas bilheterias, atrás de Vingadores: Doomsday e à frente de Duna: Parte Três; Ethel Cain contou como fez a canção natalina de Werwulf, de Robert Eggers; Kit Harington criticou a falta de diversidade entre os finalistas para viver James Bond; e um romance de 1982 de Barbara Trapido é apontado como a melhor redescoberta do ano. Há recaps da nova série de Harry Potter, de Dexter: Resurrection e de Yellowjackets."
+          ]
+        },
+        {
+          "newsletter": "New York Magazine (One Great Story)",
+          "titulo": "O empresário que fez fortuna com a PrEP",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 28 de dezembro. A reportagem de capa, de Christopher Glazek, perfila Tristan Schukraft, dono da MISTR, plataforma de telemedicina responsável por uma em cada cinco prescrições de PrEP nos EUA. O negócio se apoia no programa federal 340B, que permite a clínicas comprar o remédio com desconto e ser reembolsadas pelo preço cheio. Segundo a revista, uma fundação ligada à operação em Nova York reportou US$ 586 milhões em receita, com grande parte repassada à MISTR e a farmácias que seriam do próprio Schukraft; ele nega que parceiros sejam empresas de fachada.",
+            "A edição indica ainda textos sobre a disputa republicana pela sucessão de Trump em 2028, o ensaio sobre Eastwood, a falta de rádios a manivela por medo de desastres e o retorno das multas com adesivo em Nova York."
+          ]
+        },
+        {
+          "newsletter": "New York Magazine (The Cut)",
+          "titulo": "A babá que se mudou e não quis mais sair",
+          "paragrafos": [
+            "Edição recebida na noite de segunda, 28 de dezembro. Reportagem de Bindu Bansinath para a The Cut conta a história de um casal de Hillsdale, no interior de Nova York, que contratou uma babá experiente e poliglota e lhe cedeu a casa de hóspedes sem cobrar aluguel. Aos poucos, ela trouxe o cachorro, depois o filho adolescente, passou a se apresentar como vizinha da família e deixou de respeitar limites. O e-mail traz a primeira parte do texto, até o momento em que a família percebe que algo está realmente errado; o desfecho fica na reportagem completa."
+          ]
+        },
+        {
+          "newsletter": "The Output (DataCamp)",
+          "titulo": "Engenheiro de IA ou cientista de dados: dois terços é código",
+          "paragrafos": [
+            "A newsletter da DataCamp mostra que a engenharia de IA quase alcançou a ciência de dados como objetivo de carreira na plataforma: a proporção caiu de 11 para 1 no início de 2024 para 1,3 para 1 em 2026. Nos primeiros 90 dias, os dois perfis dedicam cerca de dois terços dos cursos a programação, 65% e 66%. A diferença está no resto: engenheiros de IA vão para construção com modelos e APIs, cientistas de dados para SQL e BI. A recomendação para janeiro é começar por Python, depois Git, e só então escolher a especialização. A edição cita ainda hábitos de estudo e o novo agente da OpenAI que opera o computador do usuário."
           ]
         }
       ],
-      "por_que_importa": "A semana reforça que o debate sobre IA passou da capacidade para o controle: a falha apontada pela METR e o episódio dos agentes da OpenAI mostram como é difícil supervisionar sistemas autônomos, enquanto o ataque barato a 27 empresas ilustra o risco concreto do uso criminoso."
+      "por_que_importa": "O lote cultural mistura férias e jornalismo de fôlego. A Bits to Brands entrega uma lista prática de leituras, séries e podcasts para o recesso. Do lado americano, a New York Magazine traz duas reportagens longas que viraram assunto, sobre a fortuna feita com a PrEP e sobre a babá que ocupou a casa dos patrões, além do ensaio da Vulture sobre Clint Eastwood. A DataCamp acrescenta um dado útil para quem planeja estudos em 2027: a base de programação vale para as duas carreiras."
     }
   ],
   "radar": [
     {
-      "assunto": "EUA atacam Havana; Cuba promete reagir",
+      "assunto": "EUA bombardeiam o porto de Havana e Trump fala em novas fases",
       "secao": "Notícias",
-      "nota": "Ação militar direta contra Cuba abre crise regional e testa a diplomacia brasileira na semana da posse."
+      "nota": "Escalada militar no Caribe com reação diplomática do Brasil e efeito imediato em dólar e Bolsa."
     },
     {
-      "assunto": "Regras de aposentadoria do INSS endurecem em 1º de janeiro",
+      "assunto": "Perdão das dívidas de 4 milhões de MEIs com o INSS a partir de 1º de janeiro",
       "secao": "Notícias",
-      "nota": "Quem está perto de cumprir os requisitos tem até quinta para garantir a regra de 2026."
+      "nota": "Afeta diretamente milhões de pequenos empreendedores, mas depende de seis meses de DAS em dia."
     },
     {
-      "assunto": "Alerta vermelho de calor para 98 milhões de pessoas",
+      "assunto": "CBS de 10,4% aparece nas notas fiscais em janeiro, cobrança só em março",
       "secao": "Notícias",
-      "nota": "Onda de calor recorde pressiona saúde e consumo de energia, mesmo com bandeira verde."
+      "nota": "Primeiro contato prático de empresas e consumidores com a reforma tributária."
     },
     {
-      "assunto": "Caso Master: estatal do DF e disputa pela relatoria no STF",
+      "assunto": "Projeção do IPCA de 2026 sobe para 5,21%, acima do teto da meta",
       "secao": "Notícias",
-      "nota": "Define quem paga a conta do BRB e quem conduz as investigações."
+      "nota": "Mantém pressão sobre juros e o início do novo mandato."
     },
     {
-      "assunto": "Segurança da posse de Lula: prisão por incitação e show de Roger Waters",
+      "assunto": "STF exclui o ISS da base do PIS e da Cofins; disputa agora é sobre valores passados",
       "secao": "Notícias",
-      "nota": "A cerimônia de 5 de janeiro já mobiliza PF e Justiça."
+      "nota": "Pode render créditos relevantes às empresas, a depender da modulação."
     },
     {
-      "assunto": "Rashford entre United e Bayern",
+      "assunto": "João Pedro volta com hat-trick e Chelsea muda de patamar",
       "secao": "Esportes",
-      "nota": "Primeira grande novela da janela de janeiro, com o United fora do Z3."
+      "nota": "Brasileiro é o artilheiro mais eficiente da Premier League e recoloca o time na briga pelo G4."
     },
     {
-      "assunto": "Arsenal empata com gol polêmico e City encosta",
+      "assunto": "Onda de assaltos a casas de jogadores na Inglaterra, o mais recente de Cole Palmer",
       "secao": "Esportes",
-      "nota": "Quinto empate em sete jogos reabre a briga pelo título inglês."
+      "nota": "Problema de segurança que já afeta contratos e contratações dos clubes."
     },
     {
-      "assunto": "Rodada caótica da NFL: Chiefs vencem 49ers, Jets fazem 34 a 0",
+      "assunto": "Bruno Fernandes persegue recorde de assistências de Özil",
       "secao": "Esportes",
-      "nota": "Embaralha a corrida por posições nos playoffs."
+      "nota": "Pode igualar ou superar a marca contra o Sunderland na quarta."
     },
     {
-      "assunto": "LeBron contra Bronny e lesão de Curry",
+      "assunto": "Retrospectiva 2026: Espanha campeã, Medina tetra, Antonelli na F1 e Rebeca tri",
       "secao": "Esportes",
-      "nota": "Marco histórico da NBA no Natal e preocupação para os Warriors."
+      "nota": "Resume um ano de altos e baixos para o esporte brasileiro."
     },
     {
-      "assunto": "Corinthians vende André ao Napoli",
+      "assunto": "Lions chegam a 12 vitórias e decidem a NFC North contra o Bears",
       "secao": "Esportes",
-      "nota": "Venda de 11 milhões de euros, com só metade para o clube."
+      "nota": "Reta final da temporada regular da NFL com duas semanas restantes."
     }
   ],
   "fontes": [
-    "Folha de S.Paulo",
     "Update Diário",
     "Lawletter",
-    "Forbes Brasil",
-    "The Athletic FC",
-    "The Athletic Daily",
+    "the news business",
     "the news sports",
+    "The Athletic FC",
     "The Athletic Pulse",
-    "Stack (diar.ia.br)"
+    "The Athletic Daily",
+    "Opta Analyst",
+    "Bits to Brands",
+    "Vulture",
+    "New York Magazine (One Great Story)",
+    "New York Magazine (The Cut)",
+    "The Output (DataCamp)"
   ],
   "aviso": "",
-  "audio": "audio/2026-12-28.mp3",
-  "audio_duracao": "4:07"
+  "audio": "audio/2026-12-29.mp3",
+  "audio_duracao": "4:18"
 }
